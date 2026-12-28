@@ -1,0 +1,14 @@
+{
+ "ia_all": "https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=91&session=2&department=all",
+ "ia_allga": "https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=all&session=0&department=all",
+ "ky_leaf": "https://apps.legislature.ky.gov/AgencyReports/IJC/AR/AG/MFR/index.html",
+ "ky_ijc": "https://apps.legislature.ky.gov/AgencyReports/IJC/index.html",
+ "ca_a": "https://agencyreports.ca.gov/search_public?combine=a",
+ "ca_node": "https://agencyreports.ca.gov/node/83128",
+ "ca_due2": "https://agencyreports.ca.gov/search_public?field_agencyreport_duedate_value%5Bmin%5D=2000-01-01&field_agencyreport_duedate_value%5Bmax%5D=2030-12-31",
+ "nj_api": "https://njleg.gov/api/legislativeReports",
+ "nj_api2": "https://pub.njleg.gov/api/legislativeReports",
+ "ut_detail": "https://le.utah.gov/AgencyRP/reportingDetail.jsp?rid=75",
+ "wv_get": "https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm?report_year=2025",
+ "wv_post2": {"url": "https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm", "data": {"agency_selected": "", "report_year": "2024", "submit": "Submit"}}
+}
