@@ -27,13 +27,18 @@ def allowed(url):
 
 
 rows = []
-for key, url in urls.items():
+for key, spec in urls.items():
+    url, data, tmo = (spec, None, 60) if isinstance(spec, str) else (spec["url"], spec.get("data"), spec.get("timeout", 60))
     ok = allowed(url)
     status, ctype, size, final, err = "", "", 0, "", ""
     if ok:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/json,*/*;q=0.8", "Accept-Encoding": "gzip"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            hdr = {"User-Agent": UA, "Accept": "text/html,application/json,*/*;q=0.8", "Accept-Encoding": "gzip"}
+            if data is not None:
+                hdr["Content-Type"] = "application/x-www-form-urlencoded"
+                hdr["X-Requested-With"] = "XMLHttpRequest"
+            req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data is not None else None, headers=hdr)
+            with urllib.request.urlopen(req, timeout=tmo) as r:
                 body = r.read()
                 if r.headers.get("Content-Encoding") == "gzip":
                     body = gzip.decompress(body)
