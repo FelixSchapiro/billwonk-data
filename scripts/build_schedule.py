@@ -76,7 +76,7 @@ def parse(page):
     return meetings
 
 
-# Senate committee meetings come from LIS's schedule service, which needs the free LIS key (LIS_API_KEY secret).
+# Senate meetings, caucuses and other public entries come from LIS's schedule service, which needs the free LIS key (LIS_API_KEY secret).
 # Parameter names aren't published; the reader tries the likely forms and logs what came back, for the first run to confirm.
 LIS = "https://lis.virginia.gov/Schedule/api/getschedulelistasync"
 
@@ -103,12 +103,10 @@ def lis_meetings():
         rows = body.get("Schedules") if isinstance(body, dict) else body
         print(f"schedule: LIS answered with {sorted(params)}: {len(rows or [])} items; fields {sorted(rows[0].keys()) if rows else []}")
         if rows:
-            for m in rows[:60]:  # public schedule entries, logged so the chamber rules can be checked
-                print("  lis:", str(m.get("ScheduleDate"))[:10], m.get("ScheduleTime"), "|", m.get("OwnerName"), "|", m.get("ScheduleType"), "|", str(m.get("Description") or "")[:70].replace("\n", " "), "| public" if m.get("IsPublic") else "| not public")
             break
     out = []
     for m in rows or []:
-        if m.get("IsCancelled"):
+        if m.get("IsCancelled") or m.get("IsPublic") is False:
             continue
         d = str(m.get("ScheduleDate") or "")[:10]
         if not re.match(r"\d{4}-\d{2}-\d{2}$", d):
@@ -116,22 +114,28 @@ def lis_meetings():
                 d = datetime.strptime(d, "%m/%d/%Y").date().isoformat()
             except ValueError:
                 continue
-        title = (m.get("OwnerName") or m.get("Description") or "").strip()
+        title = re.sub(r"\s+", " ", m.get("OwnerName") or "").strip()
+        desc = str(m.get("Description") or "")
+        bold = re.match(r"\s*<b>(.*?)</b>", desc, re.S)
+        if bold:
+            title = f"{title} {html.unescape(re.sub(r'<[^>]+>', '', bold.group(1))).strip()}" if title else html.unescape(bold.group(1)).strip()
+            desc = desc[bold.end():]
         if not title:
             continue
-        chamber = str(m.get("ChamberCode") or "")
-        if chamber == "S" and not title.lower().startswith("senate"):
-            title = f"Senate {title}"
-        if chamber == "H" or (not chamber and not title.lower().startswith("senate")):
-            continue  # House meetings already come from the House's own schedule
-        when = str(m.get("ScheduleTime") or "").strip()
-        out.append({"date": d, "time": when, "title": title, "location": (m.get("RoomDescription") or "").strip(),
-                    "kind": "Senate", "agenda": "", "id": f"lis-{m.get('ScheduleID') or ''}", "source": "LIS"})
+        link = re.search(r'href=["\'](https://[^"\']+)["\']', desc)
+        location = re.sub(r"\s+", " ", html.unescape(re.sub(r"<a\b.*?</a>|<[^>]+>", " ", desc, flags=re.S))).strip(" ,")
+        kind = "Caucus" if str(m.get("ScheduleType") or "").lower() == "caucus" else kind_of(title, location)
+        if kind in ("House", "Other") and link and "senate.virginia.gov" in link.group(1):
+            kind = "Senate"
+        out.append({"date": d, "time": re.sub(r"\s+", " ", str(m.get("ScheduleTime") or "")).strip(), "title": title,
+                    "location": location[:120], "kind": kind, "agenda": link.group(1) if link else "",
+                    "id": f"lis-{m.get('ScheduleID') or ''}", "source": "LIS"})
+    print(f"schedule: {len(out)} public entries from LIS")
     return out
 
 
 def merge(meetings, extra):
-    norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+    norm = lambda t: re.sub(r"[^a-z0-9]+", "", t.lower())
     have = {(m["date"], norm(m["title"])) for m in meetings}
     added = [m for m in extra if (m["date"], norm(m["title"])) not in have]
     return sorted(meetings + added, key=lambda m: (m["date"], m.get("time") or "")) if added else meetings
