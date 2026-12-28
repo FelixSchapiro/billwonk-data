@@ -134,11 +134,28 @@ def lis_meetings():
     return out
 
 
+def _words(t):
+    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 2 and w not in ("the", "and", "with", "for")}
+
+
+def _clock(t):
+    try:
+        return datetime.strptime(t.strip().upper(), "%I:%M %p").strftime("%H:%M")
+    except ValueError:
+        return "99:99"
+
+
 def merge(meetings, extra):
-    norm = lambda t: re.sub(r"[^a-z0-9]+", "", t.lower())
-    have = {(m["date"], norm(m["title"])) for m in meetings}
-    added = [m for m in extra if (m["date"], norm(m["title"])) not in have]
-    return sorted(meetings + added, key=lambda m: (m["date"], m.get("time") or "")) if added else meetings
+    """Adds LIS entries the House page doesn't already list. Same day, same or unknown time and mostly the same words counts as the same meeting."""
+    def same(a, b):
+        if a["date"] != b["date"] or (a.get("time") and b.get("time") and _clock(a["time"]) != _clock(b["time"])):
+            return False
+        x, y = _words(a["title"]), _words(b["title"])
+        return bool(x and y) and len(x & y) / len(x | y) >= 0.6
+    added = [m for m in extra if not any(same(m, h) for h in meetings)]
+    if not added:
+        return meetings
+    return sorted(meetings + added, key=lambda m: (m["date"], _clock(m.get("time") or "")))
 
 
 def main():
