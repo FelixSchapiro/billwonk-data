@@ -1,0 +1,34 @@
+name: State legislators' top donors
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Monthly. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "10 12 3 * *"
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "State codes (blank for all)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: state-donors
+  cancel-in-progress: false
+jobs:
+  donors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - run: pip install -q duckdb
+      - env:
+          STATES: ${{ inputs.states }}
+        run: python3 scripts/build_state_donors.py $(printf '%s' "$STATES" | tr -cd 'a-zA-Z ')
+      - if: always()
+        run: bash ci/publish.sh "Refresh state legislators' top donors" public/data/donors

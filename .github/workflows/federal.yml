@@ -1,0 +1,37 @@
+name: Refresh federal bills
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Every 6 hours. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "5 4,10,16,22 * * *"
+  workflow_dispatch:
+    inputs:
+      congresses:
+        description: "Congress numbers to rebuild, for example 118 (blank for the current one)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: refresh-federal
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - env:
+          CONGRESSES: ${{ inputs.congresses }}
+        run: python3 scripts/build_federal.py $(printf '%s' "$CONGRESSES" | tr -cd '0-9 ')
+      - continue-on-error: true
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+        run: python3 scripts/build_federal_extras.py
+      - if: always()
+        run: bash ci/publish.sh "Refresh federal bills" public/data cache/fed-votes.json

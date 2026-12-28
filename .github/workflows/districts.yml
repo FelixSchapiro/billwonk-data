@@ -1,0 +1,27 @@
+name: Refresh district profiles
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Monthly. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "20 11 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: districts
+  cancel-in-progress: false
+jobs:
+  districts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - run: python3 scripts/build_districts.py
+      - run: python3 scripts/build_state_profiles.py
+      - if: always()
+        run: bash ci/publish.sh "Refresh district profiles" public/data

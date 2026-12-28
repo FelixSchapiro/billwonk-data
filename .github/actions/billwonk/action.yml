@@ -1,0 +1,27 @@
+name: BillWonk data checkout
+description: Checks out BillWonk's published data next to these scripts.
+inputs:
+  token:
+    description: Token that can read and write BillWonk's data
+    required: true
+  sparse:
+    description: Paths of BillWonk's data this job needs
+    required: false
+    default: |
+      /public/data/
+      !/public/data/photos/
+      /cache/
+runs:
+  using: composite
+  steps:
+    - uses: actions/checkout@v4
+      with:
+        repository: FelixSchapiro/va-bill-tracker
+        token: ${{ inputs.token }}
+        path: .billwonk
+        fetch-depth: 1
+        sparse-checkout: ${{ inputs.sparse }}
+        sparse-checkout-cone-mode: false
+        persist-credentials: true
+    - shell: bash
+      run: bash ci/setup.sh

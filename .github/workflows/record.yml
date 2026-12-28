@@ -1,0 +1,40 @@
+name: Refresh Congressional Record links
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Weekday mornings, 8 AM ET. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "5 13 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: record
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          sparse: |
+            /public/data/record/
+            /public/data/us119/
+            /public/data/*.json
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache/crec-v2-*.json
+          key: crec-v2-${{ github.run_id }}
+          restore-keys: crec-v2-
+      - run: python3 scripts/build_record.py
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: cache/crec-v2-*.json
+          key: crec-v2-${{ github.run_id }}
+      - if: always()
+        run: bash ci/publish.sh "Refresh Congressional Record links" public/data/record

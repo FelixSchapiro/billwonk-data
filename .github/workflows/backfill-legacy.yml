@@ -1,0 +1,33 @@
+name: Backfill older Virginia sessions from legacy LIS
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  workflow_dispatch:
+    inputs:
+      first: { description: First year, default: "1994" }
+      last: { description: Last year, default: "2023" }
+permissions:
+  contents: read
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          sparse: |
+            /public/data/*.json
+            /public/data/[12][0-9][0-9][0-9][0-9]/
+            /cache/
+      - env:
+          FIRST: ${{ inputs.first }}
+          LAST: ${{ inputs.last }}
+        run: REDO=1 python3 scripts/backfill_legacy.py "$(printf '%s' "$FIRST" | tr -cd 0-9)" "$(printf '%s' "$LAST" | tr -cd 0-9)"
+      - if: always()
+        run: bash ci/publish.sh "Add older Virginia sessions from legacy LIS" public/data

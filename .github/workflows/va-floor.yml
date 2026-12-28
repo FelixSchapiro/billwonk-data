@@ -1,0 +1,41 @@
+name: Refresh Virginia floor record
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Three times a day during session (Jan-Mar), daily otherwise. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "50 12,17,22 * 1-3 *"
+    - cron: "50 11 * 4-12 *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: va-floor
+  cancel-in-progress: false
+jobs:
+  floor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          sparse: |
+            /public/data/*.json
+            /public/data/[12][0-9][0-9][0-9][0-9]/
+            /cache/
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache/va-floor.json
+          key: va-floor-${{ github.run_id }}
+          restore-keys: va-floor-
+      - run: python3 scripts/build_floor.py
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: cache/va-floor.json
+          key: va-floor-${{ github.run_id }}
+      - if: always()
+        run: bash ci/publish.sh "Refresh Virginia House floor record" public/data/floor

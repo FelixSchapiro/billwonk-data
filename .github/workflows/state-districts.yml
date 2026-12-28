@@ -1,0 +1,31 @@
+name: State district maps
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "Two-letter codes separated by spaces (blank = every state)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: state-districts
+  cancel-in-progress: false
+jobs:
+  maps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - run: pip install -q pyshp
+      - env:
+          STATES: ${{ inputs.states }}
+        run: python3 scripts/build_state_districts.py $(printf '%s' "$STATES" | tr -cd 'a-zA-Z ')
+      - if: always()
+        run: bash ci/publish.sh "Refresh state district maps" public/data/districts

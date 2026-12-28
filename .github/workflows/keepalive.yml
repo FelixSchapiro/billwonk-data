@@ -1,0 +1,26 @@
+name: Keep schedules running
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Monthly. GitHub turns off schedules in public repositories after 60 days without a commit, so this records the last check.
+  schedule:
+    - cron: "0 12 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          date -u +%Y-%m-%d > .last-check
+          git config user.name "bill-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .last-check
+          git diff --cached --quiet && exit 0
+          git commit -m "Monthly check"
+          git push

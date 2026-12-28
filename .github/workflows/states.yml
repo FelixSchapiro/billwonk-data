@@ -1,0 +1,91 @@
+name: Refresh state bills
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Jan-Jun (most legislatures in session): light states weekdays, medium Mon/Wed/Fri, heavy Tue/Fri. Jul-Dec: light Mon/Thu, medium Tue, heavy 1st and 15th. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "20 11 * 1-6 1-5"
+    - cron: "20 12 * 1-6 1,3,5"
+    - cron: "20 13 * 1-6 2,5"
+    - cron: "20 11 * 7-12 1,4"
+    - cron: "20 12 * 7-12 2"
+    - cron: "20 13 1,15 7-12 *"
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "State codes to rebuild, for example md ks (blank for all)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: refresh-states
+  cancel-in-progress: false
+jobs:
+  refresh:
+    # Two halves side by side, so slow sites in one half can't push the other past the time limit. Each half updates the site once.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - half: a
+            codes: "ak ar az ca co ct de fl ia id ks ky ma md ut"
+          - half: b
+            codes: "mn mo ms mt nc nd nh nj nm ny oh or pa sd tx wi wv wy"
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            cache/tx-*.json
+            cache/ma-*.json
+            cache/ky-*.json
+            cache/nc-votes-*.json
+            cache/ut-*.json
+          key: state-feeds-${{ matrix.half }}-${{ github.run_id }}
+          restore-keys: |
+            state-feeds-${{ matrix.half }}-
+            state-feeds-
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache/hist-*.json
+          key: state-hist-read-${{ github.run_id }}
+          restore-keys: state-hist-
+      - run: sudo apt-get install -y -qq mdbtools >/dev/null 2>&1 || true
+      - env:
+          INPUT_STATES: ${{ inputs.states }}
+          SCHED: ${{ github.event.schedule }}
+          CODES: ${{ matrix.codes }}
+          NY_SENATE_API_KEY: ${{ secrets.NY_SENATE_API_KEY }}
+          UT_LEGISLATURE_TOKEN: ${{ secrets.UT_LEGISLATURE_TOKEN }}
+        run: |
+          case "$SCHED" in
+            "20 11 "*) STATES="ak ar co ct fl id ks md ms mt nd nh nj nm or pa wi wv wy ny ut" ;;
+            "20 12 "*) STATES="az de ia mn mo" ;;
+            "20 13 "*) STATES="ca ky ma nc oh sd tx" ;;
+            *) STATES="$INPUT_STATES" ;;
+          esac
+          want=""
+          for c in $CODES; do
+            if [ -z "$(printf '%s' "$STATES" | tr -cd 'a-zA-Z')" ] || printf ' %s ' "$STATES" | grep -qi " $c "; then want="$want $c"; fi
+          done
+          if [ -z "$want" ]; then echo "Nothing for this half"; exit 0; fi
+          python3 scripts/build_states.py $want
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            cache/tx-*.json
+            cache/ma-*.json
+            cache/ky-*.json
+            cache/nc-votes-*.json
+            cache/ut-*.json
+          key: state-feeds-${{ matrix.half }}-${{ github.run_id }}
+      - if: always()
+        run: bash ci/publish.sh "Refresh state bills" public/data cache/states-report.json

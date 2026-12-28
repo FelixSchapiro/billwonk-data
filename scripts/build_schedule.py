@@ -1,0 +1,172 @@
+"""Build public/data/schedule.json from the House of Delegates meeting schedule.
+
+The House's public schedule (https://house.vga.virginia.gov/schedule/meetings) lists House,
+Senate-room and joint meetings, commissions and press events. Each meeting carries an
+"Add to Calendar" link whose query holds its title, place and start time, which is what we read.
+Key session dates come from the Division of Legislative Services 2027 calendar (HJ 30, tentative).
+"""
+import html, json, os, re, sys, urllib.parse, urllib.request
+from datetime import datetime, timezone
+
+OUT = os.path.join(os.path.dirname(__file__), "..", "public", "data", "schedule.json")
+URL = "https://house.vga.virginia.gov/schedule/meetings"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; personal bill tracker)"}
+
+KEY_DATES = [
+    ["2027-01-13", "Session convenes; prefiling ends at 10:00 AM"],
+    ["2027-01-15", "Last day to submit budget amendments"],
+    ["2027-01-22", "Bill cutoff for introducing bills and certain joint resolutions"],
+    ["2027-02-07", "Money committees finish action on the budget bills"],
+    ["2027-02-09", "Crossover"],
+    ["2027-02-11", "Houses of origin finish action on the budget bills"],
+    ["2027-02-17", "Last day to act on the other house's budget and revenue bills"],
+    ["2027-02-22", "Last day for committee action on remaining bills"],
+    ["2027-02-25", "Last day to act on remaining bills and appoint conferees"],
+    ["2027-02-27", "Session adjourns sine die"],
+    ["2027-03-29", "Last day for the Governor's action on legislation"],
+    ["2027-04-07", "Reconvened session (April 7 or April 14)"],
+    ["2027-07-01", "Enacted legislation takes effect"],
+]
+
+
+def kind_of(title, location):
+    t = f"{title} {location}".lower()
+    if "press conference" in t or "briefing room" in t:
+        return "Press"
+    if "caucus" in t:
+        return "Caucus"
+    if "convene" in t or "floor session" in t or "house chamber" in t and "session" in t:
+        return "Floor"
+    if title.lower().startswith("senate") or ("senate" in t and "joint" not in t and "house" not in title.lower()):
+        return "Senate"
+    if "joint" in t or "commission" in t or "council" in t:
+        return "Joint and commissions"
+    if "subcommittee" in t or "committee" in t or title.lower().startswith("house"):
+        return "House"
+    return "Other"
+
+
+def parse(page):
+    meetings = []
+    for sec in re.split(r'<section[^>]+aria-labelledby="date-', page)[1:]:
+        day = sec[:8]
+        try:
+            date = datetime.strptime(day, "%Y%m%d").date().isoformat()
+        except ValueError:
+            continue
+        for li in re.split(r'<li role="group"', sec)[1:]:
+            ics = re.search(r'href="(/schedule/meetings/invite\.ics\?[^"]+)"', li)
+            if not ics:
+                continue
+            q = urllib.parse.parse_qs(html.unescape(ics.group(1)).split("?", 1)[1])
+            title = (q.get("subject") or [""])[0].strip()
+            location = (q.get("location") or [""])[0].strip().rstrip(",")
+            tm = re.search(r'<p class="font-medium">\s*([^<]+?)\s*</p>', li)
+            when = html.unescape(tm.group(1)).strip() if tm else ""
+            agenda = re.search(r'href="(https://[^"]+)"[^>]*>\s*<span[^>]*>\s*Agenda', li)
+            mid = re.search(r'id="meeting-(\d+)-details"', li)
+            if not title:
+                continue
+            meetings.append({
+                "date": date, "time": re.sub(r"\s+", " ", when), "title": html.unescape(title),
+                "location": html.unescape(location), "kind": kind_of(title, location),
+                "agenda": agenda.group(1) if agenda and agenda.group(1).startswith("https://") else "",
+                "id": mid.group(1) if mid else "",
+            })
+    return meetings
+
+
+# Senate committee meetings come from LIS's schedule service, which needs the free LIS key (LIS_API_KEY secret).
+# Parameter names aren't published; the reader tries the likely forms and logs what came back, for the first run to confirm.
+LIS = "https://lis.virginia.gov/Schedule/api/getschedulelistasync"
+
+
+def lis_meetings():
+    key = os.environ.get("LIS_API_KEY", "").strip()
+    if not key:
+        return []
+    from datetime import date, timedelta
+    start, end = date.today() - timedelta(days=1), date.today() + timedelta(days=60)
+    tries = [{"startDate": start.isoformat(), "endDate": end.isoformat()},
+             {"startDate": start.strftime("%m/%d/%Y"), "endDate": end.strftime("%m/%d/%Y")},
+             {"sessionCode": os.environ.get("LIS_SESSION", "20271")}]
+    rows = None
+    for params in tries:
+        url = LIS + "?" + urllib.parse.urlencode(params)
+        try:
+            req = urllib.request.Request(url, headers={**UA, "WebAPIKey": key, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                body = json.loads(r.read().decode("utf-8-sig") or "{}")
+        except Exception as e:
+            print(f"schedule: LIS schedule with {sorted(params)} failed: {type(e).__name__} {getattr(e, 'code', '')}", file=sys.stderr)
+            continue
+        rows = body.get("Schedules") if isinstance(body, dict) else body
+        print(f"schedule: LIS answered with {sorted(params)}: {len(rows or [])} items; fields {sorted(rows[0].keys()) if rows else []}")
+        if rows:
+            break
+    out = []
+    for m in rows or []:
+        if m.get("IsCancelled"):
+            continue
+        d = str(m.get("ScheduleDate") or "")[:10]
+        if not re.match(r"\d{4}-\d{2}-\d{2}$", d):
+            try:
+                d = datetime.strptime(d, "%m/%d/%Y").date().isoformat()
+            except ValueError:
+                continue
+        title = (m.get("OwnerName") or m.get("Description") or "").strip()
+        if not title:
+            continue
+        chamber = str(m.get("ChamberCode") or "")
+        if chamber == "S" and not title.lower().startswith("senate"):
+            title = f"Senate {title}"
+        if chamber == "H" or (not chamber and not title.lower().startswith("senate")):
+            continue  # House meetings already come from the House's own schedule
+        when = str(m.get("ScheduleTime") or "").strip()
+        out.append({"date": d, "time": when, "title": title, "location": (m.get("RoomDescription") or "").strip(),
+                    "kind": "Senate", "agenda": "", "id": f"lis-{m.get('ScheduleID') or ''}", "source": "LIS"})
+    return out
+
+
+def merge(meetings, extra):
+    norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+    have = {(m["date"], norm(m["title"])) for m in meetings}
+    added = [m for m in extra if (m["date"], norm(m["title"])) not in have]
+    return sorted(meetings + added, key=lambda m: (m["date"], m.get("time") or "")) if added else meetings
+
+
+def main():
+    try:
+        with urllib.request.urlopen(urllib.request.Request(URL, headers=UA), timeout=90) as r:
+            page = r.read().decode("utf-8", "replace")
+    except Exception as e:
+        print("schedule: couldn't read the House schedule:", e, file=sys.stderr)
+        return
+    meetings = parse(page)
+    try:
+        meetings = merge(meetings, lis_meetings())
+    except Exception as e:  # the House schedule still publishes if LIS has trouble
+        print("schedule: Senate meetings skipped:", type(e).__name__, file=sys.stderr)
+    if not meetings:
+        print("schedule: no meetings parsed; leaving file as is", file=sys.stderr)
+        return
+    old = {}
+    if os.path.exists(OUT):
+        try:
+            old = json.load(open(OUT, encoding="utf-8"))
+        except Exception:
+            old = {}
+    data = {"source": URL, "keyDates": KEY_DATES, "meetings": meetings}
+    if {k: v for k, v in old.items() if k != "generated"} == data:
+        print(f"schedule: {len(meetings)} meetings, unchanged")
+        return
+    data["generated"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    json.dump(data, open(OUT, "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
+    print(f"schedule: {len(meetings)} meetings written")
+    with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as f:
+        f.write("changed=true\n")
+
+
+if __name__ == "__main__":
+    main()

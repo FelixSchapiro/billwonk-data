@@ -1,0 +1,26 @@
+name: Refresh reports
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Daily. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "35 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: reports
+  cancel-in-progress: false
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - run: python3 scripts/build_reports.py
+      - if: always()
+        run: bash ci/publish.sh "Refresh reports" public/data cache/reports-cache.json

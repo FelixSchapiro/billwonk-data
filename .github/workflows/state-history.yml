@@ -1,0 +1,49 @@
+name: State bill histories
+# Runs only on its schedule or by hand. Never on pull requests, so the keys can't reach outside code.
+on:
+  # Sundays Jan-Jun, monthly Jul-Dec, 5 minutes a state. Times are UTC; Eastern is UTC-5.
+  schedule:
+    - cron: "40 13 * 1-6 0"
+    - cron: "40 13 2 7-12 *"
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "State codes (blank for all)"
+        required: false
+        default: ""
+      secs:
+        description: "Seconds of reading per state"
+        required: false
+        default: "600"
+permissions:
+  contents: read
+concurrency:
+  group: state-history
+  cancel-in-progress: false
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache/hist-*.json
+          key: state-hist-${{ github.run_id }}
+          restore-keys: state-hist-
+      - env:
+          STATES: ${{ inputs.states }}
+          HIST_SECS: ${{ inputs.secs || '300' }}
+        run: python3 scripts/build_history.py $(printf '%s' "$STATES" | tr -cd 'a-zA-Z ')
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: cache/hist-*.json
+          key: state-hist-${{ github.run_id }}
+      - if: always()
+        run: bash ci/publish.sh "State bill histories" public/data
