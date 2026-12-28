@@ -1,0 +1,31 @@
+name: State legislative reports
+# Reports filed with other states' legislatures (agency reports, mandated reports). Runs only on its schedule or by hand.
+on:
+  # Twice a week, Monday and Thursday mornings. Times are UTC; Eastern is UTC-5. One site update per run.
+  schedule:
+    - cron: "40 14 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "State codes to read, for example ma vt (blank for every state)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: state-reports
+  cancel-in-progress: false
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+      - run: python3 scripts/build_state_reports.py ${{ github.event.inputs.states }}
+      - if: always()
+        run: bash ci/publish.sh "Refresh state reports" public/data "cache/streports-*.json"
