@@ -1,0 +1,18 @@
+{
+ "ia_a": "https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=91&session=2",
+ "ia_b": "https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=91&session=2&department=**ALL**",
+ "ia_c": "https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=ALL&department=**ALL**",
+ "ky_ag": "https://apps.legislature.ky.gov/AgencyReports/IJC/AR/AG/index.html",
+ "ky_chfs": "https://apps.legislature.ky.gov/AgencyReports/IJC/AR/CHFS/index.html",
+ "ca_q": "https://agencyreports.ca.gov/search_public?combine=report",
+ "ca_due": "https://agencyreports.ca.gov/search_public?field_agencyreport_duedate_value=2026",
+ "wv_2025": {"url": "https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm", "data": {"agency_selected": "", "report_year": "2025"}},
+ "wv_all": {"url": "https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm", "data": {"agency_selected": "", "report_year": ""}, "timeout": 150},
+ "co_xsp": "https://www.leg.state.co.us/library/reports.nsf/reports.xsp",
+ "nj_chunk": "https://njleg.gov/_next/static/chunks/pages/legislative-reports-81bae1c8368c2e1d.js",
+ "ut_sub": "https://le.utah.gov/AgencyRP/getReports.jsp?action=submitted&filter_agency=&filter_subject=&filter_recipient=",
+ "ut_over": "https://le.utah.gov/AgencyRP/getReports.jsp?action=overdue",
+ "ne_2015": {"url": "https://nebraskalegislature.gov/agencies/list_agency_reports.php", "data": {"AgencyID": "1", "Year": "2015"}},
+ "oh_2019": "https://lsc.ohio.gov/publications/monthly-agency-reports/2019",
+ "sc_full": "https://www.scstatehouse.gov/reports/reports.php"
+}
