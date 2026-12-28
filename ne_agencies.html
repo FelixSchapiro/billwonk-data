@@ -1,0 +1,943 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nebraska Legislature - View Agency Reports</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta charset="utf-8">
+    <meta name="description" content="Nebraska Legislature">
+    <meta name="author" content="LTC">
+	
+
+    <!-- Old Standard TT Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Old+Standard+TT:700,400,400italic" type="text/css">
+
+    <!-- Boostrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.1/css/all.css" crossorigin="anonymous">
+
+    <!-- Add to Calander -->
+    <link href="/css/addtocalendar.css" rel="stylesheet" type="text/css">
+
+    <!-- LTC CSS -->
+    <link rel="stylesheet" href="/css/bootstrap/style.css?v=2.0">
+
+        
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G1TBVHCCCT" nonce="bfdbd3ceb413a512b3d19aa6055f62be"></script>
+<script nonce="bfdbd3ceb413a512b3d19aa6055f62be">
+
+	(function(w,d,s,l,i){
+		w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+		var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+		j.async=true;
+		j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+		var n=d.querySelector('[nonce]');
+		n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));
+		f.parentNode.insertBefore(j,f);
+	})
+	(window,document,'script','dataLayer','G-G1TBVHCCCT');
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-G1TBVHCCCT');
+
+</script>
+<body>
+    <div id="top"></div>
+            <div class="view-back d-none d-sm-block"><i class="fas fa-arrow-circle-up fa-lg"></i></div>
+    <div class="container view-front">
+        <div class="row ltc-header">
+            <div class="col-md-2 ltc-header-left d-none d-md-block">
+                <i class="ltc-stateseal-sepia"></i>
+            </div>
+            <div class="col-md-8 ltc-header-middle text-center">
+                <h1 class="icons-ltc-sower2-icon">NEBRASKA LEGISLATURE</h1>
+                <h2>
+                    <em>
+                        <small>
+                            The official site of the <span class="nobreak">Nebraska Unicameral Legislature</span>
+                        </small>
+                    </em>
+                </h2>
+            </div>
+            <div class="col-md-2 ltc-header-right d-none d-md-block">
+                <i class="ltc-seal-sepia float-end"></i>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-4 col-md-2 nopadding">
+                                <div class="sidebar-nav sticky-top">
+    <nav class="navbar navbar-expand-sm navbar-default" role="navigation">
+        <div class="navbar-header">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i> 
+                <span class="navbar-brand mb-0 h2">MENU</span>
+            </button>
+        </div>
+        <div class="navbar-collapse collapse" id="navbarSupportedContent">
+            <ul class="nav nav-list flex-column">
+                <li class="active nav-item"><a href="/" class="nav-link icons-ltc-sower2-icon"> Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-wrap" data-bs-toggle="dropdown">Chamber Viewer <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/cv/view_bill.php">View Bills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/bills/">One Liners</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/laws/laws.php">Statutes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/calendar/dayview.php">Summary</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/calendar/hearings_range.php">Hearings</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/calendar/agenda.php">Agenda</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/calendar/dayview.php">Journal</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/fiscal.php">Budget</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/FloorDocs/Current/PDF/Rules/RuleBook.pdf" target="_blank">Rule Book</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/FloorDocs/Current/PDF/Constitution/constitution.pdf" target="_blank">Constitution</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Legislature <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/about/about.php">About<span class="sr-only"> The Nebraska State Legislature</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/budget_process.php">The Budget Process</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/history_unicameral.php">History of the Unicameral</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/lawmaking.php">Lawmaking in Nebraska</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/maps.php">Maps</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/blue-book.php">Nebraska Blue Book</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/on_unicameralism.php">On Unicameralism</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/photos.php">Photos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/pubs.php">Publications</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/sen_qualifications.php">Senator Qualifications</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/education/student_programs.php">Student Programs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about/testifying.php">Testifying at a Hearing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="http://update.legislature.ne.gov/" target="_blank">Unicameral Update</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/feature/visiting-capitol.php">Visiting the Capitol</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-wrap" data-bs-toggle="dropdown">Bills and Laws <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/bills/intro.php">Introduction</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/bills/">Search Bills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/laws/laws.php">Search Laws</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/print_on_demand/index.php">Print On Demand</a></li>
+                    </ul>
+                </li>
+                <li><a class="nav-link" href="/calendar/calendar.php" class="nav-item">Calendar</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Committees <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/committees/committees.php">About <span class="sr-only"> Standing and Special Committees</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="/committees/standing-committees.php">Standing Committees</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/committees/public-input.php">Public Input Options</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/committees/select-committees.php">Select &amp; Special Committees</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/committees/compact-commissions.php">Compact Commissions</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/calendar/hearings_range.php">Hearing Schedules</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/committeesurvey_view.php">Occupational Board Reform Act Survey Results</a></li>
+                    </ul>
+                </li>
+                                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle text-wrap" data-bs-toggle="dropdown">Legislative Divisions <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/divisions/clerk.php">Clerk of the Legislature</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/divisions/oversight.php">Legislative Oversight</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/divisions/fiscal.php">Legislative Fiscal Office</a></li>
+                        <li class="nav-item"><a class="nav-link" href="http://news.legislature.ne.gov/lrd/">Legislative Research Office</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/divisions/ombud.php">Public Counsel/Ombudsman</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="/divisions/clerk_histories.php">Legislative Histories</a></li>
+                <li class="nav-item"><a class="nav-link" href="/history_request">History Request</a></li>
+                <li class="nav-item"><a class="nav-link" href="/news/news.php">News</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Reports <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/reports/reports.php">Overview</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/agencies/view.php">Agencies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/committee.php">Committee</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/fiscal.php">Fiscal/Budget</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/research.php">General Research</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/interim.php">Interim Studies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/lobby.php">Lobbyist Registration</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/oversight.php">Legislative Oversight</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/public_counsel.php">Public Counsel</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/reports/revisor.php">Revisor of Statutes</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Senators <i class="fas fa-caret-right float-sm-end ps-3 ps-sm-0"></i></a>
+                    <ul class="drop-list dropdown-menu">
+                        <li class="nav-item"><a class="nav-link" href="/senators/senator_list.php">Senators' Landing Pages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/senators/senators.php">Senators' Duties</a></li>
+                        <li class="nav-item"><a class="nav-link" href="http://news.legislature.ne.gov/speaker/">Speaker</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/senators/senator_find.php">Find your Senator</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/senators/picture_list.php">Photos</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="/session/session_info.php">Session Information</a></li>
+                <li class="nav-item"><a class="nav-link" href="/transcripts/">Transcripts</a></li>
+                <hr class="my-0" />
+                <li class="nav-item"><a class="nav-link" href="/feature/agencies.php">For Agencies</a></li>
+                <li class="nav-item"><a class="nav-link" href="/feature/citizen.php">For Citizens</a></li>
+                <li class="nav-item"><a class="nav-link" href="/feature/journalist.php">For Journalists</a></li>
+                <li class="nav-item"><a class="nav-link" href="/feature/lobbyists.php">For Lobbyists</a></li>
+                <li class="nav-item"><a class="nav-link" href="/feature/teach.php">For Students and Teachers</a></li>
+            </ul>
+        </div><!-- /.navbar-collapse -->
+    </nav>
+</div>
+            </div>
+                        	<div class="col-sm-8 col-md-10 ltc-col-middle">
+										<div class="main-content">
+						
+<h1>View Agency Reports</h1>
+<p class="d-none d-sm-block"><a href="/reports/reports.php">Return to Reports</a></p>
+<p class="d-block d-sm-none"><a class="btn btn-sm btn-leg w-100" href="/reports/reports.php">Return to Reports</a></p>
+<div class="row justify-content-center">
+    <div class="col-auto">
+        <form role="form" class="form-inline">
+            <div class="input-group input-group-sm">
+                <select class="ltc-custom form-select" name="Agency" id="AgencySelection">
+                    <option value="" selected>Select Filing Agency To View Reports</option>
+                                            <option value="0"></option>
+                                            <option value="1">*All Agencies</option>
+                                            <option value="2">*All Community Boards</option>
+                                            <option value="3">*Contracted Auditor</option>
+                                            <option value="4">*Each Applicant Awarded a Grant under section 43-3719</option>
+                                            <option value="7">*Each department/agency submitting comprehensive capital facilities plans</option>
+                                            <option value="5">*Each Learning Community</option>
+                                            <option value="6">*Each Natural Resource District</option>
+                                            <option value="8">*Gift recipients</option>
+                                            <option value="132">*Juvenile Facilities</option>
+                                            <option value="9">*National Evaluator</option>
+                                            <option value="10">*Natural Resource Districts</option>
+                                            <option value="11">*State Agency which Administers Public Benefits</option>
+                                            <option value="12">*State Officers</option>
+                                            <option value="13">Administrative Services, Department of</option>
+                                            <option value="113">Aeronautics, Department of - Merged into Department of Transportation</option>
+                                            <option value="14">Agriculture, Department of</option>
+                                            <option value="15">Arts Council, Nebraska</option>
+                                            <option value="16">Attorney General</option>
+                                            <option value="17">Auditor of Public Accounts</option>
+                                            <option value="114">Banking and Finance</option>
+                                            <option value="18">Barber Examiners, Board of</option>
+                                            <option value="19">Beginning Farmer Board</option>
+                                            <option value="121">Behavioral Health Education Center</option>
+                                            <option value="138">Biosciences Steering Committee</option>
+                                            <option value="20">Blind and Visually Impaired, Commission for the</option>
+                                            <option value="21">Board of Directors</option>
+                                            <option value="125">Board of Engineers and Architects</option>
+                                            <option value="179">Board of Examiners for Land Surveyors</option>
+                                            <option value="141">Board of Public Accountancy</option>
+                                            <option value="22">Capitol Environs Commission, Nebraska State</option>
+                                            <option value="23">Carbon Sequestration Advisory Committee</option>
+                                            <option value="153">Central Community College</option>
+                                            <option value="24">Child Advocacy Center</option>
+                                            <option value="25">Child Death Review Team, State</option>
+                                            <option value="164">Child Welfare Practice Model Work Group</option>
+                                            <option value="26">Childrens Behavioral Health Oversight Committee</option>
+                                            <option value="27">Childrens Commission, Nebraska</option>
+                                            <option value="172">City of Columbus</option>
+                                            <option value="173">City of Hastings</option>
+                                            <option value="169">City of Kearney</option>
+                                            <option value="126">City of Lincoln</option>
+                                            <option value="148">City of Omaha</option>
+                                            <option value="150">City of Sidney</option>
+                                            <option value="28">Clerk of the Legislature</option>
+                                            <option value="123">Climate Assessment Response Committee</option>
+                                            <option value="181">Commission on African American Affairs</option>
+                                            <option value="30">Commissioner of Labor</option>
+                                            <option value="31">Community Correction Division</option>
+                                            <option value="128">Community Garden Task Force</option>
+                                            <option value="32">Comprehensive Health Insurance Pool</option>
+                                            <option value="33">Conservation Corporation, Nebraska</option>
+                                            <option value="34">Coordinating Commission for Postsecondary Education</option>
+                                            <option value="35">Correctional Services, Department of</option>
+                                            <option value="106">Court Appointed Special Advocate Association, Nebraska</option>
+                                            <option value="142">Creighton University</option>
+                                            <option value="107">Crime Commission</option>
+                                            <option value="36">Crop Improvement Association, Nebraska</option>
+                                            <option value="37">Dairymens Association, Nebraska</option>
+                                            <option value="38">Deaf and Hard of Hearing, Commission for the</option>
+                                            <option value="122">Dry Bean Commission, Nebraska</option>
+                                            <option value="39">Early Childhood Interagency Coordinating Council, Nebraska</option>
+                                            <option value="40">Economic Development, Department of</option>
+                                            <option value="119">Education Committee</option>
+                                            <option value="41">Education, Department of</option>
+                                            <option value="42">Education, State Board of</option>
+                                            <option value="43">Educational Lands and Funds, Board of</option>
+                                            <option value="176">Educational Service Unit Coordinating Council</option>
+                                            <option value="44">Emergency Mangement Agency</option>
+                                            <option value="45">Emergency Medical Services, Board of</option>
+                                            <option value="46">Energy Office, Nebraska</option>
+                                            <option value="145">Environment and Energy, Nebraska Department of </option>
+                                            <option value="47">Environmental Quality, Department of</option>
+                                            <option value="118">Environmental Trust, Nebraska</option>
+                                            <option value="48">Equal Opportunity Commission</option>
+                                            <option value="49">Ethanol Board, Nebraska</option>
+                                            <option value="109">Fire Marshal, Nebraska State</option>
+                                            <option value="163">First Regiment Nebraska Volunteer Infantry at Fort Donelson Committee</option>
+                                            <option value="50">Foster Care Review Office</option>
+                                            <option value="51">Game and Parks Commission</option>
+                                            <option value="52">Geographic Information Systems Council</option>
+                                            <option value="53">Government, Military and Veterans Affairs Committee</option>
+                                            <option value="54">Governor</option>
+                                            <option value="55">Health and Human Services Committee</option>
+                                            <option value="56">Health and Human Services, Department of</option>
+                                            <option value="157">Health Information Technology Board</option>
+                                            <option value="57">Home Economics Assocation of Organized Agriculture, Nebraska</option>
+                                            <option value="58">Horticultural Society, State</option>
+                                            <option value="59">Human Trafficking, Task force</option>
+                                            <option value="60">Information Management Services Administrator</option>
+                                            <option value="61">Information Technology Commission, Nebraska</option>
+                                            <option value="177">Infrastructure Review Task Force</option>
+                                            <option value="62">Inspector General of Nebraska Child Welfare</option>
+                                            <option value="131">Inspector General of the Nebraska Correctional System</option>
+                                            <option value="63">Insurance, Department of</option>
+                                            <option value="136">Intergenerational Poverty Task Force</option>
+                                            <option value="64">Invasive Species Council, Nebraska</option>
+                                            <option value="65">Investment Council</option>
+                                            <option value="67">Judicial Resources Commission</option>
+                                            <option value="68">Labor, Department of</option>
+                                            <option value="69">Law Enforcement and Criminal Justice, Commission on</option>
+                                            <option value="70">Learning Community Coordinating Council</option>
+                                            <option value="71">Legislative Auditor</option>
+                                            <option value="72">Legislative Council</option>
+                                            <option value="73">Legislative Performance Audit Committee</option>
+                                            <option value="171">Legislature's Planning Committee</option>
+                                            <option value="74">Livestock Feeders and Breeders Association, Nebraska</option>
+                                            <option value="155">Metropolitan Community College</option>
+                                            <option value="151">Mid-Plains Community College</option>
+                                            <option value="76">Military and Veterans Affairs Committee</option>
+                                            <option value="77">Motor Vehicles, Department of</option>
+                                            <option value="78">Natural Resources, Department of</option>
+                                            <option value="147">Nebraska Board of Geologists</option>
+                                            <option value="161">Nebraska Brand Committee</option>
+                                            <option value="168">Nebraska Broadband Office</option>
+                                            <option value="133">Nebraska Dairy Industry Development Board</option>
+                                            <option value="66">Nebraska Investment Finance Authority</option>
+                                            <option value="124">Nebraska Liquor Control Commission</option>
+                                            <option value="160">Nebraska One-Call Board of Directors</option>
+                                            <option value="170">Nebraska Racing and Gaming Commission</option>
+                                            <option value="112">Nebraska Real Estate Commission</option>
+                                            <option value="140">Nebraska Real Property Appraiser Board</option>
+                                            <option value="165">Nebraska Sentencing Reform Task Force</option>
+                                            <option value="143">Nebraska Sesquicentennial Commission</option>
+                                            <option value="146">Nebraska State Board of Landscape Architects</option>
+                                            <option value="29">Nebraska State College System</option>
+                                            <option value="130">Nebraska State Historical Society</option>
+                                            <option value="159">Nebraska Statewide Workforce and Educational Reporting System</option>
+                                            <option value="149">Nebraska Stem Cell Research Advisory Committiee</option>
+                                            <option value="117">NEMA</option>
+                                            <option value="167">Next-Generation 911 Service Contractor</option>
+                                            <option value="137">Niobrara Council</option>
+                                            <option value="162">North Omaha Turnback Tax Grant Committee</option>
+                                            <option value="154">Northeast Community College</option>
+                                            <option value="129">Office of Public Guardian</option>
+                                            <option value="178">Omaha Inland Port Authority</option>
+                                            <option value="156">Omaha School Employees' Retirement System (OSERS)</option>
+                                            <option value="127">Parole Board</option>
+                                            <option value="79">Poultry Improvement Association, Nebraska</option>
+                                            <option value="80">Power Review Board</option>
+                                            <option value="166">Primary Care Investment Council</option>
+                                            <option value="120">PromiseShip</option>
+                                            <option value="82">Public Counsel</option>
+                                            <option value="83">Public Employees Retirement Board</option>
+                                            <option value="84">Public Service Commission</option>
+                                            <option value="85">Records Board, Nebraska State</option>
+                                            <option value="86">Regents, Board of</option>
+                                            <option value="87">Retirement Plans, Administrator of</option>
+                                            <option value="88">Retirement Systems Committee, Nebraska</option>
+                                            <option value="89">Revenue, Department of</option>
+                                            <option value="90">Revisor of Statutes</option>
+                                            <option value="91">Riparian Vegetation Management Task Force</option>
+                                            <option value="92">Risk Manager</option>
+                                            <option value="93">Roads, Department of - Renamed Department of Transportation</option>
+                                            <option value="144">Rural Broadband Task Force</option>
+                                            <option value="175">School Financing Review Commission</option>
+                                            <option value="94">Secretary of State</option>
+                                            <option value="111">Southeast Community College</option>
+                                            <option value="180">State Electrical Division</option>
+                                            <option value="95">State Fair Board, Nebraska</option>
+                                            <option value="97">State Patrol, Nebraska</option>
+                                            <option value="98">State Treasurer</option>
+                                            <option value="99">Supreme Court</option>
+                                            <option value="135">Task Force on Behavioral and Mental Health</option>
+                                            <option value="100">Tax Rate Review Committee</option>
+                                            <option value="134">The Venture Development and Innovation Task Force</option>
+                                            <option value="101">Title IV-E Demonstration Project Committee</option>
+                                            <option value="139">Transportation, Department of - Formerly Dept. of Roads</option>
+                                            <option value="103">Uniform State Laws, Commission on</option>
+                                            <option value="108">University of Nebraska</option>
+                                            <option value="104">University of Nebraska Medical Center</option>
+                                            <option value="116">Veterans Affairs, Department Of</option>
+                                            <option value="174">Water, Energy, Environment, Department of</option>
+                                            <option value="152">Western Nebraska Community College</option>
+                                            <option value="105">Western Nebraska Organized Agriculture Association</option>
+                                            <option value="110">Workers Compensation Court, Nebraska</option>
+                                    </select>
+                <label class="sr-only" for="AgencySelection">Select Filing Agency To View Reports</label>
+                <label class="sr-only" for="YearValue"></label>
+                <select class="ltc-custom form-select" name="Year" id="YearValue">
+                    <option value="All">All Years</option>
+                                            <option selected>2026</option>
+                                            <option >2025</option>
+                                            <option >2024</option>
+                                            <option >2023</option>
+                                            <option >2022</option>
+                                            <option >2021</option>
+                                            <option >2020</option>
+                                            <option >2019</option>
+                                            <option >2018</option>
+                                            <option >2017</option>
+                                            <option >2016</option>
+                                            <option >2015</option>
+                                            <option >2014</option>
+                                            <option >2013</option>
+                                            <option >2012</option>
+                                            <option >2011</option>
+                                            <option >2010</option>
+                                            <option >2009</option>
+                                            <option >2008</option>
+                                            <option >2007</option>
+                                            <option >2006</option>
+                                            <option >69</option>
+                                    </select>
+                <button class="btn btn-light btn-clear" role="button" type="button" id="ViewReportList" value="Select Year" /><span class="sr-only">Search</span><i class="fas fa-search"></i></button>
+            </div>
+        </form>
+    </div>
+</div>
+<div id="ReportContent"><!-- Where the Agency report is displayed --></div>
+<hr />
+<label id="statModalLabel" class="sr-only">Public Counsel Statutes</label>
+<div class="modal fade" id="statModal" tabindex="-1" role="dialog" aria-labelledby="statModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+        </div>
+    </div>
+</div>
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <div class="card mb-2">
+            <div class="card-header leg-header">
+                Recently Filed Reports
+            </div>
+            <div class="table-responsive">
+                <table class="table table-condensed table-striped mb-0">
+                                            <thead>
+                            <tr class="bg-white">
+                                <th class="border-bottom-0">Statute</th>
+                                <th class="border-bottom-0">Report</th>
+                                <th class="border-bottom-0">Date Filed</th>
+                            </tr>
+                        </thead>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=79-760.03">79-760.03</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Education__Department_of/167_20261228-162725.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Quality Education Accountability Act</a></li>
+                                        <li><small>Education, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 28, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=71-4746 ">71-4746 </a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Education__Department_of/797_20261228-152915.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Language and Literacy Developmental Milestones</a></li>
+                                        <li><small>Education, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 28, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=79-760.07">79-760.07</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Education__Department_of/778_20261228-095545.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Priority School Report</a></li>
+                                        <li><small>Education, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 28, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=79-1103">79-1103</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Education__Department_of/175_20261228-090647.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Early Childhood Education Grant Program</a></li>
+                                        <li><small>Education, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 28, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=84-904">84-904</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Revenue__Department_of/945_20261223-152224.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Department of Revenue Regulation Review</a></li>
+                                        <li><small>Revenue, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 23, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                            <a href="http://nebraskalegislature.gov/bills/view_bill.php?DocumentID=37320" target="_blank"><span class="sr-only">View </span>LB294 (2019)</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/University_of_Nebraska_Medical_Center/709_20261223-150119.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Pediatric Cancer Research Group Report</a></li>
+                                        <li><small>University of Nebraska Medical Center</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 23, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=66-4,144">66-4,144</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Transportation__Department_of_-_Formerly_Dept__of_Roads/660_20261223-145104.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Variable Excise Tax Report</a></li>
+                                        <li><small>Transportation, Department of - Formerly Dept. of Roads</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 23, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=71-2489">71-2489</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/739_20261223-093154.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Opioid Prevention Funds</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 23, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                            <a href="http://nebraskalegislature.gov/bills/view_bill.php?DocumentID=43768" target="_blank"><span class="sr-only">View </span>LB380 (2021)</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Creighton_University/796_20261223-091201.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Nebraska Tobacco Settlement Biomedical Research Development Fund</a></li>
+                                        <li><small>Creighton University</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 23, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=71-3407">71-3407</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/836_20261223-082550.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Maternal Death Review Team Annual Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 23, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=71-3407">71-3407</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/427_20261222-161105.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Child Death Review Team Annual Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=68-1207.01">68-1207.01</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/538_20261222-160307.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Child Welfare and Juvenile Services Caseloads Annual Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=43-405">43-405</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/488_20261222-155452.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Office of Juvenile Services Annual Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=43-1904">43-1904</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/574_20261222-154732.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> NCAPF Annual Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=43-1905">43-1905</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/53_20261222-152534.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Receipts and disbursements of funds made through the Nebraska Child Abuse Prevention Fund Board</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=68-1530">68-1530</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/804_20261222-151339.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Family Support Program Annual Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=68-949">68-949</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Health_and_Human_Services__Department_of/862_20261222-150742.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Unspent Nursing Facility Appropriations Report</a></li>
+                                        <li><small>Health and Human Services, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=79-1103">79-1103</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Education__Department_of/625_20261222-123210.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Sixpence (Early Childhood Endowment)</a></li>
+                                        <li><small>Education, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 22, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=84-901.03">84-901.03</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Labor__Department_of/658_20261221-102157.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Index of Rules and Guidance Documents</a></li>
+                                        <li><small>Labor, Department of</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 21, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=84-901.03">84-901.03</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Nebraska_Real_Property_Appraiser_Board/654_20261221-064059.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Index of Rules and Guidance Documents</a></li>
+                                        <li><small>Nebraska Real Property Appraiser Board</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 21, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=43-2404.02">43-2404.02</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Crime_Commission/565_20261218-120318.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Community-based Juvenile Services Aid Program Annual Report</a></li>
+                                        <li><small>Crime Commission</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 18, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=81-2606 ">81-2606 </a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Commission_on_African_American_Affairs/944_20261218-085857.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> African American Affairs Commission Annual Report</a></li>
+                                        <li><small>Commission on African American Affairs</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 18, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=49-904">49-904</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Uniform_State_Laws__Commission_on/80_20261216-145927.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Account of transactions, advice and recommendations for legislation</a></li>
+                                        <li><small>Uniform State Laws, Commission on</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 16, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=71-8613">71-8613</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Blind_and_Visually_Impaired__Commission_for_the/141_20261216-122351.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Annual report to the Clerk of the Legislature</a></li>
+                                        <li><small>Blind and Visually Impaired, Commission for the</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 16, 2026
+                                </td>
+                            </tr>
+                                                    <tr>
+                                <td class="py-1">
+                                                                                                                    <a data-bs-toggle="modal" data-bs-target="#statModal" href="find_stat.php?statute=30-4111">30-4111</a>
+                                                                    </td>
+                                <td class="py-1">
+                                    <ul class="fa-ul mb-0">
+                                        <li><a href="/FloorDocs/109/PDF/Agencies/Office_of_Public_Guardian/560_20261216-095128.pdf" target="_blank"><i class="far fa-li fa-file-pdf"></i> Annual Report</a></li>
+                                        <li><small>Office of Public Guardian</small></li>
+                                    </ul>
+                                </td>
+                                <td class="py-1">
+                                    December 16, 2026
+                                </td>
+                            </tr>
+                                                            </table>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="d-flex justify-content-center">
+    <p class="mb-1">Showing 1-25 of 4702 reports</p>
+</div>
+<nav class="d-flex justify-content-center">
+    <ul class="pagination pagination-sm">
+        <li class="page-item disabled"><a class="page-link" href="/agencies/view.php?offset=0">First</a></li>
+        <li class="page-item disabled">
+            <a class="page-link" .><i class="fas fa-chevron-left"></i><span class="sr-only">Previous</span></a>
+        </li>
+                                            <li class="page-item active" ><a class="page-link" href="/agencies/view.php?offset=0"><span class="sr-only">View Page </span>1</a></li>
+                                                <li class="page-item" ><a class="page-link" href="/agencies/view.php?offset=25"><span class="sr-only">View Page </span>2</a></li>
+                                                <li class="page-item" ><a class="page-link" href="/agencies/view.php?offset=50"><span class="sr-only">View Page </span>3</a></li>
+                                                <li class="page-item" ><a class="page-link" href="/agencies/view.php?offset=75"><span class="sr-only">View Page </span>4</a></li>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <li class="page-item"><a class="page-link" href="#">...</a><li>        <li class="page-item">
+            <a class="page-link" href="/agencies/view.php?offset=25"><i class="fas fa-chevron-right"></i><span class="sr-only">Next</spaƒn></a>
+        </li>
+        <li class="page-item"><a class="page-link" href="/agencies/view.php?offset=4700">Last</a></li>
+    </ul>
+</nav>
+
+					</div>
+				</div>
+                    </div>
+        <div class="back_top d-done" id="bottom_top"><a class="btn btn-leg" href="#top"><i class="fas fa-angle-double-up"></i></a></div>
+        <div class="row ltc-footer ltc-footer-top pl-4 justify-content-between">
+            <div class="col-md-3 offset-md-2 col-sm-6">
+                <a href="/faq/faq.php"><i class="fas fa-question-circle"></i> Frequent Questions</a>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <a href="/about/ada.php"><i class="fas fa-info-circle"></i> Americans with Disabilities Act Notice</a>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <a href="/contact/privacy.php"><i class="fas fa-lock"></i> Privacy Policy</a>
+            </div>
+            <div class="col-md-3 offset-md-2 col-sm-6">
+                <a href="/about/glossary.php"><i class="fas fa-book"></i> Glossary of Terms</a>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <a href="/contact/email_form.php"><i class="fas fa-pencil-alt"></i> Contact Us</a>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <a href="/contact/disclaimer.php"><i class="fas fa-exclamation-circle"></i> Disclaimer</a>
+            </div>
+        </div>
+        <div class="row ltc-footer ltc-footer-bottom">
+            <div class="col-sm-6 text-center">
+                <i class="icons-ltc-nebraska-star-icon"> OFFICIAL NEBRASKA <span class="nobreak">GOVERNMENT WEBSITE</span></i>
+            </div>
+            <div class="col-sm-6 text-center">
+                <i class="ltc-copyright">Copyright © Nebraska Legislature, <span class="nobreak">all rights reserved.</span></i>
+            </div>
+        </div>
+    </div>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.0.min.js" integrity="sha256-xNzN2a4ltkB44Mc/Jz3pT4iU1cmeR0FkXs4pru/JxaQ=" crossorigin="anonymous" nonce="bfdbd3ceb413a512b3d19aa6055f62be"></script>
+
+    <!-- Bootstrap JavaScript bundle includes popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous" nonce="bfdbd3ceb413a512b3d19aa6055f62be"></script>
+
+
+    <!-- Fontastic -->
+    <!-- don't think this is used, is slow to load -->
+    <!--<script src="//fontastic.s3.amazonaws.com/bfHMd9cfxMxBkEW5T2yGx7/icons.js"></script>-->
+
+    <!-- stickytableheaders jQuery plugin -->
+    <script src="/js/bootstrap/stickytableheaders.min.js" nonce="bfdbd3ceb413a512b3d19aa6055f62be"></script>
+	
+<script type="text/javascript" nonce="bfdbd3ceb413a512b3d19aa6055f62be">
+$(document).ready(function() {
+    $("#YearSelection").hide();
+    $("#ReportList").hide();
+    $("#AgencySelection").change(function() {
+        $("#ReportList").hide();
+        if ($("#AgencySelection").val() == "") {
+            $("#YearSelection").hide();
+        } else {
+            $("#YearSelection").show();
+        }
+    });
+
+    $("#ViewReportList, #xs-ViewReportList").click(function() {
+        runReportInfo();
+    });
+
+    function runReportInfo() {
+        $("#ReportList").show();
+        var agencyid = $("#AgencySelection").val();
+        var year = $("#YearValue").val();
+        $.ajax({
+            url: "list_agency_reports.php",
+            type: "POST",
+            data: {
+                AgencyID: agencyid,
+                Year: year
+            },
+            cache: false,
+            success: function(html) {
+                $("#ReportContent").html(html);
+            }
+        });
+    }
+    $("#statModal").on("show.bs.modal", function(e) {
+        var link = $(e.relatedTarget);
+        $(this).find(".modal-content").load(link.attr("href"));
+    });
+});
+</script>
+
+    <script nonce="bfdbd3ceb413a512b3d19aa6055f62be">
+        $(document).ready(function () {
+                        
+            // view/hide the background image when clicking the arrow
+            $('.view-back').click( function() {
+                var self = this;
+                $('.view-front').slideToggle('slow', function() {
+                    $(self).find('i').toggleClass('fa-arrow-circle-up fa-arrow-circle-down');
+                });
+            });
+        });
+        $('#mapModal').on('show.bs.modal', function (e) {
+            e.relatedTarget.blur();
+        });
+        $(document).scroll(function() {
+            var y = $(this).scrollTop();
+            if($(window).width() > 576){
+                if (y > 700) {
+                    $('#bottom_top').fadeIn(800);
+                } else {
+                    $('#bottom_top').fadeOut(800);
+                }
+            }
+        });
+        $(".back_top a[href^='#']").on('click', function(e){
+            e.preventDefault();
+            $('html, body').animate({
+                scrollTop: $("#top").offset().top
+            }, 1250);
+        });
+        // google analytics event tracking for submitted search forms
+                // google analytics event tracking for clicked pdf links
+                // makes table headers sticky when the table is longer than the window height
+        $("table").stickyTableHeaders();
+
+        $(document).on('click','li',function(){
+
+        });
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/add-to-calendar-button@2" async defer></script>
+</body>
+</html>

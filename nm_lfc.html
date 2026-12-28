@@ -1,0 +1,754 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>
+	Legislative Finance Committee - New Mexico Legislature
+</title><link href="/Content/css?v=cUg5-MMViQqEs_YL2OMy5MuIBxWJlZhtcr11XxqzgVQ1" rel="stylesheet"/>
+<link href="../../favicon.ico?v=1" rel="shortcut icon" type="image/x-icon" /><meta name="google-site-verification" content="kIaN-zm0G27sjSZ51sPSO18BHZ7cCqFoYrRjLwYxz4Y" />
+    <style>
+        #reciteme-button {
+            /* Button Styling and Placement */
+            background: #00344c;
+            width: 60px;
+            height: 60px;
+            bottom: 14px;
+            right: 14px;
+            position: fixed;
+            border-radius: 50%;
+            z-index: 100;
+            cursor: pointer;
+        }
+
+            #reciteme-button:hover {
+                /* Hover Color */
+                background: #e9322e;
+            }
+
+            #reciteme-button img {
+                /** Button Image Size */
+                width: 50px;
+                height: 50px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+
+        #announcement-banner {
+            background-color: #ffcc00;
+            color: #000;
+            padding: 20px;
+            font-weight: bold;
+            border-bottom: 2px solid #ccc;
+        }
+        /* Announcement Banner */
+    </style>
+
+
+
+</head>
+<body>
+    <form method="post" action="./Default" id="ctl01">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="../../Scripts/jquery-3.4.1.min.js" type="text/javascript"></script>
+<script src="/bundles/MsAjaxJs?v=c42ygB2U07n37m_Sfa8ZbLGVu4Rr2gsBo7MvUEnJeZ81" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="../../Scripts/respond.js" type="text/javascript"></script>
+<script src="../../Scripts/bootstrap.min.js" type="text/javascript"></script>
+<script src="../../Scripts/FooTable/footable.min.js" type="text/javascript"></script>
+<script src="/bundles/WebFormsJs?v=AAyiAYwMfvmwjNSBfIMrBAqfU5exDukMVhrRuZ-PDU01" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C530BF74" />
+        
+        <script>
+            (function (i, s, o, g, r, a, m) {
+                i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                    (i[r].q = i[r].q || []).push(arguments)
+                }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                    m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+            })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+            ga('create', 'UA-70773781-1', 'auto');
+            ga('send', 'pageview');
+        </script>
+        <!-- Recite Me code -->
+        <script type="text/javascript">
+            // Location of your button image:
+            var buttonSrc = '/images/reciteme_button.png';
+        </script>
+        <script type="text/javascript">
+            var serviceUrl = "//api.reciteme.com/asset/js?key=";
+            var serviceKey = "88137f490c474af25e9769770e124fc311560d88";
+            var options = {};  // Options can be added as needed
+            var autoLoad = false;
+            var enableFragment = "#reciteEnable";
+            var loaded = [], frag = !1; window.location.hash === enableFragment && (frag = !0); function loadScript(c, b) { var a = document.createElement("script"); a.type = "text/javascript"; a.readyState ? a.onreadystatechange = function () { if ("loaded" == a.readyState || "complete" == a.readyState) a.onreadystatechange = null, void 0 != b && b() } : void 0 != b && (a.onload = function () { b() }); a.src = c; document.getElementsByTagName("head")[0].appendChild(a) } function _rc(c) { c += "="; for (var b = document.cookie.split(";"), a = 0; a < b.length; a++) { for (var d = b[a]; " " == d.charAt(0);) d = d.substring(1, d.length); if (0 == d.indexOf(c)) return d.substring(c.length, d.length) } return null } function loadService(c) { for (var b = serviceUrl + serviceKey, a = 0; a < loaded.length; a++) if (loaded[a] == b) return; loaded.push(b); loadScript(serviceUrl + serviceKey, function () { "function" === typeof _reciteLoaded && _reciteLoaded(); "function" == typeof c && c(); Recite.load(options); Recite.Event.subscribe("Recite:load", function () { Recite.enable() }) }) } "true" == _rc("Recite.Persist") && loadService(); if (autoLoad && "false" != _rc("Recite.Persist") || frag) document.addEventListener ? document.addEventListener("DOMContentLoaded", function (c) { loadService() }) : loadService();
+
+            // Floating Button:
+            function _reciteLoaded() {
+                if (reciteMeButton && reciteMeButton.parentNode) {
+                    reciteMeButton.parentNode.removeChild(reciteMeButton);
+                }
+            }
+
+            var reciteMeButton;
+            function _createReciteButton() {
+                var buttonParentSelector = 'body';
+                var buttonContainer = document.createElement("div");
+                var buttonImage = document.createElement("img");
+                var buttonAlt = "Launch Recite Me Accessibility and Language Support";
+                var buttonTitle = "Launch Recite Me";
+
+                buttonContainer.setAttribute('id', 'reciteme-button');
+                buttonContainer.setAttribute('title', buttonTitle);
+                buttonImage.setAttribute('alt', buttonAlt);
+                buttonImage.setAttribute('src', buttonSrc);
+                buttonContainer.appendChild(buttonImage);
+                var buttonParent = document.querySelector(buttonParentSelector);
+                buttonParent.appendChild(buttonContainer);
+                buttonContainer.addEventListener("click", function () {
+                    loadService();
+                    return false;
+                });
+                reciteMeButton = buttonContainer;
+            }
+            _createReciteButton();
+        </script>
+
+
+        <a class="skip-link" href="#maincontent">Skip to main content</a>
+
+
+        <div class="desktop-header hidden-xs" role="banner">
+            <div id="divBanner" style="background-color: transparent !important;">
+                <a id="linkHeader" href="../../"><img id="imgHeader" class="center-block img-responsive" src="../../Images/banner_logo.jpg" alt="New Mexico Legislature" /></a>
+            </div>
+        </div>
+        <div class="container body-content">
+            <nav class="navbar navbar-default yamm" role="navigation">
+                <div class="navbar-header main-navbar-header" role="menubar">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation">
+                        <span class="sr-only">Toggle navigation</span>
+                        <!--
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        -->
+                        Main Menu
+                    </button>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <ul class="collapse navbar-collapse nav navbar-nav" id="main-navigation" role="menubar" aria-label="Navigation">
+                    <li><a href="/" role="menuitem">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Districts</a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="/Members/Find_By_Address_Redistrict">Find Your New District by Address</a></li>
+                            <li><a href="/Members/Districts">Districts</a></li>
+                            <li><a href="/Redistricting2021/Default">2021 Redistricting</a></li>
+                            <li><a href="/Redistricting2011/">2011 Redistricting (Archive)</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Legislators</a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="/Members/Find_My_Legislator">Find my Legislator</a></li>
+                            <li><a href="/Website_Tutorials?Video=FindingLegislators">Find my Legislator – Tutorial</a></li>
+                            <li><a href="/Members/Leadership">Leadership</a></li>
+                            <li><a href="/Members/Legislator_List?T=R">House</a></li>
+                            <li><a href="/Members/Legislator_List?T=S">Senate</a></li>
+                            <li><a href="/Members/Political_Composition">Political Composition</a></li>
+                            <li class="divider"></li>
+                            <li><a href="/Members/Former_Legislator_List">Former Legislators</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Legislation</a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="/Legislation/BillFinder/Number">Find Legislation by Number</a></li>
+                            <li><a href="/Legislation/BillFinder/Sponsor">Find Legislation by Sponsor</a></li>
+                            <li><a href="/Search">Find Legislation by Keyword</a></li>
+                            <li><a href="/Legislation/BillFinder/Subject">Find Legislation by Subject</a></li>
+                            <li class="divider"></li>
+                            <li><a href="/Legislation/Bill_Finder">Bill Finder</a></li>
+                            <li><a href="/Legislation/BillFinder/Capital_Outlay">Capital Outlay</a></li>
+                            <li><a href="/Legislation/Legislation_List">Daily Bill Locator</a></li>
+                            <li><a href="/Legislation/Action_Abbreviations">Key to Abbreviations</a></li>
+                            <li class="divider"></li>
+                            <li><a href="/MyRoundhouse/">MyRoundhouse</a></li>
+                            <li><a href="/Website_Tutorials?Video=FindingLegislation">Finding Legislation – Tutorial</a></li>
+                            <li><a href="/Website_Tutorials?Video=MyRoundhouse">How to Track Legislation – Tutorial</a></li>
+                            <li class="divider"></li>
+                            <li><a href="https://nmonesource.com/nmos/en/nav.do" target="_blank">New Mexico Law (Statutes)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="/Legislation/BillFinder/Capital_Outlay/">Capital Outlay</a>
+                    </li>
+
+                    <li class="dropdown yamm-fw">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Committees</a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li>
+                                <div class="yamm-content" style="padding-top: 0;">
+
+                                    <div class="row hidden-xs" style="margin-top: 0;">
+                                        <ul class="col-sm-3 list-unstyled">
+                                            <li>
+                                                <p class="yamm-header"><strong>House of Representatives Session Committees</strong></p>
+                                            </li>
+                                        </ul>
+                                        <ul class="col-sm-3 list-unstyled">
+                                            <li>
+                                                <p class="yamm-header"><strong>Senate Session Committees</strong></p>
+                                            </li>
+                                        </ul>
+                                        <ul class="col-sm-6 list-unstyled">
+                                            <li>
+                                                <p class="yamm-header"><strong>Interim Committees</strong></p>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="row">
+                                        <ul class="col-sm-3 list-unstyled">
+                                            <li>
+                                                <p class="yamm-header hidden-sm hidden-md hidden-lg"><strong>House of Representatives Session Committees</strong></p>
+                                            </li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HAAWC">Agriculture, Acequias And Water Resources</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HAFC">Appropriations & Finance</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HCEDC">Commerce & Economic Development</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HCPAC">Consumer & Public Affairs</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HEC">Education</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HENRC">Energy, Environment & Natural Resources</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HGEIC">Government, Elections & Indian Affairs</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HHHC">Health & Human Services</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HJC">Judiciary</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HLVMC">Labor, Veterans' & Military Affairs</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HXRC">Rules & Order Of Business</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HRDLC">Rural Development, Land Grants And Cultural Affairs</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=HISC">Special Investigatory Committee</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HTRC">Taxation & Revenue</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=HTPWC">Transportation, Public Works & Capital Improvements</a></li>
+                                        </ul>
+                                        <ul class="col-sm-3 list-unstyled">
+                                            <li>
+                                                <p class="yamm-header hidden-sm hidden-md hidden-lg"><strong>Senate Session Committees</strong></p>
+                                            </li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SXCC">Committees' Committee</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SCONC">Conservation</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SEC">Education</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SFC">Finance</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SHPAC">Health and Public Affairs</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SIRC">Indian, Rural and Cultural Affairs</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SJC">Judiciary</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=SRC">Rules</a></li>
+                                            <li><a href="/Committee/Standing_Committee?CommitteeCode=STBTC">Tax, Business and Transportation</a></li>
+                                        </ul>
+                                        <ul class="col-sm-3 list-unstyled">
+                                            <li>
+                                                <p class="yamm-header hidden-sm hidden-md hidden-lg"><strong>Interim Committees</strong></p>
+                                            </li>
+                                            <!--<li><a href="/Committee/Interim_Committee?CommitteeCode=BHS">Behavioral Health Subcommittee</a></li>-->
+                                            <li><a href="/Committee/Capitol_Buildings_Planning_Commission">Capitol Buildings Planning Commission</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=CRSC">Capitol Recognition Subcommittee</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=CSS">Capitol Security Subcommittee</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=CCJ">Courts, Corrections & Justice</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=ERDPC">Economic & Rural Development & Policy Committee</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=FRS">Facilities Review Subcommittee</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=ZFFSS">Federal Funding Stabilization & Affordability Subcommittee</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=IAC">Indian Affairs</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=LEC">Interim Legislative Ethics </a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=IPOC">Investments & Pensions Oversight</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=LGC">Land Grant</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=ALC">Legislative Council</a></li>
+                                            <li><a href="/Entity/LESC/Default">Legislative Education Study</a></li>
+                                            <li><a href="/Entity/LFC/Default">Legislative Finance</a></li>
+                                            <li><a href="/Committee/Interim_Committee?CommitteeCode=ZLICW">Legislative Interim Committee Working Group</a></li>
+                            </li>
+                            <!--<ul class="list-unstyled">
+                                                    <li><a href="/Committee/Interim_Committee?CommitteeCode=DISC">Disabilities Concerns Subcommittee</a></li>
+                                                </ul>-->
+                        </ul>
+                        <ul class="col-sm-3 list-unstyled">
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=LHHS">Legislative Health & Human Services</a>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=MVAC">Military & Veterans' Affairs</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=MFA">Mortgage Finance Authority Act Oversight</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=NMFA">New Mexico Finance Authority Oversight</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=PSCO">Public School Capital Outlay Oversight Task Force</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=RHMC">Radioactive & Hazardous Materials</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=RSTP">Revenue Stabilization & Tax Policy</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=STTC">Science, Technology & Telecommunications</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=TSROC">Tobacco Settlement Revenue Oversight </a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=TIRS">Transportation Infrastructure Revenue Subcommittee</a></li>
+                            <li><a href="/Committee/Interim_Committee?CommitteeCode=WNR">Water & Natural Resources </a></li>
+                        </ul>
+        </div>
+        <div class="row" style="margin-top: 10px; margin-bottom: -15px;">
+            <ul class="col-sm-6 list-unstyled text-center">
+                <li><strong><a href="/Publications/Handbook/House_Standing_Committees_26.pdf" target="_blank">2026 House Standing Committees PDF</a></strong></li>
+                <li><strong><a href="/Publications/Handbook/Senate_Standing_Committees_26.pdf" target="_blank">2026 Senate Standing Committees PDF</a></strong></li>
+            </ul>
+            <ul class="col-sm-6 list-unstyled text-center">
+                <li><strong><a href="/Publications/2026_Interim_Committees.pdf">2026 Interim Committees PDF</a></strong></li>
+                <!--<li><strong><a href="/Agendas/StateLegislativeCalendar.pdf">2025 Tentative Interim Committee Calendar</a></strong></li>-->
+                <li><strong><a href="/Committee/Default">Archived Interim Committee Information</a></strong></li>
+            </ul>
+        </div>
+        </div>
+                    </li>
+                    </ul>
+                        <!--</div>-->
+        </li>
+                    <li>
+                        <a href="/Publications/">Publications</a>
+                    </li>
+        <li>
+            <a href="/Calendar/Whats_Happening">What's Happening</a>
+            <!--<a-- href="/Calendar/Session">What's Happening</a-->
+        </li>
+        <li>
+            <!--<a href="/Webcast/">Webcast</a>-->
+            <a href="https://sg001-harmony.sliq.net/00293/harmony" target="_blank">Webcast</a>
+        </li>
+        <li>
+            <a href="/Legislative_Library">Library</a>
+        </li>
+        <li class="dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Quick Links</a>
+            <ul class="dropdown-menu" role="menu">
+                <li><a href="/AccessibilityAccommodations/" target="_blank">ADA Access</a></li>
+                <li><a href="/AccessibilityAccommodations/pdfs/ADA Grievance Procedure25 final (1).pdf" target="_blank">ADA Grievance Procedure</a></li>
+                <li><a href="/Publications/anti_harassment_policy.pdf" target="_blank">Anti-Harassment Policy</a></li>
+                <li><a href="/Emergency_Notification" target="_blank">Capitol Emergency Notification Signup</a></li>
+                <li><a href="/Legislation/BillFinder/Capital_Outlay" target="_blank">Capital Outlay</a></li>
+                <li><a href="/Credits" target="_blank">Credits</a></li>
+                <li><a href="/Downloads" target="_blank">Downloads</a></li>
+                <li><a href="https://www.nmlegis.gov/Sessions/27 Regular/" target="_blank">Downloads- FTP</a></li>
+                <li><a href="/Employment" target="_blank">Employment</a></li>
+                <li><a href="/Glossary" target="_blank">Glossary of Legislative Terms</a></li>
+                <li><a href="/Legislation/Action_Abbreviations">Key to Abbreviations</a></li>
+                <li><a href="/Publications/Legislative_Contracts">Legislative Contracts</a></li>
+                <li><a href="/Publications/Handbook/Laws and Policies.pdf">Legislative Council Policies</a></li>
+                <li><a href="/MyRoundhouse/Default">MyRoundhouse</a></li>
+                <li><a href="/Other_Websites">Other Websites</a></li>
+                <li><a href="/Publications/Per_Diem_and_Mileage" target="_blank">Per Diem &amp; Mileage Rates for Legislators</a></li>
+                <li><a href="/Public_Records_Request">Public Records Request</a></li>
+                <li><a href="/Redistricting2021/">2021 Redistricting Information</a></li>
+                <li><a href="/Capitol_Flags">Request a Capitol Flag</a></li>
+                <li><a href="/Publications/Request_For_Proposals">Request for Proposals</a></li>
+                <li><a href="/Publications/Public%20Notice%20ADA%20Requirements.pdf">Public Notice: ADA Requirements</a></li>
+                <li><a href="/Publications/Session_Dates.pdf" target="_blank">Session Dates</a></li>
+                <li><a href="/Publications/Social_Calendar" target="_blank">Social Calendar</a></li>
+                <li><a href="/Visitors">Visit the Capitol</a></li>
+                <li><a href="/Website_Tutorials">Website Video Tutorials</a></li>
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Contact Us</a>
+            <ul class="dropdown-menu contact-list" role="menu" style="list-style: none; margin-left: 0 !important; padding-left: 0;">
+                <li>
+                    <a href="/Members/Find_My_Legislator">Find My Legislator</a>
+                </li>
+                <li>
+                    <a href="/Staff_Directory?Entity=LCS">Legislative Council Service</a>
+                    <span>505-986-4600</span>
+                    <a href="mailto:lcs@nmlegis.gov">lcs@nmlegis.gov</a>
+                </li>
+                <li>
+                    <a href="/Entity/LESC/Default">Legislative Education Study Committee</a>
+                    <span>505-986-4591</span>
+                    <a href="https://goo.gl/maps/W53KByo46jk">325 Don Gaspar, Suite 100<br />
+                        Santa Fe, NM 87501</a>
+                    <a href="mailto:lesc@nmlegis.gov">lesc@nmlegis.gov</a>
+                </li>
+                <li>
+                    <a href="/Entity/LFC/Default">Legislative Finance Committee</a>
+                    <span>505-986-4550</span>
+                    <a href="https://goo.gl/maps/W53KByo46jk">325 Don Gaspar, Suite 101<br />
+                        Santa Fe, NM 87501</a>
+                    <a href="mailto:lfc@nmlegis.gov">lfc@nmlegis.gov</a>
+                </li>
+                <li>
+                    <a href="/Entity/House/Default">House of Representatives</a>
+                    <span>505-986-4751</span>
+                    <a href="mailto:house@nmlegis.gov">house@nmlegis.gov</a>
+                </li>
+                <li>
+                    <a href="/Entity/Senate/Default">Senate</a>
+                    <span>505-986-4714</span>
+                    <a href="mailto:senate@nmlegis.gov">senate@nmlegis.gov</a>
+                </li>
+                <li>
+                    <div style="padding: 3px 20px 3px 20px!important;"><strong>Session Switchboard</strong></div>
+                    <span>505-986-4300</span>
+                    <!--<br />
+                                <span>505-986-4610 (fax)</span>
+                                    -->
+                </li>
+                <li>
+                    <a href="/Visitors">Legislative Information and Tours</a>
+                    <span>505-986-4589</span>
+                </li>
+                <li>
+                    <a href="/Staff_Directory?Entity=LBS">Legislative Building Services</a>
+                    <span>505-986-4575</span>
+                </li>
+                <li>
+                    <!--
+                                <a href="https://goo.gl/1Kmmj3">411 State Capitol, Santa Fe, NM 87501</a>
+                                -->
+                    <a href="https://goo.gl/maps/rdxjh64jABm">The Capitol is located at the corner of
+                                    <br />
+                        Old Santa Fe Trail and Paseo de Peralta<br />
+                        in Santa Fe</a>
+                    <span>505-986-4600</span>
+                    <a href="mailto:lcs@nmlegis.gov">lcs@nmlegis.gov</a>
+                </li>
+            </ul>
+        </li>
+        </ul>
+            </nav>
+            <ol class="breadcrumb">
+                <span id="siteMapBreadcrumbs"><a href="#siteMapBreadcrumbs_SkipLink">Skip Navigation Links</a><span>
+                        <li>
+                            <a id="siteMapBreadcrumbs_lnkPage_0" title="Homepage" href="/">Home</a>
+                        </li>
+                    </span><span> / </span><span>
+                        <li>
+                            <a id="siteMapBreadcrumbs_lnkPage_1" title="Committees" href="/Committee/Default">Committees</a>
+                        </li>
+                    </span><span> / </span><span>
+                        <li>
+                            <a id="siteMapBreadcrumbs_lnkPage_2" title="Interim Committees" href="/Committee/Interim">Interim Committees</a>
+                        </li>
+                    </span><span> / </span><span class="active">
+                        <li>
+                            <a id="siteMapBreadcrumbs_lnkPage_3" title="Legislative Finance Committee" class="active" href="/Entity/LFC/Default">Legislative Finance Committee</a>
+                        </li>
+                    </span><a id="siteMapBreadcrumbs_SkipLink"></a></span>
+            </ol>
+        <!--<div class="alert alert-danger text-center">The State Capitol will be closed on Wednesday 10/4/2023</div>-->
+        
+    <nav class="navbar navbar-default yamm lfc-navbar" role="navigation" style="margin-top: 0;">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed lfc-navbar-toggle-bottom" data-toggle="collapse" data-target="#lfc-navigation2">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <button type="button" class="navbar-toggle collapsed lfc-navbar-toggle-top" data-toggle="collapse" data-target="#lfc-navigation">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" data-toggle="collapse" data-target="#lfc-navigation" href="#">Legislative Finance Committee</a>
+        </div>
+        <ul class="nav navbar-nav navbar-collapse collapse lfc-navbar-nav-top nav-justified" id="lfc-navigation">
+            <li class="dropdown">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown">LFC Overview & Opportunities</a>
+                <ul class="dropdown-menu">
+                    <li><a href="Default">Home</a></li>
+                    <li><a href="Overview">Overview</a></li>
+                    <li><a href="/Staff_Directory?Entity=LFC">Staff Directory</a></li>
+                    <li><a href="Employment">Employment</a></li>
+                    <li><a target="_blank" href="/Entity/LFC/Documents/alfcworkplan26.pdf">2026 LFC Staff Work Plans</a></li>
+                </ul>
+            </li>
+            <li><a href="Committee_Information">Committee Members and Meetings</a></li>
+            <li><a href="Session_Publications">Budget and Session Reports</a></li>
+            <li><a href="Program_Evaluation_Unit_Reports">Program Evaluation Unit Reports</a></li>
+            <li><a href="Agency_Report_Cards_And_Accountability">Agency Report Cards & Accountability</a></li>
+            <li><a href="Newsletter">Newsletter</a></li>
+            <li><a href="Understanding_Government_Finances">Understanding Government Finances</a></li>
+            <li><a href="Information_For_State_Agencies">Information for State Agencies</a></li>
+        </ul>
+        <ul class="nav navbar-nav navbar-collapse collapse lfc-navbar-nav nav-justified" id="lfc-navigation2">
+            <li><a href="Revenue_Economic_Reports_And_Tax_Policy">Revenue, Economic Reports & Tax Policy</a></li>
+            <li><a href="Capital_Outlay">Capital Outlay</a></li>
+            <li><a href="Early_Childhood_And_Education">Early Childhood & Education</a></li>
+            <li><a href="Economic_And_Workforce_Development">Economic & Workforce Development</a></li>
+            <li><a href="Health_And_Human_Services">Health & Human Services</a></li>
+            <li><a href="Justice_And_Public_Safety">Justice & Public Safety</a></li>
+            <li><a href="Natural_Resources">Natural Resources</a></li>
+            <li><a href="General_Government">General Government</a></li>
+        </ul>
+    </nav>
+    
+    <div class="panel panel-default full-width">
+        <div class="panel-heading">
+            <h1 class="panel-title">Legislative Finance Committee</h1>
+        </div>
+        <div class="panel-body" style="padding: 0 !important;">
+            <div id="LFCCarousel" class="carousel slide" data-interval="4000" data-ride="carousel">
+                <!-- Carousel indicators -->
+                <ol class="carousel-indicators">
+                    <li data-target="#LFCCarousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#LFCCarousel" data-slide-to="1"></li>
+                    <li data-target="#LFCCarousel" data-slide-to="2"></li>
+                    <li data-target="#LFCCarousel" data-slide-to="3"></li>
+                    <li data-target="#LFCCarousel" data-slide-to="4"></li>
+                </ol>
+                <!-- Carousel items -->
+                <div class="carousel-inner">
+                    <div class="active item">
+                        <img src="/Entity/LFC/Images/Slider/evaluation unit option b.jpg" alt="" srcset="/Entity/LFC/Images/Slider/evaluation unit option b.jpg 1140w, /Entity/LFC/Images/Slider/evaluation unit option b.jpg 570w">
+                        <a href="/Entity/LFC/Dashboards">
+                            <div class="carousel-caption">
+                                <h3>Interactive Data Dashboards</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="item">
+                        <img src="/Images/Slider/LFC/committee_business.jpg" alt="" srcset="/Images/Slider/LFC/econ_slider.jpg 1140w, /Images/Slider/LFC/money_matters.jpg 570w">
+                        <a href="https://app.powerbi.com/view?r=eyJrIjoiNzgzNzVkNmUtMzU3OC00YTcyLWEwNmQtZTQyZmU1NDgxMjZiIiwidCI6ImNmN2Y2ZjkyLTU4ZjAtNGYyMS1iOTQ0LTZmMGY4NGI3ZGY4ZSIsImMiOjZ9">
+                            <div class="carousel-caption">
+                                <h3>Consensus Revenue Forecast Dashboard</h3>
+                                <p>Click here to view</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="item">
+                        <img src="/Images/Slider/LFC/report_card.jpg" alt="" srcset="/Images/Slider/LFC/report_card.jpg 1140w, /Images/Slider/LFC/report_card.jpg 570w">
+                        <a href="Agency_Report_Cards_And_Accountability">
+                            <div class="carousel-caption">
+                                <h3>Agency Report Cards<br />
+                                    and Accountability</h3>
+                                <p></p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="item">
+                        <img src="/Images/Slider/LFC/newsletter.jpg" alt="" srcset="/Images/Slider/LFC/newsletter.jpg 1140w, /Images/Slider/LFC/newsletter.jpg 570w">
+                        <a href="/Entity/LFC/Documents/Citizens%20Guide%20to%20the%20New%20Mexico%20State%20Budget.pdf">
+                            <div class="carousel-caption">
+                                <h3>
+                                    <br />
+                                    Citizens' Guide to the New Mexico State Budget</h3>
+                                <p></p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="item">
+                        <img src="/Images/Slider/LFC/money_matters.jpg" alt="" srcset="/Images/Slider/LFC/money_matters.jpg 1140w, /Images/Slider/LFC/money_matters.jpg 570w">
+                        <a href="https://www.nmlegis.gov/Entity/LFC/Documents/Information_For_State_Agencies/FY28 LFC Budget Guidelines Final.pdf">
+                            <div class="carousel-caption">
+                                <h3>FY28 Budget Guidelines</h3>
+                                
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+                <!-- Carousel nav -->
+                <a class="carousel-control left carousel-arrow" href="#LFCCarousel" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left"></span>
+                </a>
+                <a class="carousel-control right carousel-arrow" href="#LFCCarousel" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right"></span>
+                </a>
+            </div>
+            <hr />
+            <h3 style="margin-top: 0;"><span class="label label-primary" style="display: block;">Site Search</span></h3>
+            <div>
+                <style type="text/css">
+                    {
+                        : padding: 0 margin-bottom: 10px;
+                    }
+
+                    /* END EXTERNAL SOURCE */
+
+                    /* BEGIN EXTERNAL
+                </style>
+                <script>
+                    (function () {
+                        var cx = '004952792396984232605:vhjf8b2m8re';
+                        var gcse = document.createElement('script');
+                        gcse.type = 'text/javascript';
+                        gcse.async = true;
+                        gcse.src = 'https://cse.google.com/cse.js?cx=' + cx;
+                        var s = document.getElementsByTagName('script')[0];
+                        s.parentNode.insertBefore(gcse, s);
+                    })();
+                </script>
+                <gcse:search></gcse:search>
+            </div>
+            <div class="padding-5px">
+                <table id="MainContent_LFCContent_dataListHomePageItems" cellspacing="0">
+	<tr>
+		<td class="padding-5px">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_0" href="/handouts/ALFC%20120726%20Item%208%20Instructional%20Time%20Reform%20LFC%20LESC.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_0" src="/handouts/ALFC%20120726%20Item%208%20Instructional%20Time%20Reform%20LFC%20LESC.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_0" href="/handouts/ALFC%20120726%20Item%208%20Instructional%20Time%20Reform%20LFC%20LESC.pdf" target="_blank">Joint LFC-LESC Presentation: Instructional Time Options, December 2026</a>
+                                <p>Four-day school weeks do little to improve a school’s attendance or save money and generally harm student performance, but more schools are expected to adopt the short week popular with students, families, and teachers unless the Legislature acts to change policy or funding approaches.</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px" bgcolor="#EFEFEF">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_1" href="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20120726%20Item%206%20Program%20Evaluation%20Medicaid%20Administration.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_1" src="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20Default%20Image.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_1" href="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20120726%20Item%206%20Program%20Evaluation%20Medicaid%20Administration.pdf" target="_blank">Program Evaluation: Medicaid Administration, December 2026</a>
+                                <p>The state Health Care Authority and the private Medicaid managed care organizations spend a total of about $1 billion of the nearly $11 billion annual Medicaid budget on administration, a greater share than many states and higher than the national average.</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_2" href="/Entity/LFC/Documents/Revenue_Reports/General_Fund_Revenue_Forecast/2026/TAB%20A.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_2" src="/Entity/LFC/Documents/Revenue_Reports/General_Fund_Revenue_Forecast/2026/TAB%20A.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_2" href="/Entity/LFC/Documents/Revenue_Reports/General_Fund_Revenue_Forecast/2026/TAB%20A.pdf" target="_blank">General Fund Consensus Revenue Estimate, December 2026</a>
+                                <p>Recurring revenues for FY28 are expected to grow a modest 2.8 percent over FY27 to an estimated $15.17 billion, with total revenues of about $1.3 billion over prior year spending.</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px" bgcolor="#EFEFEF">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_3" href="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20111626%20Item%2032%20BLT%20Investments%20Public%20Education.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_3" src="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20Default%20Image.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_3" href="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20111626%20Item%2032%20BLT%20Investments%20Public%20Education.pdf" target="_blank">Joint Accountability Report: Below the Line Appropriations, November 2026</a>
+                                <p>Special project funding for public schools, called "below the line" appropriations, has more than doubled since 2018 to $325 million in the 2025-2026 school year, raising concerns about whether the money pulled away from the school funding formula is being spent effectively.</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_4" href="/Entity/LFC/Documents/Health_And_Human_Services/ALFC%20111626%20Item%2025%20Healthcare%20Options%20Slowing%20Cost%20Growth%20Where%20the%20State%20Pays.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_4" src="/Entity/LFC/Documents/Health_And_Human_Services/ALFC%20111626%20Item%2025%20Healthcare%20Options%20Slowing%20Cost%20Growth%20Where%20the%20State%20Pays.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_4" href="/Entity/LFC/Documents/Health_And_Human_Services/ALFC%20111626%20Item%2025%20Healthcare%20Options%20Slowing%20Cost%20Growth%20Where%20the%20State%20Pays.pdf" target="_blank">Staff Presentation: Healthcare Options, November 2026</a>
+                                <p>State-funded healthcare has become more expensive over the last few years—with costs for Medicaid, state and public employee insurance, and policies on the health insurance all going up—but the state has some options to reduce spending.</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px" bgcolor="#EFEFEF">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_5" href="/Entity/LFC/Documents/Program_Evaluation_Reports/Stacking%20Business%20Incentives%2011%202026.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_5" src="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20Default%20Image.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_5" href="/Entity/LFC/Documents/Program_Evaluation_Reports/Stacking%20Business%20Incentives%2011%202026.pdf" target="_blank">Policy Spotlight: Stacking Business Incentives, November 2026</a>
+                                <p>New Mexico commits hundreds of millions of dollars to encouraging businesses to locate or expand in the state, but the programs are not coordinated and the benefits are unclear.</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_6" href="/Entity/LFC/Documents/Revenue_Reports/Monthly_Revenue_Tracking/2026/FY26%20May%20GF%20Tracking%20Report.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_6" src="/Entity/LFC/Documents/Revenue_Reports/Monthly_Revenue_Tracking/2026/FY26%20May%20GF%20Tracking%20Report.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_6" href="/Entity/LFC/Documents/Revenue_Reports/Monthly_Revenue_Tracking/2026/FY26%20May%20GF%20Tracking%20Report.pdf" target="_blank">General Fund Revenue Tracking Report: FY26 Revenue through May 2026, October 2026</a>
+                                <p>After a slow start, general fund revenues through May of the 2025-2026 fiscal year (FY26) were tracking 2.8 percent over FY25. However, with final data through May and preliminary data through the fiscal year end in June, recurring general fund revenues are could run $25.8 million, or 0.2 percent, below the August 2026 forecast.
+
+</p>
+                            </div>
+                        </div>
+                    </td>
+	</tr><tr>
+		<td>
+                        <br />
+                    </td>
+	</tr><tr>
+		<td class="padding-5px" bgcolor="#EFEFEF">
+                        <div class="row">
+                            <div class="col-xs-4 col-sm-2">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument_7" href="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20102026%20Item%202%20Progress%20Report%20Internal%20Audit%20and%20Office%20of%20Inspector%20General%20Functions.pdf" target="_blank"><img id="MainContent_LFCContent_dataListHomePageItems_imgThumbnail_7" src="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20Default%20Image.png" width="100" /></a>
+                            </div>
+                            <div class="col-xs-8 col-sm-10">
+                                <a id="MainContent_LFCContent_dataListHomePageItems_linkDocument2_7" href="/Entity/LFC/Documents/Program_Evaluation_Reports/ALFC%20102026%20Item%202%20Progress%20Report%20Internal%20Audit%20and%20Office%20of%20Inspector%20General%20Functions.pdf" target="_blank">Progress Report: Office of Inspector General and Internal Audit Functions, October 2026</a>
+                                <p>New Mexico lacks statewide requirements for internal audit and inspector general functions in state agencies, and professional standards, independence safeguards, recommendation follow-up, and public transparency remain inconsistent across agencies. </p>
+                            </div>
+                        </div>
+                    </td>
+	</tr>
+</table>
+            </div>
+            <div class="padding-5px" style="text-align: center;">
+                <a href="/Entity/LFC/Pension_COLA" target="_blank">Pension COLAs Study</a>
+                <br />
+            </div>
+        </div>
+    </div>
+    
+
+
+        </div>
+        <div class="footer noprint" style="margin-top: -20px;">
+            <div class="row" style="margin-left: -5px; margin-right: -5px;">
+                <div class="col-xs-12 col-sm-8">
+                    <div style="display: block;">
+                        <img id="imgSeal" src="../../Images/Capitol/seal.png" alt="State Seal" width="50" style="float: left; margin-left: 5px; margin-right: 5px;" />
+                        <div style="font-weight: bold;">
+                            <span>New Mexico Legislature © 2026</span>
+                            <br />
+                            <span>
+                                <a style="font-style: italic;" href="/Visitors" target="_blank">Visit the Capitol</a>
+                            </span>
+                            <br />
+                            <span>
+                                <a style="font-style: italic;" href="/PrivacyPolicy" target="_blank">Privacy Policy</a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-12 col-sm-4">
+                    Email <a href="mailto:legis.webmaster@nmlegis.gov">legis.webmaster@nmlegis.gov</a> if you encounter an issue with the website or have a suggestion to improve it. This email is NOT for use to contact your legislators. Please contact them directly.
+                </div>
+            </div>
+        </div>
+
+    </form>
+</body>
+
+</html>

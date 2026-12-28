@@ -1,0 +1,846 @@
+
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+	
+	
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+
+
+  <title>Home - Texas Legislative Reference Library</title>
+<meta name="author" content="Texas Legislative Reference Library" />
+
+<meta name="Description" content="Information about Texas legislative sessions" />
+<meta name="Keywords" content="legislature, texas, sessions, years, dates, special sessions" />
+  
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.css" type="text/css">
+  <script type="text/javascript" src="/js/jquery-1.7.2.min.js" nonce="N3FEWlFqbUUyL3lJclFuRm9DM1JaUT09"></script>
+  <script src="bootstrap/js/bootstrap.min.js" nonce="N3FEWlFqbUUyL3lJclFuRm9DM1JaUT09"></script>
+  
+  <link href='http://www.lrl.state.tx.us/whatsNew/client/rss.cfm?mode=full' rel='alternate' type='application/rss+xml' title='Legislative Clipping Service' />
+
+<link rel="stylesheet" type="text/css" href="stylesheet.css" id="stylesheet"/>
+
+  
+		
+<script nonce="N3FEWlFqbUUyL3lJclFuRm9DM1JaUT09">
+$.fn.dropdown = (function() {
+    var $bsDropdown = $.fn.dropdown;
+    return function(config) {
+        if (typeof config === 'string' && config === 'toggle') { // dropdown toggle trigged
+            $('.has-child-dropdown-show').removeClass('has-child-dropdown-show');
+            $(this).closest('.dropdown').parents('.dropdown').addClass('has-child-dropdown-show');
+			e.preventDefault();
+        }
+        var ret = $bsDropdown.call($(this), config);
+        $(this).off('click.bs.dropdown'); // Turn off dropdown.js click event, it will call 'this.toggle()' internal
+        return ret;
+    }
+})();
+
+$(function() {
+    $('.dropdown [data-toggle="dropdown"]').on('click', function(e) {
+        $(this).dropdown('toggle');
+        e.stopPropagation();
+    });
+    $('.dropdown').on('hide.bs.dropdown', function(e) {
+        if ($(this).is('.has-child-dropdown-show')) {
+            $(this).removeClass('has-child-dropdown-show');
+            e.preventDefault();
+        }
+        e.stopPropagation();
+    });
+});
+
+		</script>
+
+</head>
+
+<style>
+	h1, h2, h3, h4 {color: #660000;font-weight: 400;}
+</style>	
+
+<body class="d-flex flex-column min-vh-100">
+<header>
+	<div id="headerAllLevels">
+		<div id="skip"><a href="#content" name="topSkip" id="topSkip">Skip to main content</a></div>
+		<div style="position:absolute;z-index: 1">
+			<div class="mobileHide">
+			<a href="/index.cfm" class="mobileHide" style="display:inline-block;"><img src="/images/top_modified.jpg" alt="Legislative library home page"  id="top" style="align:left;"  /></a></div>
+			<div class="mobileShow" style="padding-top:2em;">
+			<a href="/index.cfm" style="text-decoration:none;"><span class="phead" style="padding-top:1em;">Legislative Reference Library of Texas</span><br /><span class="printTag">your partner in legislative research</span><br></a>
+			</div>	
+		</div>
+
+			
+		</div>
+	
+	
+	<div id="printHead">
+	<span class="phead">Legislative Reference Library of Texas</span><br /><span class="printTag">your partner in legislative research<br></span>
+	</div>
+</header>	
+
+
+
+
+
+
+<div class="sticky-top">
+
+<div class="topnav">
+<nav class="navbar navbar-expand-xl navbar-dark py-0" id="navbar" aria-label="Main navigation">
+      
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+<div class="collapse navbar-collapse" id="navbarSupportedContent" >
+<ul class="navbar-nav mr-auto mt-0 mt-lg-0">    
+     <li class="nav-item dropdown"> <a href="/CurrentIssues/index.cfm?directory=CurrentIssues#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Current Issues</span><span class="nav-caret" aria-hidden="true"></span></a>
+    	 <div class="dropdown-menu">
+		
+		  	<a href="/currentIssues/clips/lrlhome.cfm" class="dropdown-item">Legislative clips</a>
+			
+          <a href="/currentIssues/newsMedia.cfm" class="dropdown-item">Texas media links</a>
+          <a href="/currentIssues/ca/lrlhome.cfm" class="dropdown-item">Current articles</a>
+          <a href="/currentIssues/journals.cfm" class="dropdown-item">Subscription databases</a>
+          <a href="/currentIssues/newbooks.cfm" class="dropdown-item">New books</a>
+          <a href="/currentIssues/nn/lrlhome.cfm" class="dropdown-item">New &amp; Noteworthy</a>
+        </div>
+    </li>
+
+     <li class="nav-item dropdown"><a href="/legis/index.cfm?directory=legis#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Legislation</span><span class="nav-caret" aria-hidden="true"></span></a>
+    	 <div class="dropdown-menu">
+		 <div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts2" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Legislative Archive System</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts2">
+					<a class="dropdown-item" href="/legis/billsearch/index.cfm" aria-label="Introduction to the Legislative Archive System">Introduction</a>
+					<a class="dropdown-item" href="/legis/billsearch/lrlhome.cfm">Direct search</a>
+					<a class="dropdown-item" href="/legis/billsearch/advancedsearch.cfm">Advanced search</a>
+					<a class="dropdown-item" href="/legis/BillSearch/Help.cfm" aria-label="Legislative Archive System search help">Help</a>
+					<a class="dropdown-item" href="/legis/BillSearch/LASstatus.cfm">Project status</a>
+				</div>
+    		</div>	 
+          <div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts3" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Index to Sections Affected</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts3">
+					<a class="dropdown-item" href="/legis/isaf/lrlhome.cfm" aria-label="Search the Index to Sections Affected">Search</a>
+					<a class="dropdown-item" href="/legis/ISAF/previoussessions.cfm">Browse 67th&ndash;73rd sessions</a>
+					
+					<a class="dropdown-item" href="/legis/ISAF/billsbycode.cfm">Bills by code and action</a>
+					<a class="dropdown-item" href="/legis/ISAF/sectionbyaction.cfm">Sections by code and action</a>
+					<a class="dropdown-item" href="/legis/ISAF/isafsamesection.cfm">Sections affected by multiple bills</a>
+				</div>
+    		</div>	 
+          <a href="/legis/conferencecommitteereports.cfm" class="dropdown-item">Conference committee reports</a>
+          <div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts4" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Constitutional amendments</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts4">
+					<a class="dropdown-item" href="/legis/ConstAmends/index.cfm" aria-label="Introduction to the Constitutional Amendments">Introduction</a>
+					<a class="dropdown-item" href="/legis/ConstAmends/lrlhome.cfm" aria-label="Search for Constitutional Amendments">Amendment search</a>
+					<a class="dropdown-item" href="/legis/ConstAmends/AmendmentAnalysis.cfm">Amendment analysis</a>
+					<a class="dropdown-item" href="/legis/ConstAmends/electiondates.cfm">Election dates</a>
+					<a class="dropdown-item" href="/legis/ConstAmends/Sources.cfm">Sources</a>
+				</div>
+    		</div>	 
+          <div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts5" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Vetoes</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts5">
+					<a class="dropdown-item" href="/legis/Vetoes/lrlhome.cfm">Vetoed legislation</a>
+					<a class="dropdown-item" href="/legis/Vetoes/overrides.cfm">Vetoes overridden</a>
+				</div>
+    		</div>	 
+          <a href="/legis/budget.cfm" class="dropdown-item">State budget</a>
+          <a href="/legis/redistricting/lrlhome.cfm" class="dropdown-item">Redistricting information</a>
+          <a href="/legis/signedCopies.cfm" class="dropdown-item">Signed copies of bills</a>
+          <a href="/legis/revisorsNotes.cfm" class="dropdown-item">Statutory revision</a>
+		 <a href="/legis/billsearch/legIntent.cfm" class="dropdown-item">Legislative intent research</a>
+          <a href="/legis/TexasLawTimeLine.cfm" class="dropdown-item">Texas law timeline</a>
+          <a href="/legis/waterTimeLine.cfm" class="dropdown-item">Water law timeline</a>
+         
+        </div>
+      </li>
+ 
+	
+
+    <li class="nav-item dropdown"><a href="/legeLeaders/index.cfm?directory=legeLeaders#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Legislators & Leaders</span><span class="nav-caret" aria-hidden="true"></span></a>
+   		<div class="dropdown-menu">
+		<div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts6" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Texas Legislators: Past &amp; Present</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts6">
+					<a class="dropdown-item" href="/legeLeaders/members/lrlhome.cfm" aria-label="Search Texas Legislators: Past &amp; Present">Search</a>
+					
+					<a class="dropdown-item" href="/legeLeaders/members/freshmen.cfm">Freshmen members</a>
+					<a class="dropdown-item" href="/legeLeaders/members/partyList.cfm">Party statistics</a>
+					<a class="dropdown-item" href="/legeLeaders/members/seatingcharts.cfm">Seating charts</a>
+					<a class="dropdown-item" href="/legeLeaders/members/Women.cfm">Women members</a>
+				</div>
+    		</div>	 
+			<div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts7" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Governors of Texas</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts7">
+					<a class="dropdown-item" href="/legeLeaders/governors/govBrowse.cfm">List of Governors</a>
+					<a class="dropdown-item" href="/legeLeaders/governors/search.cfm" aria-label="Search for gubernatorial documents.">Search for documents</a>
+				</div>
+			</div>
+			<div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts8" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Lt. Governors and Speakers</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts8">
+					<a class="dropdown-item" href="/legeleaders/leadership/ltgovbrowse.cfm">List of Lt. Governors</a>
+					<a class="dropdown-item" href="/legeleaders/leadership/speakerBrowse.cfm">List of Speakers</a>
+					<a class="dropdown-item" href="/legeleaders/leadership/search.cfm" aria-label="Search for documents by Lt. Governors and Speakers of the House">Search for documents</a>
+					<a class="dropdown-item" href="/legeleaders/leadership/speakerelection.cfm">Speaker elections</a>
+					<a class="dropdown-item" href="/legeleaders/leadership/speakerArchival.cfm">Speaker archival &amp; oral history resources</a>
+					<a class="dropdown-item" href="/legeleaders/leadership/resources.cfm">Lt. Governor biographies &amp; general resources</a>
+				</div>
+			</div>
+        <a href="/legeLeaders/members/presprotem.cfm" class="dropdown-item">Senate Presidents Pro Tempore</a>
+        <a href="/legeLeaders/members/speakerprotem.cfm" class="dropdown-item">House Speakers Pro Tempore</a>
+        <a href="/legeLeaders/members/seniority.cfm" class="dropdown-item">Senate &amp; House seniority</a>
+        <a href="/legeLeaders/members/memberStatistics.cfm" class="dropdown-item">Member statistics</a>
+       	<a href="/legeLeaders/ceo/index.cfm" class="dropdown-item">Chief Elected Officials</a>
+        <a href="/legeLeaders/members/twitterDirectory.cfm" class="dropdown-item">Texas legislators on X</a>
+         
+          
+        <a href="https://tas-public.lrl.texas.gov" class="dropdown-item">Texas Appointment System</a>
+       	
+			  	<a href="/legeLeaders/CapitolPost.cfm" class="dropdown-item">The Capitol Post</a>
+        </div>
+    </li>
+    
+
+    <li class="nav-item dropdown"><a href="/sessions/index.cfm?directory=sessions#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Sessions</span><span class="nav-caret" aria-hidden="true"></span></a>
+    <div class="dropdown-menu">
+   
+    	<a href="/sessions/sessionYears.cfm" class="dropdown-item">Sessions and years</a>
+       	<a href="/sessions/billStatistics.cfm" class="dropdown-item">Bill statistics</a>
+       	<a href="/legeLeaders/members/memberStatistics.cfm" class="dropdown-item">Member statistics</a>
+        <div class="dropdown dropright">
+			<a class="dropdown-item dropdown-toggle" href="#" id="dropdown-layouts9" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Bill effective dates</a>
+				<div class="dropdown-menu" aria-labelledby="dropdown-layouts9">
+					<a class="dropdown-item" href="/sessions/effDates/billsEffective89.cfm">89th Legislature</a>
+					<a class="dropdown-item" href="/sessions/effDates/billsEffective88.cfm">88th Legislature</a>
+					<a class="dropdown-item" href="/sessions/effDates/billsEffective87.cfm">87th Legislature</a>
+					
+				</div>
+			</div>
+       	<a href="/sessions/sessionDeadlines.cfm" class="dropdown-item">Legislative deadlines</a>
+        <a href="/sessions/sessionSummaries.cfm" class="dropdown-item">Session summaries</a>
+       	<a href="/sessions/specialSessions/index.cfm" class="dropdown-item">Special sessions</a>
+        <a href="/sessions/stafflists.cfm" class="dropdown-item">Legislative staff lists</a>
+   
+    </div>
+    </li>
+    
+
+    <li class="nav-item dropdown"><a href="/Committees/index.cfm?directory=Committees#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Committees</span><span class="nav-caret" aria-hidden="true"></span></a>
+    <div class="dropdown-menu">
+    
+    	<a href="/committees/cmteCalendars/cmteMeetings.cfm?today=yes" class="dropdown-item">Today's meetings</a>
+      	<a href="/committees/cmteCalendars/cmteMeetings.cfm" class="dropdown-item">Meetings by date</a>
+        
+        <a href="/committees/cmteSearch.cfm" class="dropdown-item">Committee search</a>
+        <a href="/committees/lrlhome.cfm" class="dropdown-item">Legislative reports</a>
+        <a href="/committees/cmteSearch.cfm" class="dropdown-item">Committee minutes</a>
+		 <a href="/committees/Standingcmtes.cfm" class="dropdown-item">Standing committees</a>
+        <a href="/committees/cmteappt.cfm" class="dropdown-item">Standing committee appointments</a>
+   
+    </div>
+    </li>
+    
+  
+    <li class="nav-item dropdown"><a href="/Collections/index.cfm?directory=Collections#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Collections</span><span class="nav-caret" aria-hidden="true"></span></a>
+    <div class="dropdown-menu" style="max-height:500px;overflow-y: auto;">
+    
+    	<a href="https://lrlcatalog.lrl.texas.gov" class="dropdown-item">Library catalog</a>
+        
+        <a href="/collections/journals.cfm" class="dropdown-item">House &amp; Senate Journals</a>
+       	<a href="/collections/rulesandprecedents.cfm" class="dropdown-item">House &amp; Senate Rules</a>
+        <a href="/collections/legislativemanuals.cfm" class="dropdown-item">Legislative manuals</a>
+        <a href="/collections/parliamentary_Resources.cfm" class="dropdown-item">Parliamentary resources</a>
+       	<a href="/collections/sessionlaws.cfm" class="dropdown-item">General and Special Laws of Texas</a>  
+        <a href="/collections/statutes1920.cfm" class="dropdown-item">1920 Complete Texas Statutes</a>   
+        <a href="/collections/oldcodes.cfm" class="dropdown-item">Codes of 1856</a>
+        <a href="/collections/Paschal.cfm" class="dropdown-item">Paschal's Digest</a>      
+        <a href="/collections/PenalCodeIntro.cfm" class="dropdown-item">Penal Code revision research guide</a>
+        <a href="/collections/CriminalProcedureIntro.cfm" class="dropdown-item">Code of Criminal Procedure guide</a>
+        <a href="/collections/DTPA/lrlhome.cfm" class="dropdown-item">Deceptive Trade Practices Act</a>
+        <a href="/collections/impeachment.cfm" class="dropdown-item">Impeachment of O.P. Carrillo</a>
+        <a href="/collections/inaugural.cfm" class="dropdown-item">Gubernatorial inauguration materials</a>
+        
+        <a href="/collections/schoolFinance/lrlhome.cfm" class="dropdown-item">School finance litigation archive</a>
+        
+        </div>
+     </li>
+  
+    <li class="nav-item dropdown"><a href="/genInfo/index.cfm?directory=genInfo#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">General Information</span><span class="nav-caret" aria-hidden="true"></span></a>
+     <div class="dropdown-menu">
+    
+    	<a href="/genInfo/FAQ.cfm" class="dropdown-item">Frequently Asked Questions</a>
+        <a href="/genInfo/ContactLeg.cfm" class="dropdown-item">Contacting your legislator</a>
+        <a href="/genInfo/BillStatus.cfm" class="dropdown-item">Texas bill status</a>
+        <a href="/genInfo/LegProcess.cfm" class="dropdown-item">Texas legislative agencies &amp; process</a>
+        <a href="/genInfo/holidays.cfm" class="dropdown-item">Texas holidays &amp; recognition days</a>
+       
+		
+       
+        </div>
+    </li> 
+    
+    <li class="nav-item dropdown"><a href="/records/index.cfm#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">Legislative Records</span><span class="nav-caret" aria-hidden="true"></span></a>
+     <div class="dropdown-menu dropdown-menu-right">
+    
+        <a href="/records/Rules.cfm" class="dropdown-item">Rules</a>
+       	<a href="/records/TexasSenateRetentionSchedule_Approved202411101.pdf" class="dropdown-item">Senate records retention schedule</a>
+       	<a href="/records/Texas House Records Retention Schedule.approved.2020.pdf" class="dropdown-item">House records retention schedule</a>
+        <a href="/records/LegislativeRecords.cfm" class="dropdown-item">Texas History: Preserving Your Legislative Legacy</a>
+       	<a href="/records/PackingtipsCheckList.cfm" class="dropdown-item">Packing tips and checklist</a>
+       
+       
+        </div>
+    </li> 
+	
+	    <li class="nav-item dropdown"><a href="/library/index.cfm#" class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><span class="nav-text">About the library</span><span class="nav-caret" aria-hidden="true"></span></a>
+     <div class="dropdown-menu dropdown-menu-right">
+    
+    	<a href="/library/libraryLocation.cfm" class="dropdown-item">General information</a>
+        <a href="/library/LRLBoard.cfm" class="dropdown-item">Legislative Library Board</a>
+       	<a href="/library/libraryResources.cfm" class="dropdown-item">Library collection</a>
+		 <a href="/library/library.cfm" class="dropdown-item">Historical room treatment</a>
+        <a href="/library/tours.cfm" class="dropdown-item">Tours and workshops</a>
+       	<a href="/library/webDisclaimer.cfm" class="dropdown-item">Library internet policies</a>
+		 <a href="/library/socialMedia.cfm" class="dropdown-item">Library social media policy</a>
+		<a href="/library/employment.cfm" class="dropdown-item">Employment opportunities</a>
+       
+        </div>
+    </li> 
+	
+    
+  </ul>
+
+</div>
+</nav>
+</div>
+
+
+
+</div>
+<main>
+<a name="content" id="content"></a> 
+
+	
+	
+
+
+
+
+<div class="row containerHome">
+	
+<div class="col-lg-2"  id="homeLeft"  style="background-color:#EDF3FA;height:inherit;padding-left:2em;; padding-top:18px;">
+<h2>Quick links</h2>
+
+<div id="quickLinks">
+<ul class="homepage">
+
+<li class="homepage">
+
+	<a href="/currentIssues/clips/lrlhome.cfm" class="noDeco12">Today's Clips</a>
+			 
+
+<a href="/currentIssues/clips/atom.xml"><img alt="Read the clips from our RSS feed" src="/images/rssFeed.gif" border="0" width="16" height="16" /></a>
+
+   
+</li>
+<li class="homepage"><a href="committees/cmteCalendars/cmteMeetings.cfm?today=yes" class="noDeco12">Today's Committee Meetings</a></li>
+<li class="homepage"><a href="/legis/billSearch/index.cfm" class="noDeco12">Find Bills From Past Sessions</a></li>
+<li class="homepage"><a href="/legeLeaders/members/lrlhome.cfm" class="noDeco12">Find  Current or Former Legislators</a></li>
+<li class="homepage"><a href="/sessions/sessionYears.cfm" class="noDeco12">Legislative Session Dates</a></li>
+<li class="homepage"><a href="/legis/isaf/lrlhome.cfm" class="noDeco12">Index to Sections Affected</a> <a href="/legis/isaf/isaf.xml"> <img alt="Index to Sections Affected RSS feed" src="/images/rssFeed.gif" border="0" width="16" height="16" /></a></li>
+<li class="homepage"><a href="https://lrlcatalog.lrl.texas.gov/uhtbin/cgisirsi.exe/0/0/0/60/1173/X" class="noDeco12">Search the library catalog</a></li>
+<li class="homepage"><a href="https://dirpub.dir.texas.gov/" class="noDeco12">Capitol Complex Phone Directory</a></li>
+<li class="homepage"><a href="https://hro.house.texas.gov/pdf/focus/staff89.pdf" class="noDeco12">Legislative Staff Directory</a></li>
+</ul>
+</div>	
+
+	
+<div id="homeSearch"  style="padding-top:2em;">
+	
+
+		<h2>Bill search</h2>	
+           <form name="billSearchForm" action="/legis/billsearch/billdetails.cfm" method="post">
+           <select name="legSession" aria-label="Legislative session">
+           		<option value="89-0">89-0</option>
+					<option value="89-1">89-1</option>
+					<option value="89-2">89-2</option>
+					<option value="88-0">88-0</option>
+					<option value="88-1">88-1</option>
+					<option value="88-2">88-2</option>
+					<option value="88-3">88-3</option>
+					<option value="88-4">88-4</option>
+					<option value="87-0">87-0</option>
+					<option value="87-1">87-1</option>
+					<option value="87-2">87-2</option>
+					<option value="87-3">87-3</option>
+					<option value="86-0">86-0</option>
+					<option value="85-0">85-0</option>
+					<option value="85-1">85-1</option>
+					<option value="84-0">84-0</option>
+					<option value="83-0">83-0</option>
+					<option value="83-1">83-1</option>
+					<option value="83-2">83-2</option>
+					<option value="83-3">83-3</option>
+					<option value="82-0">82-0</option>
+					<option value="82-1">82-1</option>
+					<option value="81-0">81-0</option>
+					<option value="81-1">81-1</option>
+					<option value="80-0">80-0</option>
+					<option value="79-0">79-0</option>
+					<option value="79-1">79-1</option>
+					<option value="79-2">79-2</option>
+					<option value="79-3">79-3</option>
+					<option value="78-0">78-0</option>
+					<option value="78-1">78-1</option>
+					<option value="78-2">78-2</option>
+					<option value="78-3">78-3</option>
+					<option value="78-4">78-4</option>
+					<option value="77-0">77-0</option>
+					<option value="76-0">76-0</option>
+					<option value="75-0">75-0</option>
+					<option value="74-0">74-0</option>
+					<option value="73-0">73-0</option>
+					<option value="72-0">72-0</option>
+					<option value="72-1">72-1</option>
+					<option value="72-2">72-2</option>
+					<option value="72-3">72-3</option>
+					<option value="72-4">72-4</option>
+					<option value="71-0">71-0</option>
+					<option value="71-1">71-1</option>
+					<option value="71-2">71-2</option>
+					<option value="71-3">71-3</option>
+					<option value="71-4">71-4</option>
+					<option value="71-5">71-5</option>
+					<option value="71-6">71-6</option>
+					<option value="70-0">70-0</option>
+					<option value="70-1">70-1</option>
+					<option value="70-2">70-2</option>
+					<option value="69-0">69-0</option>
+					<option value="69-1">69-1</option>
+					<option value="69-2">69-2</option>
+					<option value="69-3">69-3</option>
+					<option value="68-0">68-0</option>
+					<option value="68-1">68-1</option>
+					<option value="68-2">68-2</option>
+					<option value="67-0">67-0</option>
+					<option value="67-1">67-1</option>
+					<option value="67-2">67-2</option>
+					<option value="67-3">67-3</option>
+					<option value="66-0">66-0</option>
+					<option value="65-0">65-0</option>
+					<option value="65-1">65-1</option>
+					<option value="65-2">65-2</option>
+					<option value="64-0">64-0</option>
+					<option value="63-0">63-0</option>
+					<option value="63-1">63-1</option>
+					<option value="62-0">62-0</option>
+					<option value="62-1">62-1</option>
+					<option value="62-2">62-2</option>
+					<option value="62-3">62-3</option>
+					<option value="62-4">62-4</option>
+					<option value="61-0">61-0</option>
+					<option value="61-1">61-1</option>
+					<option value="61-2">61-2</option>
+					<option value="60-0">60-0</option>
+					<option value="60-1">60-1</option>
+					<option value="59-0">59-0</option>
+					<option value="59-1">59-1</option>
+					<option value="58-0">58-0</option>
+					<option value="57-0">57-0</option>
+					<option value="57-1">57-1</option>
+					<option value="57-2">57-2</option>
+					<option value="57-3">57-3</option>
+					<option value="56-0">56-0</option>
+					<option value="56-1">56-1</option>
+					<option value="56-2">56-2</option>
+					<option value="56-3">56-3</option>
+					<option value="55-0">55-0</option>
+					<option value="55-1">55-1</option>
+					<option value="55-2">55-2</option>
+					<option value="54-0">54-0</option>
+					<option value="53-0">53-0</option>
+					<option value="53-1">53-1</option>
+					<option value="52-0">52-0</option>
+					<option value="51-0">51-0</option>
+					<option value="51-1">51-1</option>
+					<option value="50-0">50-0</option>
+					<option value="49-0">49-0</option>
+					<option value="48-0">48-0</option>
+					<option value="47-0">47-0</option>
+					<option value="47-1">47-1</option>
+					<option value="46-0">46-0</option>
+					<option value="45-0">45-0</option>
+					<option value="45-1">45-1</option>
+					<option value="45-2">45-2</option>
+					<option value="44-0">44-0</option>
+					<option value="44-1">44-1</option>
+					<option value="44-2">44-2</option>
+					<option value="44-3">44-3</option>
+					<option value="43-0">43-0</option>
+					<option value="43-1">43-1</option>
+					<option value="43-2">43-2</option>
+					<option value="43-3">43-3</option>
+					<option value="43-4">43-4</option>
+					<option value="42-0">42-0</option>
+					<option value="42-1">42-1</option>
+					<option value="42-2">42-2</option>
+					<option value="42-3">42-3</option>
+					<option value="42-4">42-4</option>
+					<option value="41-0">41-0</option>
+					<option value="41-1">41-1</option>
+					<option value="41-2">41-2</option>
+					<option value="41-3">41-3</option>
+					<option value="41-4">41-4</option>
+					<option value="41-5">41-5</option>
+					<option value="40-0">40-0</option>
+					<option value="40-1">40-1</option>
+					<option value="39-0">39-0</option>
+					<option value="39-1">39-1</option>
+					<option value="38-0">38-0</option>
+					<option value="38-1">38-1</option>
+					<option value="38-2">38-2</option>
+					<option value="38-3">38-3</option>
+					<option value="37-0">37-0</option>
+					<option value="37-1">37-1</option>
+					<option value="37-2">37-2</option>
+					<option value="36-0">36-0</option>
+					<option value="36-1">36-1</option>
+					<option value="36-2">36-2</option>
+					<option value="36-3">36-3</option>
+					<option value="36-4">36-4</option>
+					<option value="35-0">35-0</option>
+					<option value="35-1">35-1</option>
+					<option value="35-2">35-2</option>
+					<option value="35-3">35-3</option>
+					<option value="35-4">35-4</option>
+					<option value="34-0">34-0</option>
+					<option value="34-1">34-1</option>
+					<option value="33-0">33-0</option>
+					<option value="33-1">33-1</option>
+					<option value="33-2">33-2</option>
+					<option value="33-3">33-3</option>
+					<option value="32-0">32-0</option>
+					<option value="32-1">32-1</option>
+					<option value="31-0">31-0</option>
+					<option value="31-1">31-1</option>
+					<option value="31-2">31-2</option>
+					<option value="31-3">31-3</option>
+					<option value="31-4">31-4</option>
+					<option value="30-0">30-0</option>
+					<option value="30-1">30-1</option>
+					<option value="29-0">29-0</option>
+					<option value="29-1">29-1</option>
+					<option value="29-2">29-2</option>
+					<option value="28-0">28-0</option>
+					<option value="28-1">28-1</option>
+					<option value="27-0">27-0</option>
+					<option value="27-1">27-1</option>
+					<option value="27-2">27-2</option>
+					<option value="26-0">26-0</option>
+					<option value="26-1">26-1</option>
+					<option value="25-0">25-0</option>
+					<option value="25-1">25-1</option>
+					<option value="24-0">24-0</option>
+					<option value="24-1">24-1</option>
+					<option value="23-0">23-0</option>
+					<option value="22-0">22-0</option>
+					<option value="22-1">22-1</option>
+					<option value="21-0">21-0</option>
+					<option value="20-0">20-0</option>
+					<option value="20-1">20-1</option>
+					<option value="19-0">19-0</option>
+					<option value="18-0">18-0</option>
+					<option value="18-1">18-1</option>
+					<option value="17-0">17-0</option>
+					<option value="17-1">17-1</option>
+					<option value="16-0">16-0</option>
+					<option value="16-1">16-1</option>
+					<option value="15-0">15-0</option>
+					<option value="14-0">14-0</option>
+					<option value="14-2">14-2</option>
+					<option value="13-0">13-0</option>
+					<option value="12-0">12-0</option>
+					<option value="12-1">12-1</option>
+					<option value="12-A">12-A</option>
+					<option value="12-P">12-P</option>
+					
+           </select>
+           <input type="text" name="billnumber" aria-label="bill type and bill number" size="5" maxlength="20" /> 
+              <input type="submit" style="width:2.5em;" value="Go" /><br>
+			   <a href="/legis/billsearch/advancedSearch.cfm" class="noDeco11">Advanced search</a> 
+      </form>
+          
+			<h2>Library catalog search</h2>  
+         <form name="catalogSearch" action="catalogProc.cfm" method="post"><input type="text" name="keyword" aria-label="keyword" size="12" />&nbsp;<input type="submit" name="submit" style="width:2.5em;" value="Go" /><br><a href="https://lrlcatalog.lrl.texas.gov/uhtbin/cgisirsi.exe/0/0/0/60/1173/X" class="noDeco11">More search options</a></form>
+       
+			
+         
+
+</div>
+	
+</div>
+
+<div class="col-lg-8" id="homeMiddle" style="background-color:white;border-right:1px solid #B7BC54;border-left:1px solid #B7BC54;padding-top:2em;padding-bottom: 1em;">
+  <div id="homeNotice">            
+        
+                  <div style="text-align:center;"> <a href="/sessions/sessionYears.cfm" class="noDeco">89th Legislature, Second Called Session: August 15, 2025&ndash;September 4, 2025</a></div>
+        <div style="text-align:center;padding-bottom:1em;">
+			<a href="/legeLeaders/members/membersearch.cfm?leg=89" class="noDeco12">Members of the 89th Legislature</a>
+			&middot; 
+                  
+					
+			 <a href="/sessions/specialSessions/index.cfm" class="noDeco12">Special sessions</a> &middot;
+			<a href="/sessions/effDates/billsEffective89.cfm" class="noDeco12">Effective dates</a> &middot;
+                  
+                  
+                  
+                  
+                 
+                 <a href="/legis/isaf/lrlhome.cfm" class="noDeco12">Index to Sections Affected</a>
+                 
+				
+         </div>
+	   
+	    
+              
+         <div style="background-color:#B7BC54;height:1px;margin-left:20px;margin-bottom:3px;margin-right:20px;margin-top:5px;">&nbsp;</div>
+               
+   </div>
+               
+                  
+          
+	<div style="margin-left:20px;margin-top:10px;margin-right:0px;margin-bottom:10px;margin-left:10px;">
+		<a href="/whatsNew/client/index.cfm"><h1 style="font-weight: 500;font-size:18px">Points of Interest</h1></a></h2>
+	</div>
+ 
+
+
+
+
+<style>
+		#tiles a:link {color:#000;}    /* unvisited link */
+		#tiles a:visited {color:#000;} /* visited link */
+		#tiles a:hover {color:#000;}   /* mouse over link */
+		#tiles a:active {color:#000;}  /* selected link */
+		
+		#tiles {width:100%;margin:0 auto;padding-left:14px; /*border:dashed;*/}
+		
+		#tiles ul {
+			
+		list-style: none;
+		
+		padding: 5px;
+		margin: 0 auto;
+		width: 100%;
+		/*width: 45em; if list is any wider it will push the cell to more than 60% width, causing misalignment with footer.*/
+		/*height:25em;*//*the list height determines the space between the tiles and the footer.*/
+		height:425px; /*fixed height to work with IE view text sizes*/
+		}
+		
+		#tiles li:hover{
+		/*background:#CCC;*/
+		-webkit-box-shadow: 1px 1px 8px 2px rgba(158,153,158,1);
+		-moz-box-shadow: 1px 1px 8px 2px rgba(158,153,158,1);
+		box-shadow: 1px 1px 8px 2px rgba(158,153,158,1);
+		float: left;
+		border-bottom: .1em solid #ECE9D8;
+		border-top: .1em solid #ECE9D8;
+		border-left: .1em solid #ECE9D8;
+		border-right: .1em solid #ECE9D8;}
+
+		#tiles li {
+		-webkit-box-shadow: 0px 3px 5px 0px rgba(158,153,158,1);
+		-moz-box-shadow: 0px 3px 5px 0px rgba(158,153,158,1);
+		box-shadow: 0px 3px 5px 0px rgba(158,153,158,1);
+		float: left;
+		border-bottom: .1em solid #C6C4BD;
+		border-top: .1em solid #C6C4BD;
+		border-left: .1em solid #C6C4BD;
+		border-right: .1em solid #C6C4BD;
+		/*padding-bottom:3px;
+		padding-top:5px;
+		padding-left:5px;
+		padding-right:5px;
+		margin-left:20px;*/
+		padding-bottom:3px;
+		padding-top:5px;
+		padding-left:/*6px*/8px;
+		padding-right:/*6px*/5px;
+		margin-left:/*12px*/8px;
+		width:23%;
+		
+		
+		
+			} 
+			
+		 
+	</style>
+
+
+
+<div id="tiles">
+	<ul>
+	 
+	
+	    <li><a href="/whatsNew/client/index.cfm/2026/12/17/Current-Articles--Research-Resources-December-17-2026" style="text-decoration:none;">
+			<img src="/whatsNew/client/enclosures/CA-356.jpg" style="width:100%;height:200;" alt="" />
+			<div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 17, 2026</span><br>
+			<span style="font-weight:600;">Current Articles & Research Resources, December 17, 2026</span><br>
+			<span style="color:#666666">In this weekly post, we feature helpful research tools and recent articles of interest to the legislative community.</span>
+			</div>	</a>
+		</li>
+   	 
+	
+	    <li><a href="/whatsNew/client/index.cfm/2026/12/10/Current-Articles--Research-Resources-December-10-2026" style="text-decoration:none;">
+			<img src="/whatsNew/client/enclosures/CA-355.jpg" style="width:100%;height:200;" alt="" />
+			<div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 10, 2026</span><br>
+			<span style="font-weight:600;">Current Articles & Research Resources, December 10, 2026</span><br>
+			<span style="color:#666666">In this weekly post, we feature helpful research tools and recent articles of interest to the legislative community.</span>
+			</div>	</a>
+		</li>
+   	 
+	
+	    <li><a href="/whatsNew/client/index.cfm/2026/12/9/Sunset-Commission-Meetings--Week-of-December-14-2026" style="text-decoration:none;">
+			<img src="/whatsNew/client/enclosures/Capitol_LookingDown-TILE26.jpg" style="width:100%;height:200;" alt="" />
+			<div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 9, 2026</span><br>
+			<span style="font-weight:600;">Sunset Commission Meetings – Week of December 14, 2026</span><br>
+			<span style="color:#666666">Access resources for upcoming hearings.</span>
+			</div>	</a>
+		</li>
+   	 
+	
+	    <li><a href="/whatsNew/client/index.cfm/2026/12/9/New--Noteworthy-Books-and-Reports-December-2026" style="text-decoration:none;">
+			<img src="/whatsNew/client/enclosures/blogImage26-12.jpg" style="width:100%;height:200;" alt="" />
+			<div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 9, 2026</span><br>
+			<span style="font-weight:600;">New & Noteworthy Books and Reports: December 2026</span><br>
+			<span style="color:#666666">Take a look at some of the recent additions to our collection.</span>
+			</div>	</a>
+		</li>
+   	
+   
+   
+</ul>
+
+</div>
+
+<div id="tilesMobile">
+	<ul>
+	 
+	  <li>
+		<a href="/whatsNew/client/index.cfm/2026/12/17/Current-Articles--Research-Resources-December-17-2026" style="text-decoration:none;">
+	  <div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 17, 2026</span><br>
+			<span style="font-weight:600;">Current Articles & Research Resources, December 17, 2026</span><br>
+			<span style="color:#666666">In this weekly post, we feature helpful research tools and recent articles of interest to the legislative community.</span>
+			</div>
+		 </a>	
+		</li>
+    
+	 
+	  <li>
+		<a href="/whatsNew/client/index.cfm/2026/12/10/Current-Articles--Research-Resources-December-10-2026" style="text-decoration:none;">
+	  <div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 10, 2026</span><br>
+			<span style="font-weight:600;">Current Articles & Research Resources, December 10, 2026</span><br>
+			<span style="color:#666666">In this weekly post, we feature helpful research tools and recent articles of interest to the legislative community.</span>
+			</div>
+		 </a>	
+		</li>
+    
+	 
+	  <li>
+		<a href="/whatsNew/client/index.cfm/2026/12/9/Sunset-Commission-Meetings--Week-of-December-14-2026" style="text-decoration:none;">
+	  <div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 9, 2026</span><br>
+			<span style="font-weight:600;">Sunset Commission Meetings – Week of December 14, 2026</span><br>
+			<span style="color:#666666">Access resources for upcoming hearings.</span>
+			</div>
+		 </a>	
+		</li>
+    
+	 
+	  <li>
+		<a href="/whatsNew/client/index.cfm/2026/12/9/New--Noteworthy-Books-and-Reports-December-2026" style="text-decoration:none;">
+	  <div style="padding-bottom: 10px;font-size:12px; font-family:Verdana, Geneva, sans-serif;">
+			<span style="color:#666666;margin-bottom:2px;">December 9, 2026</span><br>
+			<span style="font-weight:600;">New & Noteworthy Books and Reports: December 2026</span><br>
+			<span style="color:#666666">Take a look at some of the recent additions to our collection.</span>
+			</div>
+		 </a>	
+		</li>
+    
+	
+   </ul>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</div>
+	
+
+<div class="col-lg-2" id="homeRight" style="background-color:#EDF3FA;height:inherit;padding-top:18px;">        
+	<div id="TexasLinks">
+	<h2>Texas links</h2>
+	
+    <ul class="homepage">
+    <li class="homepage"><a href="https://capitol.texas.gov/" class="noDeco12">Texas Legislature Online (TLO)</a></li>
+    <li class="homepage"><a href="https://statutes.capitol.texas.gov/" class="noDeco12">Texas Statutes / Constitution</a></li>
+    <li class="homepage"><a href="https://www.sos.texas.gov/rules-and-meetings" class="noDeco12">Texas Register</a></li>
+    <li class="homepage"><a href="https://www.sos.texas.gov/rules-and-meetings/learn-about-the-texas-administrative-code" class="noDeco12">Texas Administrative Code</a></li>
+    <li class="homepage"><a href="https://www.tlc.texas.gov/" class="noDeco12">Texas Legislative Council</a></li>
+    <li class="homepage"><a href="https://sao.texas.gov//" class="noDeco12">Texas State Auditor's Office</a></li>
+    <li class="homepage"><a href="https://www.senate.texas.gov/" class="noDeco12">Texas Senate</a></li>
+    
+    <li class="homepage"><a href="https://house.texas.gov/" class="noDeco12">Texas House of Representatives</a></li>
+    
+    <li class="homepage"><a href="https://www.lbb.texas.gov/" class="noDeco12">Legislative Budget Board</a></li>
+    <li class="homepage"><a href="https://www.sunset.texas.gov/" class="noDeco12">Sunset Advisory Commission</a></li>
+    </ul>
+  </div>
+	
+       
+</div>
+
+
+</main>
+
+<footer class="mt-auto" style="clear:both;background-color:whitesmoke;margin-top:32px;padding:1em;text-align:center;font-size:.85em; color: #660000; text-align:center;">
+   
+	<address>1100 N Congress Ave Rm 2N.3 | Austin, TX 78701 <br>
+		<a href="mailto:LRL.service@lrl.texas.gov">Ask a librarian</a> | <a href="mailto:LRL.WebMaster@lrl.texas.gov">Website comments?</a>
+		<br> (512) 463-1252 / 1-877-824-7038 toll free in Texas</address>
+		Hours: 8am&ndash;5pm Monday&ndash;Friday<br>
+  <a href="/siteindex.cfm" style="color:#660000;">Site index</a> | <a href="/searchSite.cfm" style="color:#660000;">Site search</a>
+</footer>	
+<script nonce="N3FEWlFqbUUyL3lJclFuRm9DM1JaUT09">(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.nonce='N3FEWlFqbUUyL3lJclFuRm9DM1JaUT09';d.innerHTML="window.__CF$cv$params={r:'a71423bd2955495f',t:'MTc5ODQ5ODM5MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71423bd2955495f',a=document.createElement('script');a.nonce='N3FEWlFqbUUyL3lJclFuRm9DM1JaUT09';a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>	
+	

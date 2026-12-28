@@ -1,0 +1,66 @@
+ca_search	https://agencyreports.ca.gov/search	robots-ok	200	text/html; charset=utf-8	97781		
+ca_home	https://agencyreports.ca.gov/	robots-ok	200	text/html; charset=utf-8	97781		
+wa_home	https://app.leg.wa.gov/ReportsToTheLegislature/	ROBOTS-NO			0		
+ne_reports	https://leg.ne.gov/reports	robots-ok	200	text/html; charset=utf-8	267955		
+ne_agencies	https://nebraskalegislature.gov/agencies/view.php	robots-ok	200	text/html; charset=UTF-8	75232		
+wv_all	https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm	robots-ok	200	text/html;charset=UTF-8	93488		
+ky_home	https://apps.legislature.ky.gov/AgencyReports/	robots-ok	200	text/html	21075		
+sc_current	https://www.scstatehouse.gov/reports/reports.php	robots-ok	200	text/html; charset=UTF-8	233173	https://www.scstatehouse.gov/reports/reports	
+vt_2026	https://legislature.vermont.gov/reports-and-research/find/2026	robots-ok	200	text/html; charset=utf-8	64148		
+ma_reports	https://malegislature.gov/Reports	robots-ok	200	text/html; charset=utf-8	99310		
+ma_search	https://malegislature.gov/Reports/Search	robots-ok	200	text/html; charset=utf-8	105425		
+ut_agencyrp	https://le.utah.gov/AgencyRP/index.jsp	robots-ok	200	text/html;charset=UTF-8	32772		
+ut_pubsearch	https://le.utah.gov/Publications/PubSearch	robots-ok	200	text/html	31925		
+mt_agency	https://archive.legmt.gov/publications/state-agency-reports/	robots-ok			0		URLError(TimeoutError('timed out'))
+md_mandated	https://dls.maryland.gov/library/mandated-reports	robots-ok	200	text/html; charset=utf-8	23000		
+co_required	https://content.leg.colorado.gov/agencies/legislative-council-staff/required-government-reports	robots-ok	200	text/html; charset=utf-8	45393		
+nv_reports	https://www.leg.state.nv.us/dbtw-wpd/Reports.html	robots-ok	200	text/html	41720		
+mn_mandates	https://www.lrl.mn.gov/mndocs/mandates	robots-ok	200	text/html; charset=utf-8	73575		
+mn_new	https://www.lrl.mn.gov/mndocs/newreports?month=11&year=2026	robots-ok	200	text/html; charset=utf-8	181400		
+hi_rtoleg	https://data.capitol.hawaii.gov/reports/rtoleg.aspx	robots-ok	500		3490		
+ia_subscribe	https://www.legis.iowa.gov/subscribe/agencyReports	robots-ok	200	text/html;charset=utf-8	39682		
+ia_other	https://www.legis.iowa.gov/publications/otherResources	robots-ok	200	text/html;charset=utf-8	17549		
+ia_depts	https://www.legis.iowa.gov/publications/departments/details	robots-ok	200	text/html;charset=utf-8	22690		
+il_reports	https://ilga.gov/reports/default.asp	robots-ok			0		URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)'))
+il_special	https://ilga.gov/Reports/SpecialReports	robots-ok			0		URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)'))
+or_cis	https://www.oregonlegislature.gov/cis/Pages/state-agency-reports.aspx	robots-ok	200	text/html; charset=utf-8	200795		
+nc_docs	https://www.ncleg.gov/Documents/1	robots-ok	200	text/html; charset=utf-8	52376		
+nc_lib	https://sites.ncleg.gov/library/legislative-reports-on-ncga-website/	robots-ok	200	text/html; charset=UTF-8	113646		
+nj_reports	https://njleg.gov/legislative-reports	robots-ok	200	text/html; charset=utf-8	27103		
+ct_olr	https://www.cga.ct.gov/olr/publicationsbyyear.asp	robots-ok	200	text/html	57606		
+oh_lsc	https://lsc.ohio.gov/publications/monthly-agency-reports/2026	robots-ok	200	text/html;charset=UTF-8	17904		
+mo_oversight	https://oversight.lr.mo.gov/	robots-ok	200	text/html; charset=utf-8	21740		
+tx_lrl	https://lrl.texas.gov/	robots-ok	200	text/html;charset=UTF-8	43295		
+tx_lbb	https://www.lbb.texas.gov/	robots-ok			0		URLError(ConnectionRefusedError(111, 'Connection refused'))
+tx_sunset	https://www.sunset.texas.gov/	robots-ok	200	text/html; charset=UTF-8	28686		
+ga_audits	https://www.audits2.ga.gov/	robots-ok	200	text/html; charset=UTF-8	174810		
+fl_oppaga	https://oppaga.fl.gov/	robots-ok	200	text/html; charset=ISO-8859-8	21574		
+ms_peer	https://www.peer.ms.gov/	robots-ok	200	text/html; charset=UTF-8	49550		
+tn_orea	https://comptroller.tn.gov/office-functions/research-and-education-accountability/publications.html	robots-ok	200	text/html;charset=utf-8	27429		
+pa_lbfc	https://lbfc.legis.state.pa.us/	robots-ok	200	text/html; charset=utf-8	20267	https://palbfc.gov/	
+pa_jsgc	http://jsg.legis.state.pa.us/	robots-ok	200	text/html;charset=UTF-8	16546	https://jsg.legis.state.pa.us:443/	
+ks_lpa	https://www.kslpa.gov/	robots-ok	200	text/html; charset=UTF-8	65557		
+ks_klrd	https://www.kslegislature.gov/klrd/	robots-ok	404		11960		
+id_ope	https://legislature.idaho.gov/ope/	robots-ok	200	text/html; charset=UTF-8	83702		
+nm_lfc	https://www.nmlegis.gov/Entity/LFC/Default	robots-ok	200	text/html; charset=utf-8	60657		
+wy_home	https://wyoleg.gov/	robots-ok	200	text/html	14153		
+ok_loft	https://oklahoma.gov/loft.html	robots-ok	404		48320		
+ar_audit	https://www.arklegaudit.gov/	robots-ok	200	text/html; charset=UTF-8	15762		
+al_lsa	https://lsa.state.al.us/	robots-ok	200	text/html	1110		
+de_reports	https://legis.delaware.gov/Reports	robots-ok	200	text/html; charset=utf-8	2598	https://legis.delaware.gov/Error/PageNotFound	
+me_opega	https://legislature.maine.gov/opega	robots-ok	200	text/html; charset=UTF-8	32976		
+nh_lba	https://www.gc.nh.gov/lba/	robots-ok	200	text/html; charset=utf-8	37105		
+nd_home	https://www.ndlegis.gov/	robots-ok	200	text/html; charset=utf-8	73759	https://ndlegis.gov/	
+sd_home	https://sdlegislature.gov/	robots-ok	200	text/html	5982		
+ri_home	https://www.rilegislature.gov/	robots-ok	200	text/html; charset=utf-8	117615	https://www.rilegislature.gov/Pages/Default.aspx	
+wi_lab	https://legis.wisconsin.gov/lab/reports/	robots-ok	404		5481		
+wi_lfb	https://docs.legis.wisconsin.gov/misc/lfb/informational_papers	robots-ok	200	text/html; charset=utf-8	13919		
+ak_audit	https://legaudit.akleg.gov/	robots-ok	200	text/html; charset=UTF-8	142384		
+az_auditor	https://www.azauditor.gov/reports-publications/state-agencies	robots-ok	200	text/html; charset=utf-8	97451	https://www.azauditor.gov/reports/search-entity/state-agencies	
+mi_audgen	https://audgen.michigan.gov/	robots-ok	200	text/html; charset=UTF-8	153862		
+in_iga	https://iga.in.gov/	robots-ok	200	text/html	691		
+in_arp	https://arp.iga.in.gov/	ROBOTS-NO			0		
+la_lla	https://app.lla.la.gov/	robots-ok	200	text/html; charset=utf-8	430240	https://lla.la.gov/	
+la_house	https://house.louisiana.gov/	robots-ok	200	text/html; charset=utf-8	51173		
+ny_senate	https://www.nysenate.gov/	robots-ok	403		2976		
+nj_dspace	https://dspace.njstatelib.org/handle/10929/18740	robots-ok	200	text/html	294853		
