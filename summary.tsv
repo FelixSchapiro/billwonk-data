@@ -1,0 +1,12 @@
+ia_all	https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=91&session=2&department=all	robots-ok	200	text/html;charset=utf-8	191100		
+ia_allga	https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=all&session=0&department=all	robots-ok	200	text/html;charset=utf-8	2749373		
+ky_leaf	https://apps.legislature.ky.gov/AgencyReports/IJC/AR/AG/MFR/index.html	robots-ok	200	text/html	21600		
+ky_ijc	https://apps.legislature.ky.gov/AgencyReports/IJC/index.html	robots-ok	200	text/html	24669		
+ca_a	https://agencyreports.ca.gov/search_public?combine=a	robots-ok	200	text/html; charset=utf-8	247237		
+ca_node	https://agencyreports.ca.gov/node/83128	robots-ok	200	text/html; charset=utf-8	12470	https://agencyreports.ca.gov/report/83128	
+ca_due2	https://agencyreports.ca.gov/search_public?field_agencyreport_duedate_value%5Bmin%5D=2000-01-01&field_agencyreport_duedate_value%5Bmax%5D=2030-12-31	robots-ok	200	text/html; charset=utf-8	248618		
+nj_api	https://njleg.gov/api/legislativeReports	robots-ok	200	application/json; charset=utf-8	19931		
+nj_api2	https://pub.njleg.gov/api/legislativeReports	robots-ok	404		1245		
+ut_detail	https://le.utah.gov/AgencyRP/reportingDetail.jsp?rid=75	robots-ok	200	text/html;charset=UTF-8	30524		
+wv_get	https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm?report_year=2025	robots-ok	200	text/html;charset=UTF-8	93488		
+wv_post2	https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm	robots-ok	200	text/html;charset=UTF-8	93488		
