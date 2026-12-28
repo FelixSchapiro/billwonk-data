@@ -1,0 +1,28 @@
+name: Survey state report sources
+# One-off survey for state report readers. Runs only by hand; saves what it read to the probe-reports branch.
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "URL list file under scripts/probe"
+        required: false
+        default: "report_urls.json"
+permissions:
+  contents: write
+concurrency:
+  group: probe-reports
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/probe/probe_reports.py "scripts/probe/${{ github.event.inputs.list }}" /tmp/out
+      - run: |
+          cd /tmp/out
+          git init -q -b probe-reports
+          git config user.name "bill-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Survey: ${{ github.event.inputs.list }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe-reports:probe-reports-${{ github.run_number }}
