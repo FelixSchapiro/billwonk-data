@@ -10,6 +10,10 @@ on:
         description: "State codes to read, for example ma vt (blank for every state)"
         required: false
         default: ""
+      full:
+        description: "Reread each state's whole list (1), not just what is new"
+        required: false
+        default: "0"
 permissions:
   contents: read
 concurrency:
@@ -26,6 +30,9 @@ jobs:
       - uses: ./.github/actions/billwonk
         with:
           token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
-      - run: python3 scripts/build_state_reports.py ${{ github.event.inputs.states }}
+      - run: python3 scripts/build_state_reports.py $STATES
+        env:
+          STATES: ${{ github.event.inputs.states }}
+          FULL: ${{ github.event.inputs.full }}
       - if: always()
         run: bash ci/publish.sh "Refresh state reports" public/data "cache/streports-*.json"

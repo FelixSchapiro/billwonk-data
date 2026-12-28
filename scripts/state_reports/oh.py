@@ -37,7 +37,8 @@ def read(old, log):
                 if not ps:
                     continue
                 head = ps[0]
-                m = re.match(r"(.*?),\s*((?:[A-Z][a-z]+ \d{1,2}, \d{4})|(?:\d{4}))(?:,\s*(.*))?$", head)
+                head = re.sub(r",\s*[\d,]+ pages?\s*$", "", head)
+                m = re.match(r"(.*?),\s*((?:[A-Z][a-z]+\.? (?:\d{1,2}, )?)?\d{4})$", head)
                 title, when = (m.group(1), m.group(2)) if m else (head, "")
                 desc = " ".join(ps[1:])
                 req = re.match(r"Report required by ([^;]+);", desc)

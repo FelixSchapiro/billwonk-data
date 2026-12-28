@@ -46,7 +46,7 @@ def build_state(st):
     common.DEADLINE[0] = time.time() + PER_STATE
     t0 = time.time()
     try:
-        fresh = mod.read(old, log)
+        fresh = mod.read({} if os.environ.get("FULL") == "1" else old, log)   # FULL=1 rereads everything
     except Exception as e:
         traceback.print_exc()
         log(f"{st}: could not read ({e}); keeping the last list")
