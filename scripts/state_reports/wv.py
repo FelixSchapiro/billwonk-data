@@ -20,7 +20,7 @@ def read(old, log):
         missing = "Not Submitted" in cell
         yr = re.search(r"\d{4}", period)
         rows.append(report(f"wv/{num.group(1) if num else f.rsplit('/', 1)[-1]}", title, "", agency, file="" if missing else f,
-                           status="overdue" if missing else "published", due=clean(period) if missing else "",
+                           status="overdue" if missing else "published",
                            summary=clean(period), year=yr.group(0) if yr else ""))
     log(f"wv: {len(rows)} reports ({sum(r['status'] == 'overdue' for r in rows)} not yet submitted)")
     return rows

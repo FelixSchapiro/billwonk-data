@@ -31,7 +31,7 @@ def read(old, log):
             freq = re.search(r"Filing Frequency</strong>:\s*(.*?)</small>", cell, re.S)
             ag = re.search(r"/Agencies/([^/]+)/", href)
             agency = ag.group(1).replace("__", ", ").replace("_", " ").strip() if ag else ""
-            parts = [f"Report to: {clean(to.group(1))}." if to else "", f"Filed: {clean(freq.group(1))}." if freq else ""]
+            parts = [f"Report to: {clean(to.group(1))}." if to and clean(to.group(1)) else "", f"Filed: {clean(freq.group(1))}." if freq and clean(freq.group(1)) else ""]
             num = re.search(r"/(\d+_\d{8}-\d+)\.pdf", href)
             rows.append(report(f"ne/{num.group(1) if num else href.rsplit('/', 1)[-1]}", a.group(2), clean(filed), agency, file=BASE + href if href.startswith("/") else href,
                                authority=f"Neb. Rev. Stat. {clean(sa.group(2))}" if sa else "", authorityUrl=sa.group(1).strip() if sa else "",

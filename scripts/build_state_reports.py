@@ -141,14 +141,18 @@ def match(st, reports):
                     continue
                 for i, y in index[w]:
                     scores[i] += x / qn * y
-            ranked = []
-            for i, s in sorted(scores.items(), key=lambda t: -t[1]):
+            ranked, seen_titles = [], set()
+            for i, s in sorted(scores.items(), key=lambda t: (-round(t[1], 3), -int(pub[t[0]]["year"]))):
                 ry = int(pub[i]["year"])
                 if ry > year + 1 or ry < year - MATCH_YEARS:
                     continue
                 if s < 0.2:
                     break
                 r = pub[i]
+                tkey = re.sub(r"[^a-z]+", " ", r["title"].lower()).strip()
+                if tkey in seen_titles:          # a yearly report: show only its newest match
+                    continue
+                seen_titles.add(tkey)
                 ranked.append([r["id"], round(s, 3), r.get("num", ""), r["year"], r["title"], r.get("author", ""), r.get("url", ""), r.get("file", "")])
                 if len(ranked) == 5:
                     break
