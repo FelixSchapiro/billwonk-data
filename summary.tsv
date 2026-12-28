@@ -1,0 +1,16 @@
+ia_a	https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=91&session=2	robots-ok	200	text/html;charset=utf-8	42153		
+ia_b	https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=91&session=2&department=**ALL**	robots-ok	500		3574		
+ia_c	https://www.legis.iowa.gov/publications/otherResources/reportsFiled?ga=ALL&department=**ALL**	robots-ok	500		3574		
+ky_ag	https://apps.legislature.ky.gov/AgencyReports/IJC/AR/AG/index.html	robots-ok	200	text/html	22594		
+ky_chfs	https://apps.legislature.ky.gov/AgencyReports/IJC/AR/CHFS/index.html	robots-ok	200	text/html	24590		
+ca_q	https://agencyreports.ca.gov/search_public?combine=report	robots-ok	200	text/html; charset=utf-8	247312		
+ca_due	https://agencyreports.ca.gov/search_public?field_agencyreport_duedate_value=2026	robots-ok	200	text/html; charset=utf-8	98059		
+wv_2025	https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm	robots-ok	200	text/html;charset=UTF-8	93488		
+wv_all	https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm	robots-ok	200	text/html;charset=UTF-8	93488		
+co_xsp	https://www.leg.state.co.us/library/reports.nsf/reports.xsp	robots-ok	403		2995		
+nj_chunk	https://njleg.gov/_next/static/chunks/pages/legislative-reports-81bae1c8368c2e1d.js	robots-ok	200	application/javascript; charset=UTF-8	4638		
+ut_sub	https://le.utah.gov/AgencyRP/getReports.jsp?action=submitted&filter_agency=&filter_subject=&filter_recipient=	robots-ok	200	application/json;charset=UTF-8	165926		
+ut_over	https://le.utah.gov/AgencyRP/getReports.jsp?action=overdue	robots-ok	200	application/json;charset=UTF-8	4		
+ne_2015	https://nebraskalegislature.gov/agencies/list_agency_reports.php	robots-ok	200	text/html; charset=UTF-8	209355		
+oh_2019	https://lsc.ohio.gov/publications/monthly-agency-reports/2019	robots-ok	200	text/html;charset=UTF-8	16856		
+sc_full	https://www.scstatehouse.gov/reports/reports.php	robots-ok	200	text/html; charset=UTF-8	233173	https://www.scstatehouse.gov/reports/reports	
