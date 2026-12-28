@@ -103,6 +103,8 @@ def lis_meetings():
         rows = body.get("Schedules") if isinstance(body, dict) else body
         print(f"schedule: LIS answered with {sorted(params)}: {len(rows or [])} items; fields {sorted(rows[0].keys()) if rows else []}")
         if rows:
+            for m in rows[:60]:  # public schedule entries, logged so the chamber rules can be checked
+                print("  lis:", str(m.get("ScheduleDate"))[:10], m.get("ScheduleTime"), "|", m.get("OwnerName"), "|", m.get("ScheduleType"), "|", str(m.get("Description") or "")[:70].replace("\n", " "), "| public" if m.get("IsPublic") else "| not public")
             break
     out = []
     for m in rows or []:
