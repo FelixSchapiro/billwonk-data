@@ -1,0 +1,102 @@
+var submittedTable;
+
+$(document).ready(function () {
+    $("#submittedFilterBox").hide();
+
+    submittedTable = $('#submittedResultTbl').DataTable({
+        "paging": true,
+        "searching": true,
+        "processing": true,
+        // "serverSide": true,
+        "ajax": {
+            "url": "getReports.jsp",
+            "type": "GET",
+            "data": function (data) {
+                data.action = "submitted";
+                data.filter_agency = $("#filterS_agencySel").val();
+                data.filter_subject = $("#filterS_subjectSel").val();
+                data.filter_recipient = $("#filterS_recipientSel").val();
+            },
+            "dataSrc": "reports"
+        },
+        "columns": [
+            {
+                "data": "title",
+                "render": function (data, type, full, meta) {
+                    return `<a href='/AgencyRP/reportingDetail.jsp?rid=${full.reportId}' target='_blank'>${data}</a>`;
+                }
+            },
+            {"data": "dueDate"},
+            {
+                "data": "submittedDate",
+                "render": function (data, type, full, meta) {
+                    try {
+                        var date = new Date(data);
+                        var year = date.getFullYear();
+                        var month = ("0" + (date.getMonth() + 1)).slice(-2);
+                        var day = ("0" + date.getDate()).slice(-2);
+                        var hours = ("0" + date.getHours()).slice(-2);
+                        var minutes = ("0" + date.getMinutes()).slice(-2);
+
+                        return year + "-" + month + "-" + day + " " + hours + ":" + minutes;
+                    } catch (error) {
+                        return data;
+                    }
+                }
+            },
+            {
+                "data": "submissionStatus",
+                "render": function (data, type, full, meta) {
+                    switch (data) {
+                        case 1:
+                            return "Rejected";
+                        case 2:
+                            return "Yes";
+                        case 3:
+                            return "No";
+                        default:
+                            return "Pending";
+                    }
+                }
+            },
+            {
+                "data": "submissionStatus",
+                "render": function (data, type, full, meta) {
+                    if (full.submissionStatus == 2 || full.submissionStatus == 3) {
+                        return "<a href=\"downloadFile.jsp?submissionId=" + full.submissionId + "\">Download Report</a>";
+                    } else {
+                        return "-";
+                    }
+                },
+                "searchable": false
+            },
+            {
+                "data": "active",
+                "render": function (data, type, full, meta) {
+                    return `${full.active ? "Active" : "Inactive" }`
+                },
+                "searchable": false
+            }
+        ]
+    });
+});
+
+function reloadSubmittedReport(e) {
+    e.preventDefault();
+    submittedTable.ajax.reload();
+}
+
+function clearSubmittedFilters() {
+    $("#filterS_agencySel").val("").trigger('change');
+    $("#filterS_subjectSel").val("").trigger('change');
+    $("#filterS_recipientSel").val("").trigger('change');
+    submittedTable.ajax.reload();
+}
+
+function toggleSubmittedFilters() {
+    $('#submittedFilterBox').toggle();
+}
+
+submittedTable?.on('error.dt', function (e, settings, techNote, message) {
+    console.warn("Request Submitted Reports Failed: DataTables Error:", message);
+});

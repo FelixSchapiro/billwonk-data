@@ -1,0 +1,53 @@
+var overdueTable;
+
+$(document).ready(function () {
+    $("#pendingFilterBox").hide();
+
+    overdueTable = $('#pendingResultTbl').DataTable({
+        "paging": true,
+        "searching": true,
+        "processing": true,
+        // "serverSide": true,
+        "ajax": {
+            "url": "getReports.jsp",
+            "type": "GET",
+            "data": function (data) {
+                data.action = "late";
+                data.filter_agency = $("#filterP_agencySel").val();
+                data.filter_subject = $("#filterP_subjectSel").val();
+                data.filter_recipient = $("#filterP_recipientSel").val();
+            },
+            "dataSrc": "reports",
+        },
+        "columns": [
+            {
+                "data": "title",
+                "render": function (data, type, full, meta) {
+                    return `<a href='/AgencyRP/reportingDetail.jsp?rid=${full.reportId}' target='_blank'>${data}</a>`;
+                }
+            },
+            {"data": "dueDate"},
+        ]
+    })
+})
+
+function reloadPendingReport(e) {
+    e.preventDefault();
+    overdueTable.ajax.reload();
+}
+
+function clearPendingFilters() {
+    $("#filterP_subjectSel").val("").trigger('change');
+    $("#filterP_agencySel").val("").trigger('change');
+    $("#filterP_recipientSel").val("").trigger('change');
+    overdueTable.ajax.reload();
+}
+
+function togglePendingFilters() {
+    $('#pendingFilterBox').toggle();
+}
+
+
+overdueTable?.on('error.dt', function (e, settings, techNote, message) {
+    console.warn("Request Overdue Reports Failed: DataTables Error:", message);
+});

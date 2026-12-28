@@ -1,0 +1,170 @@
+var reportsTable;
+$(document).ready(function () {
+    loadAgencies();
+    loadRecipients();
+    loadSubjects();
+
+    // Hide the filter box
+    $("#reportFilterBox").hide();
+
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('aid')) {
+        $("#reportFilterBox").show();
+        // somehow this part is not working
+        const aidValue = url.searchParams.get('aid');
+        // Set the value of the select element
+        $('#filter_agencySel').val(aidValue);
+        // Trigger the 'change' event on the select element
+        $('#filter_agencySel').trigger('change');
+    }
+
+    reportsTable = $('#resultTbl').DataTable({
+        "paging": true,
+        "searching": false,
+        "processing": true,
+        "serverSide": true,
+        // "deferLoading": 50, // Load data initially
+        "ajax": {
+            "url": "getReports.jsp",
+            "type": "GET",
+            "data": function (data) {
+                data.action = "list";
+                data.search = $("#reportSearchTxt").val();
+                data.filter_agency = $("#filter_agencySel").val() || url.searchParams.get('aid');
+                data.filter_subject = $("#filter_subjectSel").val();
+                data.filter_recipient = $("#filter_recipientSel").val();
+                // Add pagination parameters
+                data.draw = data.draw || (reportsTable ? reportsTable.page.info().draw : 1);
+                data.start = data.start || 0;   // Page start index
+                data.length = data.length || 10; // Page length (number of records per page)
+            },
+            "dataSrc": "reports",
+        },
+        "columns": [
+            {
+                "data": null, // Use null to represent custom rendering
+                "render": function (data, type, full, meta) {
+                    // Create custom HTML content for each row
+                    let active = JSON.parse(data.active)
+                    let activeString = ""
+                    if (!active) {
+                        activeString = " <span class=\"tooltip-wrapper\">" +
+                            "<span class=\"inactive-badge\">Inactive</span>" +
+                            "<span class=\"info-icon\">&#9432;</span>" +
+                            "<span class=\"tooltip-text\">Inactive reports no longer need submissions or active management</span>" +
+                            "</span>";
+                    }
+                    var html = "<div class=\"reportBox\">" +
+                        "<div class=\"reportTitle\"><a target=\"_blank\" href=\"reportingDetail.jsp?rid=" + data.reportID + "\">" + data.title + "</a>" + activeString + "</div>" +
+                        "<div class=\"flexrow\">" +
+                        "<div class=\"leftcol\">" +
+                        "<div class=\"reportCommittee\" style='width: 30%'><span class=\"lbl\">Recipients:</span>" +
+                        "<ul class=\"recipientUL\">";
+
+                    for (var i = 0; i < data.recipients.length; i++) {
+                        html += "<li>" + data.recipients[i].name + "</li>";
+                    }
+
+                    html += "</ul></div>" +
+                        "<div class=\"reportingEntity\" style='width: 30%'><span class=\"lbl\">Reporting Agency:</span> " +
+                        "<ul class=\"agenciesUL\">";
+
+                    for (var i = 0; i < data.agencies.length; i++) {
+                        html += "<li>" + data.agencies[i].name + "</li>";
+                    }
+
+                    html += "</ul></div>";
+
+                    if(data.citation !== "null"){
+                        html += "<div class=\"reportLaw\"><span class=\"lbl\">Citation:</span> " +
+                            "<li><a target=\"_blank\" href=\"https://le.utah.gov/asp/codelookup/codelookup.asp?section=" + data.citation + "\">" + data.citation + "</a>" +
+                            "</li>" +
+                            "</div>"
+                    }
+
+                    html += "</div></div></div>";
+
+                    return html;
+                }
+            },
+        ],
+    });
+})
+;
+
+function reloadReport(e) {
+    e.preventDefault();
+    reportsTable.ajax.reload();
+}
+
+function clearReportFilters() {
+
+    const url = new URL(window.location.href);
+    // Remove all query parameters
+    url.search = '';
+    // Replace the current URL with the modified URL
+    window.history.replaceState({}, document.title, url.toString());
+    location.reload();
+    // $("#reportSearchTxt").val("").trigger('change');
+    // $("#filter_agencySel").val("").trigger('change');
+    // $("#filter_subjectSel").val("").trigger('change');
+    // $("#filter_recipientSel").val("").trigger('change');
+    // reportsTable.ajax.reload();
+}
+
+function toggleReportFilters() {
+    $('#reportFilterBox').toggle();
+}
+
+reportsTable?.on('error.dt', function (e, settings, techNote, message) {
+    console.warn("Request Reports Failed: DataTables Error:", message);
+});
+
+function loadAgencies() {
+    $.getJSON("getAgencies.jsp")
+        .done(function (json) {
+            if (json.agencies) {
+                $("#filter_agencySel,#filterP_agencySel,#filterS_agencySel").html("<option value=\"\">-Select Agency-</option>");
+                $.each(json.agencies, function (i, agency) {
+                    $("#filter_agencySel,#filterP_agencySel,#filterS_agencySel").append("<option value=\"" + agency.agencyID + "\">" + agency.name + "</option>");
+                });
+            }
+            // Get the current URL
+            const url = new URL(window.location.href);
+            // Create a URLSearchParams object from the URL
+            const searchParams = url.searchParams;
+            if (searchParams.has('aid')) {
+                $(`#filter_agencySel`).val(searchParams.get('aid')).change()
+            }
+        })
+        .fail(function (jqxhr, textStatus, error) {
+            console.warn("Request Failed: " + error);
+        });
+}
+
+function loadRecipients() {
+    $.getJSON("getRecipients.jsp")
+        .done(function (json) {
+            if (json.recipients) {
+                $("#filter_recipientSel,#filterP_recipientSel,#filterS_recipientSel").html("<option value=\"\">-Select Recipient-</option>");
+                $.each(json.recipients, function (i, recipient) {
+                    $("#filter_recipientSel,#filterP_recipientSel,#filterS_recipientSel").append("<option value=\"" + recipient.recipientID + "\">" + recipient.name + "</option>");
+                });
+            }
+        })
+}
+
+function loadSubjects() {
+    $.getJSON("getSubjects.jsp")
+        .done(function (json) {
+            if (json.subjects) {
+                $("#filter_subjectSel,#filterP_subjectSel,#filterS_subjectSel").html("<option value=\"\">-Select Subject-</option>");
+                $.each(json.subjects, function (i, subject) {
+                    $("#filter_subjectSel,#filterP_subjectSel,#filterS_subjectSel").append("<option value=\"" + subject.subjectCode + "\">" + subject.description + "</option>");
+                });
+            }
+        })
+        .fail(function (jqxhr, textStatus, error) {
+            console.warn("Request Failed: " + error);
+        });
+}
