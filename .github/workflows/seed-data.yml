@@ -8,6 +8,10 @@ on:
         description: "Replace an existing data branch (yes to confirm)"
         required: false
         default: "no"
+      paths:
+        description: "Instead, copy only these paths (for example public/data/reports) into the existing data branch"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -21,7 +25,9 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           OVERWRITE: ${{ inputs.overwrite }}
+          PATHS: ${{ inputs.paths }}
         run: |
+          if [ -n "$PATHS" ]; then exit 0; fi
           if git ls-remote --exit-code "https://github.com/${GITHUB_REPOSITORY}.git" refs/heads/data >/dev/null && [ "$OVERWRITE" != "yes" ]; then
             echo "The data branch already exists; nothing to do"; exit 1
           fi
@@ -36,7 +42,8 @@ jobs:
             /cache/
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - env:
+      - if: inputs.paths == ''
+        env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir d && cd d
@@ -51,3 +58,37 @@ jobs:
           du -sh public/data; git count-objects -vH | tail -2
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
           echo "Data branch ready"
+      - if: inputs.paths != ''
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: jobs
+      - if: inputs.paths != ''
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: d
+          fetch-depth: 1
+          sparse-checkout: |
+            /public/data/
+            /cache/
+          sparse-checkout-cone-mode: false
+      - if: inputs.paths != ''
+        env:
+          PATHS: ${{ inputs.paths }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          cd d
+          git config user.name "bill-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in $(printf '%s' "$PATHS" | tr -cd 'A-Za-z0-9_./ -'); do
+            case "$p" in public/data/*|cache/*) ;; *) echo "skipping $p"; continue ;; esac
+            case "$p" in *..*) echo "skipping $p"; continue ;; esac
+            if [ -e "../src/$p" ]; then mkdir -p "$(dirname "$p")"; rm -rf "$p"; cp -a "../src/$p" "$p"; git add --sparse -A -- "$p"; fi
+          done
+          if git diff --cached --quiet; then echo "Nothing new to copy"; exit 0; fi
+          git commit -qm "Copy from the BillWonk app repository: $PATHS"
+          git pull -q --rebase -X theirs origin data && git push -q origin HEAD:data
+          bash ../jobs/ci/r2.sh changed
