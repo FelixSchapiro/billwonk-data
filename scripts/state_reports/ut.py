@@ -1,6 +1,6 @@
 """Utah: agency reports to the Legislature, from the Legislature's reporting system (le.utah.gov/AgencyRP)."""
 import re
-from common import get, get_json, report, clean
+from common import get, get_json, report, clean, OutOfTime
 
 NAME = "Utah"
 BASE = "https://le.utah.gov/AgencyRP"
@@ -32,8 +32,8 @@ def read(old, log):
     subs = data.get("reports", [])
     old_by_report = {}
     for r in old.values():
-        if r.get("_rid"):
-            old_by_report[r["_rid"]] = r.get("_info") or {}
+        if r.get("_rid") and r.get("_info"):          # only details that were read; missing ones are tried again
+            old_by_report[r["_rid"]] = r["_info"]
     rows, infos = [], {}
     for s in subs:
         if s.get("submissionStatus") not in (2, 3):     # 2 met the requirement, 3 submitted but did not
@@ -43,7 +43,8 @@ def read(old, log):
             try:
                 infos[rid] = detail(rid, old_by_report)
             except Exception as e:
-                log(f"ut: report {rid}: {e}")
+                if not isinstance(e, OutOfTime):
+                    log(f"ut: report {rid}: {e}")
                 infos[rid] = {}
         info = infos[rid]
         recips = f"Sent to {info['recipients']}." if info.get("recipients") else ""
@@ -53,5 +54,5 @@ def read(old, log):
                    summary=" ".join(x for x in [info.get("desc", ""), recips] if x), due=s.get("dueDate") or "")
         r["_rid"], r["_info"] = rid, info
         rows.append(r)
-    log(f"ut: {len(rows)} submitted reports for {len(infos)} requirements")
+    log(f"ut: {len(rows)} submitted reports for {len(infos)} requirements ({sum(1 for i in infos.values() if not i)} details left for the next run)")
     return rows
