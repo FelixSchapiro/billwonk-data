@@ -32,5 +32,7 @@ jobs:
         run: python3 scripts/build_legislators.py
       - run: python3 scripts/build_donors.py
         continue-on-error: true
+      - run: pip install --quiet pillow && python3 scripts/shrink_photos.py
+        continue-on-error: true
       - if: always()
-        run: bash ci/publish.sh "Refresh legislators" public/data
+        run: bash ci/publish.sh "Refresh legislators" public/data originals
