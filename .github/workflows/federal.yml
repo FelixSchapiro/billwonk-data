@@ -11,7 +11,7 @@ on:
         required: false
         default: ""
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: refresh-federal
   cancel-in-progress: false
@@ -25,7 +25,9 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/billwonk
         with:
-          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          r2-account: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       - env:
           CONGRESSES: ${{ inputs.congresses }}
         run: python3 scripts/build_federal.py $(printf '%s' "$CONGRESSES" | tr -cd '0-9 ')

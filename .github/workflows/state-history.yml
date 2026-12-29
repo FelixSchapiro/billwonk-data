@@ -16,7 +16,7 @@ on:
         required: false
         default: "600"
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: state-history
   cancel-in-progress: false
@@ -30,7 +30,9 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/billwonk
         with:
-          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          r2-account: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       - uses: actions/cache/restore@v4
         with:
           path: cache/hist-*.json

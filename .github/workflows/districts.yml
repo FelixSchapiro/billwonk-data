@@ -6,7 +6,7 @@ on:
     - cron: "20 11 1 * *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: districts
   cancel-in-progress: false
@@ -20,7 +20,9 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/billwonk
         with:
-          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          r2-account: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       - run: python3 scripts/build_districts.py
       - run: python3 scripts/build_state_profiles.py
       - if: always()

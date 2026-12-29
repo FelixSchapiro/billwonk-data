@@ -7,7 +7,7 @@ on:
     - cron: "50 11 * 4-12 *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: va-floor
   cancel-in-progress: false
@@ -21,7 +21,9 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/billwonk
         with:
-          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          r2-account: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           sparse: |
             /public/data/*.json
             /public/data/[12][0-9][0-9][0-9][0-9]/

@@ -8,7 +8,7 @@ on:
         required: false
         default: ""
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: state-districts
   cancel-in-progress: false
@@ -22,7 +22,9 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/billwonk
         with:
-          token: ${{ secrets.BILLWONK_PUSH_TOKEN }}
+          r2-account: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       - run: pip install -q pyshp
       - env:
           STATES: ${{ inputs.states }}

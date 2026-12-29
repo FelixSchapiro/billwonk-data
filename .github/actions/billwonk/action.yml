@@ -1,9 +1,22 @@
 name: BillWonk data checkout
-description: Checks out BillWonk's published data next to these scripts.
+description: Checks out BillWonk's data (this repository's data branch) next to these scripts, with the R2 keys for publishing.
 inputs:
+  r2-account:
+    description: Cloudflare account ID for R2
+    required: false
+    default: ""
+  r2-key:
+    description: R2 access key ID
+    required: false
+    default: ""
+  r2-secret:
+    description: R2 secret access key
+    required: false
+    default: ""
   token:
-    description: Token that can read and write BillWonk's data
-    required: true
+    description: No longer used (data now lives in this repository)
+    required: false
+    default: ""
   sparse:
     description: Paths of BillWonk's data this job needs
     required: false
@@ -16,12 +29,17 @@ runs:
   steps:
     - uses: actions/checkout@v4
       with:
-        repository: FelixSchapiro/va-bill-tracker
-        token: ${{ inputs.token }}
+        ref: data
         path: .billwonk
         fetch-depth: 1
         sparse-checkout: ${{ inputs.sparse }}
         sparse-checkout-cone-mode: false
         persist-credentials: true
     - shell: bash
-      run: bash ci/setup.sh
+      env:
+        R2A: ${{ inputs.r2-account }}
+        R2K: ${{ inputs.r2-key }}
+        R2S: ${{ inputs.r2-secret }}
+      run: |
+        bash ci/setup.sh
+        { echo "R2_ACCOUNT_ID=$R2A"; echo "R2_ACCESS_KEY_ID=$R2K"; echo "R2_SECRET_ACCESS_KEY=$R2S"; } >> "$GITHUB_ENV"
