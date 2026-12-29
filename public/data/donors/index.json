@@ -1,0 +1,76 @@
+{
+ "states": {
+  "ca": {
+   "matched": 110,
+   "members": 120,
+   "withDonors": 110,
+   "published": true
+  },
+  "co": {
+   "matched": 90,
+   "members": 100,
+   "withDonors": 89,
+   "published": true
+  },
+  "hi": {
+   "matched": 71,
+   "members": 76,
+   "withDonors": 70,
+   "published": true
+  },
+  "il": {
+   "matched": 157,
+   "members": 177,
+   "withDonors": 156,
+   "published": true
+  },
+  "in": {
+   "matched": 139,
+   "members": 150,
+   "withDonors": 139,
+   "published": true
+  },
+  "mn": {
+   "matched": 190,
+   "members": 200,
+   "withDonors": 190,
+   "published": true
+  },
+  "ne": {
+   "matched": 46,
+   "members": 49,
+   "withDonors": 46,
+   "published": true
+  },
+  "nm": {
+   "matched": 81,
+   "members": 111,
+   "withDonors": 79,
+   "published": true
+  },
+  "ok": {
+   "matched": 145,
+   "members": 149,
+   "withDonors": 145,
+   "published": true
+  },
+  "pa": {
+   "matched": 225,
+   "members": 253,
+   "withDonors": 21,
+   "published": false
+  },
+  "tx": {
+   "matched": 134,
+   "members": 177,
+   "withDonors": 133,
+   "published": true
+  },
+  "wa": {
+   "matched": 124,
+   "members": 147,
+   "withDonors": 123,
+   "published": true
+  }
+ }
+}

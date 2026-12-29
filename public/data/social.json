@@ -1,0 +1,111 @@
+{
+ "updated": "2026-12-22",
+ "note": "Kept by hand. The hourly data job never changes this file. Each event needs a stable id; start and end are Eastern time.",
+ "events": [
+  {
+   "date": "2027-01-18",
+   "time": "9:30 to 11:30 AM",
+   "title": "Legislator reception",
+   "host": "Network NOVA and Virginia Grassroots Coalition",
+   "venue": "Capitol Building, Richmond",
+   "url": "https://networknova.substack.com/p/badass-briefing-december-16-2026",
+   "id": "network-nova-reception",
+   "start": "2027-01-18T09:30",
+   "end": "2027-01-18T11:30"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "5:00 to 7:00 PM",
+   "title": "Richmond District Kick Off Bonanza",
+   "host": "AGC Virginia, Richmond District",
+   "venue": "Capital Ale House, 623 E. Main St.",
+   "note": "Held the evening before AGC Virginia's Construction Day on the Hill.",
+   "url": "https://www.agcva.org/events/richmond-district-kick-off-bonanza",
+   "id": "agc-richmond-kickoff",
+   "start": "2027-01-19T17:00",
+   "end": "2027-01-19T19:00"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "6:00 to 8:00 PM",
+   "title": "Viva Virginia reception",
+   "host": "Northern Virginia Chamber of Commerce",
+   "venue": "Gather & Hem Bar, Hilton Richmond Downtown, 501 E. Broad St.",
+   "note": "Follows the chamber's Lobby Day.",
+   "url": "https://nvcbusiness.org/lobby-day-viva-virginia/",
+   "id": "nvc-viva-virginia",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T20:00"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "5:30 to 8:00 PM",
+   "title": "Dental Days legislative reception",
+   "host": "Virginia Dental Association",
+   "venue": "Omni Richmond Hotel, 100 S. 12th St.",
+   "url": "https://vadental.org/dental-days",
+   "id": "vda-dental-days-reception",
+   "start": "2027-01-21T17:30",
+   "end": "2027-01-21T20:00"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "6:00 to 8:00 PM",
+   "title": "Old Dominion Assembly Legislative Reception",
+   "host": "Virginia Chamber of Commerce",
+   "venue": "Omni Richmond Hotel, 100 S. 12th St.",
+   "note": "Part of Chamber Day at the Capitol.",
+   "url": "https://vachamber.com/event/2027-chamber-day-at-the-capitol-and-old-dominion-assembly-legislative-reception/",
+   "id": "va-chamber-old-dominion-assembly",
+   "start": "2027-01-27T18:00",
+   "end": "2027-01-27T20:00"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "6:30 to 8:30 PM",
+   "title": "Taste of VRLTA legislative reception",
+   "host": "Virginia Restaurant, Lodging & Travel Association",
+   "venue": "John Marshall Ballrooms",
+   "note": "Part of Day on the Hill. The host lists the agenda as tentative.",
+   "url": "https://members.vrlta.org/ap/Events/Register/G9FKWzVIJFxCK",
+   "id": "vrlta-taste-reception",
+   "start": "2027-01-27T18:30",
+   "end": "2027-01-27T20:30"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "4:30 to 6:30 PM",
+   "title": "VACo Legislative Reception",
+   "host": "Virginia Association of Counties",
+   "venue": "Omni Richmond Hotel",
+   "note": "Follows VACo's Local Government Day.",
+   "url": "https://www.vaco.org/education-and-events/local-government-day/",
+   "id": "vaco-legislative-reception",
+   "start": "2027-01-28T16:30",
+   "end": "2027-01-28T18:30"
+  },
+  {
+   "date": "2027-02-02",
+   "time": "5:30 to 8:00 PM",
+   "title": "VABA Legislative Reception",
+   "host": "Virginia Aviation Business Association",
+   "venue": "Main Street Station",
+   "url": "https://vabalegislativereception.wildapricot.org/event-6676236",
+   "id": "vaba-legislative-reception",
+   "start": "2027-02-02T17:30",
+   "end": "2027-02-02T20:00"
+  },
+  {
+   "date": "2027-02-03",
+   "time": "6:00 to 7:30 PM",
+   "title": "Legislative Conference reception",
+   "host": "Virginia Health Care Association and Virginia Center for Assisted Living",
+   "venue": "",
+   "note": "Members invite their legislators. The host hasn't posted the venue.",
+   "url": "https://www.vhca.org/events-education/legislative-conference/",
+   "id": "vhca-vcal-reception",
+   "start": "2027-02-03T18:00",
+   "end": "2027-02-03T19:30"
+  }
+ ]
+}
