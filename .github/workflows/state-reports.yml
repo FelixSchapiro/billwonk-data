@@ -14,6 +14,10 @@ on:
         description: "Reread each state's whole list (1), not just what is new"
         required: false
         default: "0"
+      secs:
+        description: "Minutes of reading allowed per state, times 60 (default 1500)"
+        required: false
+        default: "1500"
 permissions:
   contents: write
 concurrency:
@@ -36,5 +40,6 @@ jobs:
         env:
           STATES: ${{ github.event.inputs.states }}
           FULL: ${{ github.event.inputs.full }}
+          REPORT_SECS: ${{ github.event.inputs.secs || '1500' }}
       - if: always()
         run: bash ci/publish.sh "Refresh state reports" public/data "cache/streports-*.json"
