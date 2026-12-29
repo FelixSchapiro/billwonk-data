@@ -26,6 +26,10 @@ jobs:
           r2-account: ${{ secrets.R2_ACCOUNT_ID }}
           r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
           r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          sparse: |
+            /public/data/
+            !/public/data/photos/st/
+            /cache/
       - run: "pip install --quiet pyshp==2.3.1 && pip install --quiet --only-binary=:all: duckdb"
       - env:
           MAPS: ${{ inputs.maps }}
