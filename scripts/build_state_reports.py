@@ -55,7 +55,7 @@ def build_state(st):
         common.DEADLINE[0] = None
     if fresh is None:
         return None
-    merged = dict(old)
+    merged = {} if os.environ.get("FULL") == "1" else dict(old)   # a full reread replaces the old list
     for r in fresh:
         if r.get("title") and r.get("id"):
             merged[r["id"]] = r
