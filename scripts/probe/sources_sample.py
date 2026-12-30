@@ -33,7 +33,7 @@ for name, path in [("amd_list", "Budget.Amendments.1.ListOfYearSessionAmendment/
     log.append([name, s, t, len(b)])
     open(f"{out}/{name}.json", "wb").write(b)
     time.sleep(2)
-for fid in ["1199247", "1218668", "1092342", "1170586", "1205103", "1097201"]:
+for fid in os.environ.get("FIDS", "1199247 1092342").split():
     s, t, b = get(f"https://lis.blob.core.windows.net/files/{fid}.PDF")
     log.append(["fis_" + fid, s, t, len(b)])
     if s == 200:

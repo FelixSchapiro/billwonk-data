@@ -2,6 +2,11 @@ name: Sample new data sources
 # One-off sample for budget amendments, fiscal impact statements and Town Hall. Runs only by hand; saves to a probe-sources branch.
 on:
   workflow_dispatch:
+    inputs:
+      fids:
+        description: statement file ids
+        required: false
+        default: "1199247 1092342"
 permissions:
   contents: write
 jobs:
@@ -12,6 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - run: python3 scripts/probe/sources_sample.py /tmp/out
+        env:
+          FIDS: ${{ github.event.inputs.fids }}
       - run: |
           cd /tmp/out
           git init -q -b probe-sources
