@@ -1,0 +1,17 @@
+{
+ "budget_home": "https://budget.lis.virginia.gov/",
+ "budget_amend_2026": "https://budget.lis.virginia.gov/amendments/2026/1/",
+ "budget_sess_2026": "https://budget.lis.virginia.gov/bill/2026/1/",
+ "budget_member": "https://budget.lis.virginia.gov/amendments/2026/1/member/",
+ "lis_datafiles": "https://lis.virginia.gov/data-files",
+ "lis_developers": "https://lis.virginia.gov/developers",
+ "townhall_home": "https://townhall.virginia.gov/",
+ "townhall_rss": "https://townhall.virginia.gov/um/chooseRSS.cfm",
+ "townhall_mandates": "https://townhall.virginia.gov/L/ViewMandates.cfm",
+ "lobbyist_home": "https://lobbyist.virginia.gov/",
+ "soc_lobbyist": "https://www.commonwealth.virginia.gov/official-documents/lobbyist-in-a-box/",
+ "soc_lobbying": "https://www.commonwealth.virginia.gov/va-government/lobbyists/",
+ "fis_a": "https://lis.blob.core.windows.net/files/1199247.PDF",
+ "fis_b": "https://lis.blob.core.windows.net/files/1092342.PDF",
+ "fis_c": "https://lis.blob.core.windows.net/files/1205103.PDF"
+}
