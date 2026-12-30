@@ -1,0 +1,86 @@
+[
+ [
+  "blob_robots",
+  400,
+  "application/xml",
+  226
+ ],
+ [
+  "townhall_robots",
+  200,
+  "text/plain",
+  75
+ ],
+ [
+  "budget_robots",
+  200,
+  "text/html; charset=utf-8",
+  13027
+ ],
+ [
+  "amd_list",
+  200,
+  "application/xml; charset=utf-8",
+  206
+ ],
+ [
+  "bill_list",
+  200,
+  "application/xml; charset=utf-8",
+  43065
+ ],
+ [
+  "hb30_mr",
+  200,
+  "application/xml; charset=utf-8",
+  286
+ ],
+ [
+  "hb30_ca",
+  200,
+  "application/xml; charset=utf-8",
+  286
+ ],
+ [
+  "fis_1091483",
+  200,
+  "application/pdf",
+  150612
+ ],
+ [
+  "fis_1213145",
+  200,
+  "application/pdf",
+  104802
+ ],
+ [
+  "fis_1141193",
+  200,
+  "application/pdf",
+  109832
+ ],
+ [
+  "fis_1162350",
+  200,
+  "application/pdf",
+  110184
+ ],
+ [
+  "fis_1094521",
+  200,
+  "application/pdf",
+  96233
+ ],
+ [
+  "th_action",
+  200,
+  "text/html;charset=UTF-8",
+  14389
+ ],
+ [
+  "th_underway",
+  200,
+  "text/html;charset=UTF-8",
+  453478
+ ]
+]
