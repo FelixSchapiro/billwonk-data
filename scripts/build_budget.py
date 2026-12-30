@@ -48,6 +48,7 @@ def member_id(code):
 def read_session(year, stype):
     sid = f"{year}{stype}"
     index = get(f"{BASE}/mbramendments/{year}/{stype}/")
+    names = {member_id(c): text(n) for c, n in re.findall(rf'href="/mbramendment/{year}/{stype}/([HS]\d+)"[^>]*>(.*?)</a>', index, re.S)}
     codes = sorted(set(re.findall(rf'href="/mbramendment/{year}/{stype}/([HS]\d+)"', index)))
     print(f"{sid}: {len(codes)} members with amendments", file=sys.stderr)
     out = []
@@ -72,7 +73,7 @@ def read_session(year, stype):
         if k not in seen:
             seen.add(k)
             uniq.append(a)
-    return sid, uniq
+    return sid, uniq, names
 
 
 def main():
@@ -81,7 +82,7 @@ def main():
         year += 1  # the coming session's amendments start posting in January
     sessions = [(year, 1), (year - 1, 1)]
     for y, t in sessions:
-        sid, rows = read_session(y, t)
+        sid, rows, names = read_session(y, t)
         if not rows:
             print(f"{sid}: none posted yet", file=sys.stderr)
             continue
@@ -89,11 +90,11 @@ def main():
         if not os.path.isdir(d):
             continue
         keys = ["m", "bill", "ver", "stage", "item", "num", "title", "y1", "y2", "refs", "url"]
-        doc = {"source": f"{BASE}/amendments/{y}/{t}/", "stages": STAGES, "fields": keys,
+        doc = {"source": f"{BASE}/amendments/{y}/{t}/", "stages": STAGES, "fields": keys, "members": names,
                "rows": [[r[k] for k in keys] for r in rows], "generated": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
         path = os.path.join(d, "budget.json")
         old = json.load(open(path)) if os.path.exists(path) else {}
-        if old.get("rows") == doc["rows"]:
+        if old.get("rows") == doc["rows"] and old.get("members") == names:
             print(f"{sid}: unchanged ({len(rows)})", file=sys.stderr)
             continue
         json.dump(doc, open(path, "w"), separators=(",", ":"))
