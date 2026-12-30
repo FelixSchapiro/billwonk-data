@@ -1,0 +1,813 @@
+                         DEPARTMENT OF TAXATION
+                         2026 Fiscal Impact Statement
+1. Patron Richard C. ''Rip'' Sullivan, Jr.                2.   Bill Number HB 900
+                                                               House of Origin:
+3. Committee House Finance                                       X Introduced
+                                                                      Substitute
+                                                                      Engrossed
+4. Title Sales and use tax on taxable services and
+         digital personal property; taxes levied in            Second House:
+         certain transportation districts; funding for              In Committee
+         transportation                                             Substitute
+                                                                    Enrolled
+
+5. Summary/Purpose:
+
+   This bill would decrease the statewide retail sales and use tax from 4.3 percent to
+   four percent and expand the tax base to include certain services and digital personal
+   property.
+
+   The bill would also impose (i) an additional retail sales and use tax in any county or
+   city that is a member of the Northern Virginia Transportation Commission (“NVTC”)
+   at the rate of 0.385 percent; any county or city that is embraced by the Northern
+   Virginia Transportation Authority but that is not a member of the NVTC at the rate of
+   0.615 percent; and any county or city that is a member of the Potomac and
+   Rappahannock Transportation Commission (“PRTC”) at the rate of 0.2 percent; (ii) a
+   retail delivery fee in the amount of 20 cents upon each retail delivery made in any
+   county or city located within the Northern Virginia Transportation Commission; and
+   (iii) a regional highway use fee on all vehicles in the Commonwealth that are subject
+   to the existing highway use fee.
+
+   If enacted during the regular session of the 2026 General Assembly, this bill would
+   become effective July 1, 2026.
+
+6. Budget amendment necessary: Yes.
+   Page 1, Revenue Estimates
+   Item 261 and 263, Department of Taxation
+   Item 421, Virginia Commercial Space Flight Authority
+   Item 422, Department of Aviation
+   Item 426 and 430, Department of Motor Vehicles
+   Item 431, Virginia Passenger Rail Authority
+   Item 433 and 434, Department of Rail and Public Transportation
+   Item 438, 439, and 446, Virginia Department of Transportation
+   Item 450, Virginia Port Authority
+
+
+
+HB 900                                  -1-                           1/25/2026 4:33 PM
+7. Fiscal Impact Estimates are: Preliminary. (See Line 8.)
+   7a. Expenditure Impact:
+          Fiscal Year       Dollars         Positions          Fund
+            2026-27        $117,455             0               GF
+            2027-28        $412,200             4               GF
+            2028-29        $409,044             4               GF
+            2029-30        $416,841             4               GF
+            2030-31        $424,794             4               GF
+            2031-32        $432,906             4               GF
+
+   7b. Revenue Impact:
+         Fiscal Year         Dollars               Fund
+           2026-27          $1,067.0M               GF
+                            $1,507.0M              NGF*
+            2027-28         $1,212.3M               GF
+                            $1,702.4M              NGF*
+            2028-29         $1,260.9M               GF
+                            $1,767.3M              NGF*
+            2029-30         $1,311.0M               GF
+                            $1,836.0M              NGF*
+            2030-31         $1,361.6M               GF
+                            $1,910.1M              NGF*
+            2031-32         $1,416.2M               GF
+                            $1,986.4M              NGF*
+
+   *Non-General Funds (“NGF”) revenues consist of the Commonwealth Transportation
+   Fund (“CTF”), Local, and “Other,” as defined on Line 8.
+
+8. Fiscal implications:
+
+   Department of Taxation
+
+   Administrative Costs
+
+   The Department requests a delayed effective date of January 1, 2027, due to the
+   system changes required by this legislation and resource commitments associated
+   with the Integrated Revenue Management System (IRMS) replacement project.
+   Changes needed to implement this bill would impact work in progress for the first
+   rollout of the new system scheduled for September 2026. For more information on
+   the new system implementation releases, see the 2025 Status Report on the
+   Replacement of the Integrated Revenue Management System (IRMS).
+
+   The Department would incur estimated expenditures as shown above. Such costs
+   would primarily consist of costs associated with four FTEs to ensure compliance with
+   the taxation of services and digital personal property, the related distribution
+
+
+
+HB 900                                -2-                             1/25/2026 4:33 PM
+  requirements, and the retail delivery fee. Changes would also be required to the
+  Department’s forms and systems.
+
+  The provision of this bill decreasing the statewide retail sales and use tax from 4.3
+  percent to four percent would be considered routine, and the Department does not
+  require additional funding.
+
+  Revenue Impact
+
+  The bill would result in positive General Fund revenue impacts of $1.07 billion in
+  Fiscal Year 2027, $1.21 billion in Fiscal Year 2028, and $1.26 billion in Fiscal Year
+  2029. The bill would also increase Commonwealth Transportation Fund Revenues
+  by $432.5 million in Fiscal Year 2027, $489.3 million in Fiscal Year 2028, and $507.4
+  million in Fiscal Year 2029. The bill also results in additional regional transportation
+  funding as described below.
+
+  The overall estimated impact of this bill is shown below in millions of dollars:
+
+     Fiscal Year          2027       2028          2029        2030             2031            2032
+   Total Revenue         $2,574.0   $2,914.7      $3,028.2    $3,147.0      $3,271.7           $3,402.6
+   General Fund          $1,067.0   $1,212.3      $1,260.9    $1,311.0      $1,361.6           $1,416.2
+    GF-
+                         $411.0     $470.1        $491.3       $512.7        $533.5             $557.5
+   Unrestricted
+    GF-Restricted        $656.0     $742.2        $769.6       $798.3        $828.1             $858.7
+   CTF                   $432.5     $489.3        $507.4       $526.4        $546.0             $566.2
+   Local                 $480.6     $543.7        $563.8       $584.8        $606.7             $629.1
+   Other*                $593.8     $669.4        $696.0       $724.8        $757.4             $791.1
+
+  *Other revenues consist of additional revenues resulting from base expansion in
+  existing regional districts; the impact of base expansion on new regional
+  transportation districts defined in the bill; additional revenues from new regional
+  sales and use taxes in certain transportation districts defined in the bill; revenues
+  from the proposed change in the Highway Use Fee; and the proposed Retail
+  Delivery Fee. These impacts are summarized below, in millions of dollars:
+
+              Fiscal Year               2027       2028      2029        2030          2031         2032
+   Total Other                         $593.8     $669.4     $696.0      $724.8        $757.4      $791.1
+   SUT Base Expansion, existing
+                                       $242.1     $273.8     $283.9      $294.5        $305.6      $316.8
+   regional districts
+   SUT Base Expansion, new
+                                       $79.7       $90.2     $93.5       $97.0         $100.6      $104.3
+   regional districts
+   Additional Regional Sales and
+                                       $219.7     $245.8     $252.9      $260.7        $269.5      $277.2
+   Use Taxes
+   Highway Use Fee                     $29.9       $34.5     $39.8       $45.8         $53.9        $64.2
+   Retail Delivery Fee                 $22.4       $25.1     $25.9       $26.8         $27.8        $28.6
+     Totals may not sum due to rounding.
+
+HB 900                                      -3-                              1/25/2026 4:33 PM
+  Reduction of Statewide Sales and Use Tax Rate
+
+  The estimated General Fund revenue impact of reducing the statewide sales and
+  use tax rate from 4.3 to 4.0 percent is shown below, in millions of dollars:
+
+                           Fiscal Year            General Fund
+                                 2027                   ($413.2)
+                                 2028                   ($462.4)
+                                 2029                   ($475.7)
+                                 2030                   ($490.4)
+                                 2031                   ($506.9)
+                                 2032                   ($521.3)
+
+
+  Sales and Use Tax Base Expansion
+
+  The estimated impact of broadening the sales tax base to include digital products,
+  digital services, and other taxable services is shown below:
+
+    Fiscal     Total       General          GF-           GF-        Transp.       Local       Other
+     Year     Revenue       Fund         Unrestricted   Restricted                 Option
+    2027       $2,715.2    $1,480.3        $824.2        $656.0      $432.5        $480.6     $321.7
+    2028       $3,071.6    $1,674.6        $932.5        $742.2      $489.3        $543.7     $364.0
+    2029       $3,185.3    $1,736.6        $967.0        $769.6      $507.4        $563.8     $377.5
+    2030       $3,304.1    $1,801.3       $1,003.0       $798.3      $526.4        $584.8     $391.5
+    2031       $3,427.3    $1,868.5       $1,040.4       $828.1      $546.0        $606.7     $406.1
+    2032       $3,553.9    $1,937.5       $1,078.8       $858.7      $566.2        $629.1     $421.1
+
+
+  Additional Regional Sales and Use Taxes
+
+  The estimated impact of the new local sales and use tax rates provided for in the bill
+  are shown below by millions of dollars for each of the transportation districts and
+  commissions. These include:
+
+      •    An additional sales and use tax of 0.385% in any county or city that is a
+           member of the Northern Virginia Transportation Commission (NVTC).
+
+      •    An additional sales and use tax of 0.615% in any county or city that is
+           embraced by the Northern Virginia Transportation Authority (NVTA) but that is
+           not a member of the NVTC.
+
+      •    An additional sales and use tax of 0.2% in any county or city that is a member
+           of the Potomac and Rappahannock Transportation Commission (PRTC).
+
+  See Line 11 for more information on these districts and commissions.
+
+HB 900                                      -4-                                1/25/2026 4:33 PM
+                 Additional local sales and use tax (including SUT base expansion)
+
+   Fiscal Year       2027         2028                  2029          2030         2031          2032
+      NVTC          $189.8       $213.0                $219.6        $226.8       $234.7        $241.9
+      NVTA           $72.3        $81.1                 $83.7         $86.4        $89.4         $92.1
+      PRTC           $37.3        $41.9                 $43.2         $44.6        $46.1         $47.5
+     TOTAL          $299.4       $336.0                $346.5        $357.8       $370.2        $381.5
+
+  Regional Highway Use Fee
+
+  The Department used data supplied by the Department of Motor Vehicles (“DMV”) to
+  estimate the impact of the bill’s proposed Regional Highway Use Fee, which is
+  shown below in millions of dollars:
+
+     Fiscal         Forecast for the      Regional Highway           DMV Collection      Net Revenue for
+      Year         Highway User Fee       User Fee @ 29.34%              Cost*             distribution
+      2027             $103.40                    $30.34                  $0.47              $29.87
+      2028             $119.30                    $35.00                  $0.54              $34.47
+      2029             $137.60                    $40.37                  $0.62              $39.75
+      2030             $158.50                    $46.50                  $0.71              $45.79
+      2031             $186.70                    $54.78                  $0.84              $53.94
+      2032             $222.20                    $65.19                  $1.00              $64.19
+
+  Retail Delivery Fee
+
+  The estimated impact of the bill’s proposed Retail Delivery Fee in the amount of
+  $0.20 upon each retail delivery made in any county or city located within the NVTC,
+  is shown below in millions of dollars:
+
+                                       Fiscal Year              Revenue
+                                          2027                   $22.4
+                                          2028                   $25.1
+                                          2029                   $25.9
+                                          2030                   $26.8
+                                          2031                   $27.8
+                                          2032                   $28.6
+
+  Department of Planning and Budget
+
+  Statewide Transportation Revenues and Allocations
+
+  Most transportation revenue sources in the Commonwealth are deposited to the
+  Commonwealth Transportation Fund (“CTF”) and then allocated by formula to the
+
+
+
+HB 900                                           -5-                                  1/25/2026 4:33 PM
+  various transportation agencies and programs in the Commonwealth. The CTF is
+  first allocated to two subfunds:
+
+     •   Highway Maintenance and Operating Fund (“HMOF”), and
+
+     •   Transportation Trust Fund (“TTF”).
+
+  The TTF is further allocated to various transportation programs and agencies across
+  the Commonwealth.
+
+  HMOF expenditures are primarily incurred by the Virginia Department of
+  Transportation (“VDOT”).
+
+  The bill proposes changes to the allocation of the CTF, the allocation formulas for
+  the TTF, the allocation formula for the VDOT construction program, and the
+  allocation formula for the Commonwealth Mass Transit Fund (“CMTF”) at the
+  Department of Rail and Public Transportation (“DRPT”) received from the TTF. The
+  tables below summarize the proposed changes to these funds.
+
+         Commonwealth Transportation Fund allocation         Existing           Proposed
+         Highway Maintenance and Operating Fund              51.00%              47.00%
+         Transportation Trust Fund                           49.00%              53.00%
+
+
+         Transportation Trust Fund allocations               Existing           Proposed
+         Construction Programs (VDOT)                           53.00%           51.20%
+         Mass Transit Fund (DRPT)                               23.00%           26.00%
+         Rail Fund (DRPT and VPRA)                              7.50%            8.00%
+         Port Fund                                              2.50%            2.50%
+         Aviation Fund                                          1.50%            1.50%
+         Space Flight Fund                                      1.00%            0.80%
+         Priority Transportation Fund                           10.50%           9.00%
+         Department of Motor Vehicles Fund                       1.00%           1.00%
+
+
+               VDOT Construction Program
+                                                       Existing     Proposed
+               Allocations
+               State of good repair                     30.0%           27.5%
+               High-priority projects program           20.0%           18.0%
+
+               Highway construction district grant      20.0%           18.0%
+               programs
+               Interstate Operations and Enhancement    20.0%           26.5%
+               Program
+               Virginia Highway Safety Improvement                     No
+                                                        10.0%
+               Program                                               change
+
+
+
+HB 900                                      -6-                            1/25/2026 4:33 PM
+                         Commonwealth Mass Transit Fund distribution changes
+                                   Program                       Existing    Proposed
+            Operating costs of transit providers
+                                                                  24.5%        23.0%
+            (non-WMATA)
+            Capital purposes for transit providers
+                                                                  17.0%        12.5%
+            (non-WMATA)
+            WMATA for capital purposes and operating
+                                                                  46.5%        55.5%
+            assistance (to NVTC)
+            Special programs                                       2.5%         2.0%
+            Transit Ridership Incentive Program                    6.0%         3.0%
+            Commuter Rail System                                   3.5%         4.0%
+
+
+  The changes proposed in the bill would impact the allocation of existing
+  transportation revenues as well as the additional revenues resulting from the
+  provisions of this bill.
+
+  The table at the end of this section summarizes the distribution changes proposed
+  and the net impact of such changes, accounting for baseline transportation funding
+  and the additional transportation revenue from the expansion of the sales and use tax
+  described above. Additional revenue generated for transportation programs would be
+  allocated to those initiatives and qualifying projects according to established
+  guidelines and requirements.
+
+  Reductions are estimated in the TTF allocation to the Commonwealth Space Fund
+  which supports the Virginia Commercial Space Flight Authority (VCSFA) and the
+  CMTF allocations for capital purposes for non-WMATA transit providers and the
+  Transit Ridership Incentive Program. In general, any loss of revenue to transportation
+  funding may impact previously planned and programmed transportation projects. This
+  impact statement will be revised with additional details from the impacted entities as
+  they become available.
+
+  Regional Transportation Initiatives
+
+  Northern Virginia Transportation District Regional Fund
+
+  The bill establishes the Northern Virginia Transportation District Regional Fund
+  (NVTDRF) supported by regional revenues described above and summarized in the
+  table below.
+
+                     Northern Virginia Transportation District Regional Fund Revenues
+                 0.385% Regional        $0.20 Regional
+   Fiscal                                                    Regional Highway            Total New
+                Sales and Use Tax,      Retail Delivery
+    Year                                                      Use Fee, NVTD              Revenue
+                       NVTC                   Fee
+
+   2027           $189,900,000           $22,400,000             $6,917,943             $219,217,943
+
+
+
+HB 900                                     -7-                                1/25/2026 4:33 PM
+      2028         $213,000,000             $25,100,000            $7,981,728             $246,081,728
+      2029         $219,600,000             $25,900,000            $9,206,083             $254,706,083
+      2030         $226,800,000             $26,800,000            $10,604,391            $264,204,391
+      2031         $234,700,000             $27,800,000            $12,491,103            $274,991,103
+      2032         $241,800,000             $28,600,000            $14,866,219            $285,266,219
+
+
+  The fund would be used to support public transportation initiatives in the Northern
+  Virginia Transportation District (NVTD). The fund would be distributed as follows:
+
+  •     Two percent of the annual Fund revenues shall be distributed to the Northern
+        Virginia Transportation Commission (“NVTC”) for technical assistance, planning,
+        and design to advance transit projects that benefit the NVTD.
+
+  •     Starting in FY2028, $136 million would be deposited to the Washington
+        Metropolitan Area Transit Authority (WMATA) Capital Fund. This amount would
+        then increase by three percent each year.
+
+  •     Starting in FY2028, $9.1 million would be deposited to the Commuter Rail
+        Operating and Capital Fund. This amount would then increase by three percent
+        each year.
+
+  •     Any remaining funds would be held in trust accounts for each locality located
+        within the NVTD district for public transportation purposes and allocated
+        proportionally to revenue generated by each locality.
+
+                  Northern Virginia Transportation District Regional Fund Distribution
+                                                   Commuter
+                                 WMATA
+      Fiscal      2% for                         Rail Operating       Excess Local
+                                  Capital                                                   Total
+       Year        NVTC                           and Capital            Trust
+                                   Fund
+                                                      Fund
+      2027     $4,384,359            -                  -             $214,833,585     $219,217,943
+      2028     $4,921,635    $136,000,000          $9,100,000         $96,060,093     $246,081,728
+      2029     $5,094,122    $140,080,000          $9,373,000        $100,158,962     $254,706,083
+      2030     $5,284,088    $144,282,400          $9,654,190        $104,983,713     $264,204,391
+      2031     $5,499,822    $148,610,872          $9,943,816        $110,936,593     $274,991,103
+      2032     $5,705,324    $153,069,198          $10,242,130       $116,249,566     $285,266,219
+
+  Potomac and Rappahannock Transportation Commission Regional Fund
+
+  The bill establishes the Potomac and Rappahannock Transportation Commission
+  Regional Fund supported by regional revenues described above and summarized in
+  the table below.
+
+               Potomac and Rappahannock Transportation Commission Regional Fund
+                                          Revenues
+
+
+
+HB 900                                       -8-                                 1/25/2026 4:33 PM
+         Fiscal   0.2% Regional Sales    Regional Highway
+                                                                    Total
+          Year    and Use Tax, PRTC       Use Fee, PRTC
+
+           2027        $37,300,000            $3,055,974           $30,755,974
+           2028        $41,900,000            $3,525,897           $34,525,897
+           2029        $43,200,000            $4,066,751           $35,966,751
+           2030        $44,600,000            $4,684,448           $37,584,448
+           2031        $46,100,000            $5,517,896           $39,517,896
+           2032        $47,500,000            $6,567,094           $41,467,094
+
+  The fund would be used to support public transportation initiatives in the localities
+  embraced by the Potomac and Rappahannock Transportation Commission. The fund
+  would be distributed as follows:
+
+  •   Starting in FY2028, $18.2 million would be deposited to the Commuter Rail
+      Operating and Capital Fund. This amount would then increase by three percent
+      each year.
+
+  •   Any remaining funds would be held in trust accounts to be used for public
+      transportation purposes in accordance with the Potomac and Rappahannock
+      Transportation Commission's strategic plan for transit or adopted budget and
+      allocated proportionally to revenue generated by each locality.
+
+            Potomac and Rappahannock Transportation Commission Regional Fund
+                                     Distributions
+                     Commuter Rail
+          Fiscal                         PRTC Strategic
+                     Operating and                                 Total
+           Year                                Plan
+                      Capital Fund
+          2027             $0              $40,355,974          $40,355,974
+          2028        $18,200,000          $27,225,897          $45,425,897
+          2029        $18,746,000          $28,520,751          $47,266,751
+          2030        $19,308,380          $29,976,068          $49,284,448
+          2031        $19,887,631          $31,730,265          $51,617,896
+          2032        $20,484,260          $33,582,834          $54,067,094
+
+
+  Regional Highway Use Fee
+
+  The bill proposes an additional highway use fee (HUF), equal to 29.34 percent of the
+  currently assessed highway use fee, on vehicles currently subject to the highway use
+  fee. The distribution of these revenues would be based on the locality in which the
+  vehicle is principally garaged. As noted above, revenues from localities that are part
+  of the NVTC and PRTC would be distributed to the associated funds established by
+  this bill. For other localities, revenues would be distributed in the same manner as the
+  regional wholesale gas tax which includes distributions to the I-81 Corridor
+  Improvement Fund, Central Virginia Transportation Fund, Hampton Roads
+  Transportation Fund, and allocations to the Construction District Grant Program
+  benefiting the district in which the revenue was generated.
+
+
+HB 900                                  -9-                            1/25/2026 4:33 PM
+      The table below summarizes estimated revenue and anticipated distribution of the
+      proposed fee. Not all vehicles are subject to the HUF; it generally applies to
+      alternative fuel vehicles (AFV), electric motor vehicles (EV), and fuel-efficient
+      vehicles. The estimate of the total revenue collected from the new HUF is based on
+      collections of the existing highway use fee. However, registration of AFVs, EVs, or
+      fuel-efficient vehicles by locality is not readily available. As a result, the distributions
+      listed below are based on the total registered vehicles by locality provided by the
+      Department of Motor Vehicles and proportionally allocated to the various funds.
+      Actual collections and distributions may differ if the composition of vehicle types
+      differs across localities.
+
+                          Regional Highway Use Fee Revenue and Distributions
+                        FY27          FY28             FY29         FY30           FY31          FY32
+Northern Virginia
+ Transportation
+                    $6,917,943    $7,981,728      $9,206,083    $10,604,391   $12,491,103   $14,866,219
+District (“NVTD”)
+ Regional Fund
+ PRTC Regional
+                    $3,055,974    $3,525,897      $4,066,751    $4,684,448    $5,517,896    $6,567,094
+       Fund
+   I-81 Corridor
+  Improvement       $3,385,654    $3,906,272      $4,505,474    $5,189,809    $6,113,169    $7,275,555
+       Fund
+ Central Virginia
+ Transportation     $4,188,581    $4,832,667      $5,573,973    $6,420,601    $7,562,941    $9,000,993
+       Fund
+ Hampton Roads
+ Transportation     $5,506,394    $6,353,122      $7,327,658    $8,440,652    $9,942,396    $11,832,889
+       Fund
+  Construction
+  District Grant    $6,817,331    $7,865,644      $9,072,193    $10,450,164   $12,309,436   $14,650,009
+      Program
+ Total Regional
+                    $29,871,878   $34,465,330     $39,752,132   $45,790,065   $53,936,941   $64,192,760
+        HUF
+
+
+      Washington Metropolitan Area Transit Authority Capital Fund allocation caps
+
+      Washington Metropolitan Area Transit Authority Capital Fund supports the capital
+      needs of the authority and is supported by a combination of regional and statewide
+      transportation revenues. In addition to the proposed allocation from the NVTDRF, the
+      bill provides that in starting in FY2027, total allocations to the Fund would not exceed
+      the amounts described in the table below and conditions these amounts on
+      corresponding commitments by the District of Columbia and the State of Maryland.
+
+                                  Washington Metropolitan Area Transit
+                                  Authority Capital Fund allocation caps
+                                    Fiscal Year           Funding Cap
+                                       2027               $154,500,000
+                                       2028               $290,500,000
+
+
+   HB 900                                       -10-                             1/25/2026 4:33 PM
+                                 2029             $299,215,000
+                                 2030             $308,191,450
+                                 2031             $317,437,194
+                                 2032             $326,960,309
+
+  CMTF Conditions
+
+  Currently, allocations from the CMTF for a commuter rail system jointly operated by
+  NVTC and PRTC are optional and based on service delivery factors including
+  effectiveness and efficiency as established by the CTB. The bill makes the allocation
+  mandatory and removes the provisions to base the amounts on service delivery
+  factors.
+
+  The bill would also remove the requirements that the amounts allocated to the NVTC
+  for distribution to WMATA for capital purposes and operating assistance not exceed
+  50 percent of the total operating and capital assistance required to be provided by
+  NVTC or other Virginia entities in the approved WMATA budget.
+
+  Currently, the CTB is required to withhold 35 percent of the CMTF allocation for
+  WMATA for capital purposes and operating assistance in any year where the total
+  Virginia operating assistance in the approved WMATA budget increases by more than
+  three percent, subject to some exemptions from the calculation. The bill would
+  replace that requirement. The bill requires WMATA to develop an annual unit cost
+  calculation for rail and bus service. Starting in 2028, WMATA would be required to
+  publish the annual unit cost calculation results, including year-over-year operating
+  expenses and vehicle revenue hours by mode for rail and bus and percentage growth
+  increase from the prior year. The bill provides that failure to establish such calculation
+  and policy in 2028 would result in the CTB withholding 35 percent of the CMTF
+  allocation each year until such policy is implemented. Also starting in 2029, the CTB
+  would be required to withhold 35 percent of such funds in any year where the
+  approved WMATA budget's unit cost of rail or bus service grows more than three
+  percent from the previous year. Factoring in revenue changes proposed by this
+  legislation, 35 percent of such allocation would be $153.5 million in FY27 and
+  $156.8M in FY28.
+
+
+
+
+HB 900                                  -11-                            1/25/2026 4:33 PM
+9. Specific agency or political subdivisions affected:
+
+   Localities within the NVTA – Counties of Arlington, Fairfax, Loudoun, and Prince William
+   and the Cities of Alexandria, Fairfax, Falls Church, Manassas, and Manassas Park
+
+   Localities within the PRTC – Counties of Stafford, Prince William, Spotsylvania, and the
+   Cities of Manassas, Manassas Park, and Fredericksburg
+
+   Department of Taxation
+
+   Department of Motor Vehicles
+   Virginia Commercial Space Flight Authority
+   Department of Aviation
+   Department of Motor Vehicles
+   Department of Rail and Public Transportation
+   Virginia Department of Transportation
+   Virginia Port Authority
+   Virginia Passenger Rail Authority
+
+10. Technical amendment necessary: No.
+
+11. Other comments:
+
+   Retail Delivery Fees
+
+   Only two states currently levy retail delivery fees: Minnesota and Colorado. Both states
+   levy the fee on a per transaction basis.
+
+   Transportation Districts and Commissions
+
+   The Northern Virginia Transportation District (NVTD) is governed by the Northern Virginia
+   Transportation Commission (NVTC). It is comprised of the counties of Arlington, Fairfax,
+   and Loudoun; the cities of Alexandria, Falls Church, and Fairfax. The NVTC is primarily
+   involved in transit initiatives, including the Washington Metropolitan Area Transit Authority
+   (WMATA) and jointly operates the Virginia Rail Express (VRE).
+
+   The Northern Virginia Transportation Authority (NVTA) is comprised of the localities
+   included in the NVTD plus Stafford County and the cities of Manassas and Manassas
+   Park. Supported by regional revenues, the NVTA supports multimodal transportation
+   projects.
+
+   Potomac and Rappahannock Transportation Commission (PRTC) includes the counties of
+   Prince William, Stafford, and Spotsylvania and the cities of Manassas, Manassas Park,
+   and Fredericksburg. It supports transit activities in the member localities and jointly
+   operates the VRE.
+
+
+HB 900                                 -13-                                   1/25/2026 4:33 PM
+  Proposal
+
+  Retail Sales and Use Tax Rate Changes
+
+  The bill would decrease statewide sales and use tax from 4.3 to 4 percent.
+
+  The bill would also levy an additional sales tax (i) in NVTC localities at the rate of 0.385
+  percent, with the bill providing that revenue from the tax be deposited into the NVTDRF,
+  (ii) in localities that are within the Northern Virginia Transportation Authority but not part of
+  the NVTC (Prince William County and the Cities of Manassas and Manassas Park) at the
+  rate of 0.615 percent with the revenue to be used by locality in which it was collected for
+  public transportation purposes, and (iii) in PRTC localities at the rate of 0.2 percent with
+  revenue therefrom allocated to the PRTCRF.
+
+  Sales Tax Base Expansion
+
+  The bill would levy the retail sales and use tax on digital personal property and digital
+  services.
+
+  Digital Personal Property
+
+  The bill would define "digital personal property" as property delivered electronically to an
+  end user, including software, digital audio and audiovisual products, reading materials,
+  and other data or applications, that the end user owns or has the ability to continually
+  access, whether by downloading, streaming, or otherwise accessing the content, without
+  having to pay an additional subscription or usage fee to the seller after paying the initial
+  purchase price.
+
+  This bill would expand the definition of “tangible personal property” to include digital
+  personal property.
+
+  The bill would define “digital subscription service” as a service, including audio and visual
+  streaming services, that for a fee allows the end user to access and use software, reading
+  materials, or other digital data or applications for a defined period of time, and which
+  products the end user does not own or have permanent access to outside of such period
+  of time.
+
+  The bill would define “end user” as any purchaser of a taxable service acquired or
+  transferred electronically or tangible personal property for such purchaser's personal
+  consumption or use, and not for the acquisition or transfer for resale or for use as a
+  component part of or for the integration into a product transferred electronically. "End
+  user" would not include a person who receives by contract a product transferred
+  electronically, including digital personal property or a digital subscription service, for
+  further commercial broadcast, rebroadcast, transmission, retransmission, licensing,
+  relicensing, distribution, redistribution, or exhibition of the product, in whole or in part, to
+  another person.
+
+
+
+HB 900                                   -14-                                    1/25/2026 4:33 PM
+  Services
+
+  The bill would define “digital services” as:
+
+     •   Software applications;
+     •   Computer-related;
+     •   Website hosting and design;
+     •   Data storage; and
+     •   Digital subscription
+
+  The services that the bill would subject to sales tax include:
+
+     •   Admissions;
+     •   Charges for recreation, fitness, sports facilities, including membership fees/dues;
+     •   Nonmedical personal services or counseling including:
+            o Hair care
+            o Skin care
+            o Nail care
+            o Cosmetology
+            o Beauty
+            o Tanning
+            o Exercise
+            o Nutrition
+            o Weight control
+            o Sensory stimulation
+            o Relaxation services
+            o Piercing, tattooing, exfoliation, implants, or other cosmetic body
+                 modifications;
+     •   Dry cleaning and laundry services;
+     •   Companion animal care, including grooming, boarding, walking, training, and
+         feeding;
+     •   Residential home repair and maintenance when the work doesn’t require a permit
+         and is paid for directly by the homeowner or resident;
+     •   Residential landscaping when paid for directly by the homeowner;
+     •   Residential cleaning services when paid for directly by a resident or the
+         homeowner;
+     •   Vehicle and engine repair, maintenance, cleaning, painting, and remodeling;
+     •   Repairs or alterations to tangible personal property or the functioning thereof;
+     •   Delivery or shipping services, including wrapping and packing;
+     •   Storage of tangible personal property, including climate-controlled storage and self-
+         storage;
+     •   Travel, event, and aesthetic planning services that are separately billed from the
+         sale of product, including travel agents, event planning, catering, and interior
+         design services; and
+     •   Digital subscription services, including a digital code used to obtain a digital
+         subscription service.
+
+
+HB 900                                 -15-                                1/25/2026 4:33 PM
+  Changes to the List of Exempt Services
+
+  The bill would revise the list of services that are exempt from sales tax to include only:
+
+     •   Professional services, including education or training, legal, financial, accounting
+         and tax preparation, real estate, engineering, architectural, or insurance services;
+     •   Services performed by a person who does not receive more than $2,500 per year
+         in gross receipts for performance of such services;
+     •   Services that provide internet access service;
+     •   Separately stated transportation charges;
+     •   Gift-wrapping services performed by a non-profit;
+     •   Sale or charges for the provision of transient accommodations for greater than 90
+         continuous days; and
+     •   Residential cleaning, home repair or maintenance, or landscaping services that are
+         purchased by a homeowners' association or similar entity or by a landlord for the
+         benefit of his tenant.
+
+  "Taxable service" would include any transaction for digital services where the purchaser
+  or consumer of the service is a business but does not include any service otherwise
+  exempt.
+
+  Other Provisions
+
+  The bill would define “streaming” as a method of transmitting or receiving video and audio
+  data over a computer network as a steady, continuous flow, allowing playback to proceed
+  while subsequent data is being received.
+
+  The bill would define "transferred electronically" as obtained by the purchaser by means
+  other than tangible storage media.
+
+  The bill would also provide that for bundled transactions, if the charge of a bundled
+  transaction is attributable to taxable services or taxable property and services that are not
+  taxable or property that is not taxable, the portion of the charge attributable to the
+  nontaxable services or property shall be subject to tax unless the dealer is able to
+  reasonably identify the nontaxable portion from its books and records kept in the regular
+  course of business. Also, if the charge of a bundled transaction is attributable to taxable
+  services or taxable property that are subject to different sales tax rates, the total price may
+  be treated as attributable to the products subject to tax at the highest tax rate unless the
+  dealer is able to reasonably identify the portion of such transaction that is subject to the
+  lower tax rate from its books and records kept in the regular course of business.
+
+  The bill would define a “bundled transaction” as a transaction that includes taxable
+  services or tangible personal property that is taxable and consists of distinct and
+  identifiable properties, services, or both, sold for one nonitemized charge for which the tax
+  treatment or tax rates of the distinct properties and services are different.
+
+
+
+
+HB 900                                 -16-                                   1/25/2026 4:33 PM
+  Communication Sales and Use Tax
+
+  The bill would also broaden the definition of “communications services” for purposes of
+  the Communications Sales and Use Tax (“CSUT”) to include any other service utilizing
+  any communications infrastructure, including international calling services, extended call
+  area services, and internet application-based services. The bill would specifically include
+  “digital subscription services” within the definition of “communications services” and
+  provide that, with the exception of such “digital subscription services,” services are
+  considered “communications services” regardless of whether the customer is billed for
+  such service on the basis of a subscription charge, a periodic charge, or a charge for
+  actual usage, including such a fee for the use of an internet-based application, excluding
+  the original cost of purchasing the application.
+
+  Also for CSUT purposes, the bill would define “digital subscription service" as a service,
+  including audio and visual streaming services, that for a fee allows the user to access and
+  use software, reading materials, or other digital data or applications for a defined period of
+  time, and which products the user does not own or have permanent access to outside of
+  such period of time.
+
+  Digital personal property or digital services, including streaming services, would be
+  exempt from the CSUT.
+
+  Regional Highway Use Fee
+
+  The bill would also impose a Regional Highway Use Fee, to be administered by DMV, of
+  29.34% of the highway use fee, assessed statewide on alternative fuel and electric motor
+  or fuel-efficient vehicles. The bill would provide that revenue from vehicles garaged within
+  the NVTC and PRTC would be deposited to the NVTDRF and PRTCRF, respectively, and
+  revenues from other transportation districts being allocated similarly to benefit the district
+  in which such fee was generated. The remaining revenue would be deposited to the
+  Commonwealth Transportation Fund.
+
+  Retail Delivery Fee
+
+  The bill would also levy a twenty cent Retail Delivery Fee within Northern Virginia
+  Transportation Commission localities and would allocate the revenues to the NVTDRF.
+  This fee would not apply to food purchased for human consumption or essential personal
+  hygiene products. The bill would also disallow the dealer discount for this fee and the
+  Retail Delivery Fee rate would be indexed annually for inflation.
+
+  The bill’s second enactment would amend language in 2013 Acts of Assembly Chapter
+  766 to allow the tax decrease from 4.3 to 4 percent to avoid triggering the repeal of the tax
+  provisions of that Act that allocated sales tax revenues for the benefit of transportation.
+
+  Similar Legislation
+
+  House Bill 1179 would create new funds for the Northern Virginia Transportation District
+  and the localities embraced by the Potomac and Rappahannock Transportation
+  Commission for regional transit purposes. The bill would impose a regional sales and use
+HB 900                                 -17-                                  1/25/2026 4:33 PM
+    tax for certain localities, a tax on transportation network companies, a tax on retail
+    deliveries, and a tax on regional commercial parking. The bill would also impose a
+    regional highway use fee on all vehicles in the Commonwealth that are subject to the
+    existing highway use fee.
+
+cc : Secretary of Finance
+
+Date: 01/26/2026 VB
+HB900F161
+
+
+
+
+HB 900                                  -18-                                 1/25/2026 4:33 PM
+
