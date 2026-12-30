@@ -1,0 +1,21 @@
+name: Sample new data sources
+# One-off sample for budget amendments, fiscal impact statements and Town Hall. Runs only by hand; saves to a probe-sources branch.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: python3 scripts/probe/sources_sample.py /tmp/out
+      - run: |
+          cd /tmp/out
+          git init -q -b probe-sources
+          git config user.name "bill-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Sample new sources"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe-sources:probe-sources-${{ github.run_number }}
