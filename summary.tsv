@@ -1,0 +1,15 @@
+budget_home	https://budget.lis.virginia.gov/	robots-ok	200	text/html; charset=utf-8	23233		
+budget_amend_2026	https://budget.lis.virginia.gov/amendments/2026/1/	robots-ok	200	text/html; charset=utf-8	34617		
+budget_sess_2026	https://budget.lis.virginia.gov/bill/2026/1/	robots-ok	200	text/html; charset=utf-8	28697		
+budget_member	https://budget.lis.virginia.gov/amendments/2026/1/member/	robots-ok	200	text/html; charset=utf-8	31090		
+lis_datafiles	https://lis.virginia.gov/data-files	robots-ok	200		2428		
+lis_developers	https://lis.virginia.gov/developers	robots-ok	200		2442		
+townhall_home	https://townhall.virginia.gov/	robots-ok	200	text/html;charset=UTF-8	9726		
+townhall_rss	https://townhall.virginia.gov/um/chooseRSS.cfm	robots-ok	404		1245		
+townhall_mandates	https://townhall.virginia.gov/L/ViewMandates.cfm	robots-ok	404		1245		
+lobbyist_home	https://lobbyist.virginia.gov/	robots-ok			0		URLError(gaierror(-2, 'Name or service not known'))
+soc_lobbyist	https://www.commonwealth.virginia.gov/official-documents/lobbyist-in-a-box/	robots-ok	404		235		
+soc_lobbying	https://www.commonwealth.virginia.gov/va-government/lobbyists/	robots-ok	200	text/html; charset=UTF-8	19617		
+fis_a	https://lis.blob.core.windows.net/files/1199247.PDF	ROBOTS-NO			0		
+fis_b	https://lis.blob.core.windows.net/files/1092342.PDF	ROBOTS-NO			0		
+fis_c	https://lis.blob.core.windows.net/files/1205103.PDF	ROBOTS-NO			0		
