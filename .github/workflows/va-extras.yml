@@ -1,0 +1,60 @@
+name: Refresh budget amendments, fiscal impact and regulations
+# Runs only on its schedule or by hand. Never on pull requests.
+# Daily at 5:25 AM Eastern: new fiscal impact statements; budget amendments daily January-April, Mondays otherwise;
+# Regulatory Town Hall on Mondays. "all" by hand runs everything.
+on:
+  schedule:
+    - cron: "25 10 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "all, budget, fiscal or townhall"
+        required: false
+        default: "all"
+permissions:
+  contents: write
+concurrency:
+  group: va-extras
+  cancel-in-progress: false
+jobs:
+  extras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/billwonk
+        with:
+          r2-account: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-key: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          sparse: |
+            /public/data/*.json
+            /public/data/20[2-9][0-9][0-9]/
+            /cache/fiscal.json
+      - name: Decide what runs today
+        id: plan
+        env:
+          ONLY: ${{ github.event.inputs.only || 'auto' }}
+        run: |
+          dow=$(date -u +%u); mon=$(date -u +%-m)
+          b=false; t=false; f=true
+          if [ "$ONLY" = "auto" ]; then
+            if [ "$mon" -le 4 ] || [ "$dow" = 1 ]; then b=true; fi
+            if [ "$dow" = 1 ]; then t=true; fi
+          else
+            f=false
+            case "$ONLY" in all) b=true; t=true; f=true ;; budget) b=true ;; fiscal) f=true ;; townhall) t=true ;; esac
+          fi
+          echo "budget=$b" >> "$GITHUB_OUTPUT"; echo "fiscal=$f" >> "$GITHUB_OUTPUT"; echo "townhall=$t" >> "$GITHUB_OUTPUT"
+      - if: steps.plan.outputs.fiscal == 'true'
+        run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - if: steps.plan.outputs.fiscal == 'true'
+        run: python3 scripts/build_fiscal.py
+      - if: steps.plan.outputs.fiscal == 'true'
+        run: bash ci/publish.sh "Refresh fiscal impact statements" "public/data/20[2-9][0-9][0-9]/fiscal.json" cache/fiscal.json
+      - if: steps.plan.outputs.budget == 'true' && always()
+        run: python3 scripts/build_budget.py && bash ci/publish.sh "Refresh budget amendments" "public/data/20[2-9][0-9][0-9]/budget.json"
+      - if: steps.plan.outputs.townhall == 'true' && always()
+        run: python3 scripts/build_townhall.py && bash ci/publish.sh "Refresh Regulatory Town Hall actions" public/data/townhall.json
