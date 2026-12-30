@@ -9,7 +9,8 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "public", "data")
 CACHE = os.path.join(ROOT, "cache", "fiscal.json")
 UA = {"User-Agent": "BillWonk/1.0 (bill tracker; https://billwonk.com)"}
-MAX_NEW = int(os.environ.get("FISCAL_MAX", "1500"))
+MAX_NEW = int(os.environ.get("FISCAL_MAX", "1600"))
+PARSER = 2  # bump when parse() changes, so statements already read are read again
 VERSIONS = ["Introduced", "Substitute", "Engrossed", "In Committee", "Enrolled", "Chapter", "Reenrolled"]
 
 
@@ -70,6 +71,18 @@ def parse(t):
     m = re.search(r"Fiscal Impact Estimates? (?:are|is):\s*(Preliminary|Final|Indeterminate)", t, re.I)
     if m:
         status = m[1].capitalize() + " estimate"
+    m = re.search(r"estimate is (preliminary|final)", t, re.I)
+    if m and not status:
+        status = m[1].capitalize() + " estimate"
+    fs = re.search(r"Fiscal Summary:?\s*(.{0,300})", t, re.S)
+    fs = clean(fs[1]) if fs else ""
+    first = re.split(r"(?<=\.)\s", fs, 1)[0]
+    if re.search(r"indeterminate|cannot be determined", first, re.I):
+        status = "Cost can't be determined yet"
+    elif re.search(r"^No fiscal impact|not anticipated to (generate|have) an? (state )?fiscal impact|^There is no (state )?fiscal impact", first, re.I):
+        status = "No fiscal impact"
+    elif re.search(r"\$[\d,.]+", fs) and not status:
+        status = "Estimate"
     if re.search(r"cannot be determined|indeterminate", t, re.I) and not status:
         status = "Cost can't be determined yet"
     rows, kind = [], ""
@@ -86,8 +99,23 @@ def parse(t):
             parts = [p for p in re.split(r"\s{2,}", m[2].strip()) if p]
             if parts:
                 rows.append([kind, m[1].replace(" ", ""), parts[0], parts[-1] if len(parts) > 1 else ""])
+    for blk in re.finditer(r"(General Fund|Nongeneral Fund)\s+(Expenditure|Revenue|Savings)\s+Impact:?\s*\n(.*?)(?=\n\s*\n\s*\n|\n[A-Z][^\n]{0,40}Impact:|\Z)", t, re.S):
+        fund = "GF" if blk[1].startswith("General") else "NGF"
+        kind = {"Expenditure": "cost", "Revenue": "revenue", "Savings": "savings"}[blk[2]]
+        body = blk[3].splitlines()
+        hdr = next((l for l in body if re.search(r"FY\s?20\d\d", l)), "")
+        years = re.findall(r"FY\s?(20\d\d)", hdr)
+        tot = next((l for l in body if re.match(r"\s*TOTAL\b", l, re.I)), None)
+        if tot is None:
+            vals = [l for l in body if l is not hdr and len(re.findall(r"\(?\$[\d,]+\)?", l)) >= len(years) > 0]
+            tot = vals[0] if len(vals) == 1 else None
+        if tot and years:
+            amts = re.findall(r"\(?-?\$[\d,.]+\s*(?:million|billion)?\)?", tot)[-len(years):]
+            for y, a in zip(years, amts):
+                if re.sub(r"[^\d]", "", a).strip("0"):
+                    rows.append([kind, f"FY{y}", a.strip(), fund])
     summary = ""
-    m = re.search(r"Fiscal Summary\s*\n(.*?)\n\s*(Fiscal Analysis|Revenue\s*\n)", t, re.S)
+    m = re.search(r"Fiscal Summary\s*\n(.*?)\n\s*(Fiscal Analysis|Revenue\s*\n)", t, re.S) or re.search(r"Fiscal Summary:\s*(.*?)(?:\n\s*\n|\n\s*(?:Fiscal Analysis|General Fund|Nongeneral Fund)|\Z)", t, re.S)
     if m:
         summary = clean(m[1])
     else:
@@ -120,17 +148,17 @@ def main():
         out = {}
         for bid, lst in sorted(urls.items()):
             for u in lst:
-                if u not in cache and new < MAX_NEW:
+                if (u not in cache or cache[u].get("v") != PARSER) and new < MAX_NEW:
                     t = pdf_text(u)
                     new += 1
                     if t:
                         try:
-                            cache[u] = parse(t)
+                            cache[u] = {**parse(t), "v": PARSER}
                         except Exception as e:
                             print(f"  parse {u}: {e}", file=sys.stderr)
                     time.sleep(1)
                 if u in cache:
-                    out.setdefault(bid, []).append({"u": u, **cache[u]})
+                    out.setdefault(bid, []).append({"u": u, **{k: v for k, v in cache[u].items() if k != "v"}})
         for bid in out:
             out[bid].sort(key=lambda s: s.get("date") or "")
         path = os.path.join(DATA, sid, "fiscal.json")
