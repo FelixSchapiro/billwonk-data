@@ -1,43 +1,125 @@
 {
- "az": {
+ "ak": {
   "ok": true,
   "sessions": [
    [
-    "az2027",
-    125
+    "ak2025",
+    857
    ],
    [
-    "az2026",
-    2190
-   ]
-  ],
-  "events": 9,
-  "secs": 130
- },
- "de": {
-  "ok": true,
-  "sessions": [
-   [
-    "de2027",
-    15
-   ],
-   [
-    "de2025",
-    1964
+    "ak2023",
+    812
    ]
   ],
   "events": 0,
-  "secs": 340
+  "secs": 12
  },
- "ia": {
+ "ar": {
   "ok": true,
   "sessions": [
    [
-    "ia2025",
-    3161
+    "ar2027",
+    53
    ]
   ],
   "events": 1,
-  "secs": 585
+  "secs": 0
+ },
+ "co": {
+  "ok": true,
+  "sessions": [
+   [
+    "co2026",
+    714
+   ],
+   [
+    "co2025",
+    734
+   ]
+  ],
+  "events": 0,
+  "secs": 62
+ },
+ "ct": {
+  "ok": true,
+  "sessions": [
+   [
+    "ct2026",
+    1283
+   ]
+  ],
+  "events": 0,
+  "secs": 1
+ },
+ "fl": {
+  "ok": true,
+  "sessions": [
+   [
+    "fl2027",
+    107
+   ],
+   [
+    "fl2026",
+    1800
+   ]
+  ],
+  "events": 45,
+  "secs": 63
+ },
+ "id": {
+  "ok": true,
+  "sessions": [
+   [
+    "id2026",
+    763
+   ],
+   [
+    "id2025",
+    712
+   ]
+  ],
+  "events": 670,
+  "secs": 4
+ },
+ "ks": {
+  "ok": true,
+  "sessions": [
+   [
+    "ks2025",
+    1522
+   ]
+  ],
+  "events": 5,
+  "secs": 6
+ },
+ "md": {
+  "ok": true,
+  "sessions": [
+   [
+    "md2026",
+    2671
+   ],
+   [
+    "md2025",
+    2617
+   ]
+  ],
+  "events": 0,
+  "secs": 3
+ },
+ "ut": {
+  "ok": true,
+  "sessions": [
+   [
+    "ut2027",
+    242
+   ],
+   [
+    "ut2026",
+    1016
+   ]
+  ],
+  "events": 7,
+  "secs": 2
  }
 }
