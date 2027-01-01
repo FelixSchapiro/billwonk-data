@@ -12,18 +12,18 @@
    ]
   ],
   "events": 0,
-  "secs": 3
+  "secs": 2
  },
  "mt": {
   "ok": true,
   "sessions": [
    [
     "mt2027",
-    399
+    400
    ]
   ],
-  "events": 147,
-  "secs": 21
+  "events": 72,
+  "secs": 23
  },
  "nd": {
   "ok": true,
@@ -37,7 +37,7 @@
     1089
    ]
   ],
-  "events": 66,
+  "events": 29,
   "secs": 2
  },
  "nh": {
@@ -48,8 +48,8 @@
     526
    ]
   ],
-  "events": 113,
-  "secs": 1
+  "events": 0,
+  "secs": 2
  },
  "nj": {
   "ok": true,
@@ -74,23 +74,23 @@
     1328
    ]
   ],
-  "events": 794,
-  "secs": 4
+  "events": 0,
+  "secs": 3
  },
  "ny": {
   "ok": true,
   "sessions": [
    [
-    "ny2025",
-    21558
+    "ny2027",
+    740
    ],
    [
-    "ny2023",
-    19982
+    "ny2025",
+    21558
    ]
   ],
   "events": 0,
-  "secs": 92
+  "secs": 39
  },
  "or": {
   "ok": true,
@@ -105,7 +105,7 @@
    ]
   ],
   "events": 0,
-  "secs": 13
+  "secs": 16
  },
  "pa": {
   "ok": true,
@@ -120,7 +120,7 @@
    ]
   ],
   "events": 0,
-  "secs": 8
+  "secs": 7
  },
  "wi": {
   "ok": true,
@@ -134,7 +134,7 @@
     2621
    ]
   ],
-  "events": 446,
+  "events": 0,
   "secs": 6
  },
  "wv": {
@@ -149,7 +149,7 @@
     2226
    ]
   ],
-  "events": 2,
+  "events": 0,
   "secs": 9
  },
  "wy": {
@@ -157,14 +157,14 @@
   "sessions": [
    [
     "wy2027",
-    107
+    118
    ],
    [
     "wy2026",
     335
    ]
   ],
-  "events": 25,
+  "events": 11,
   "secs": 1
  }
 }
