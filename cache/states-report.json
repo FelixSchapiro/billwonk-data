@@ -1,32 +1,33 @@
 {
- "mn": {
+ "az": {
+  "ok": false,
+  "error": "HTTPError: HTTP Error 500: Internal Server Error",
+  "secs": 174
+ },
+ "de": {
   "ok": true,
   "sessions": [
    [
-    "mn2025",
-    10472
+    "de2027",
+    15
    ],
    [
-    "mn2023",
-    11023
+    "de2025",
+    1964
+   ]
+  ],
+  "events": 3,
+  "secs": 376
+ },
+ "ia": {
+  "ok": true,
+  "sessions": [
+   [
+    "ia2027",
+    3161
    ]
   ],
   "events": 0,
-  "secs": 89
- },
- "mo": {
-  "ok": true,
-  "sessions": [
-   [
-    "mo2027",
-    800
-   ],
-   [
-    "mo2026",
-    2101
-   ]
-  ],
-  "events": 52,
-  "secs": 328
+  "secs": 408
  }
 }
